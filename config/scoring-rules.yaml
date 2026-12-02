@@ -1,0 +1,59 @@
+# Topic scoring — guides Claude's evaluation of candidate topics.
+# These criteria structure judgement; they are not keyword matching or a formula
+# that replaces reasoning. Category targets come from creator-profile.yaml.
+# Used by: Step 04
+version: 1
+
+max_total_score: 100
+
+# max_score values must total max_total_score.
+criteria:
+  - id: niche_relevance
+    name: Relevance to creator's niche
+    max_score: 25
+  - id: audience_value
+    name: Value to target audience
+    max_score: 20
+  - id: freshness
+    name: Freshness and current relevance
+    max_score: 15
+    note: Judge the freshness remaining at the expected publishing time, not at discovery.
+  - id: engagement_potential
+    name: Engagement potential
+    max_score: 15
+    note: Popularity of a company or product alone does not justify a high score.
+  - id: educational_value
+    name: Educational and practical value
+    max_score: 10
+  - id: source_reliability
+    name: Source reliability
+    max_score: 10
+  - id: originality_potential
+    name: Originality potential
+    max_score: 5
+    note: Room for original insight beyond restating the source.
+
+# Contiguous, non-overlapping bands covering 0–100.
+thresholds:
+  - { band: high_priority, min: 85, max: 100 }
+  - { band: suitable,      min: 75, max: 84 }
+  - { band: reserve,       min: 60, max: 74 }   # held back; usable if too few topics qualify later
+  - { band: reject,        min: 0,  max: 59 }
+
+minimum_selection_score: 75
+
+scoring_rules:
+  require_justification_per_criterion: true
+  evaluate_actual_substance: true
+  prefer_meaningful_over_sensational: true
+  weigh_business_and_technical_relevance: true
+  consider_category_diversity: true       # across the publishing queue
+
+# Rejected regardless of score.
+hard_rejections:
+  - Unverifiable claims
+  - Fabricated information
+  - Duplicate content without meaningful new developments
+  - Misleading information
+  - Irrelevant subjects
+  - Privacy or confidentiality concerns

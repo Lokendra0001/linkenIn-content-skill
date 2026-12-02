@@ -1,0 +1,1732 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:15:24Z",
+  "topics": [
+    {
+      "event_id": "event-003",
+      "candidate_ids": [
+        "c-82b0ec896d53"
+      ],
+      "lead_candidate_id": "c-82b0ec896d53",
+      "original_titles": [
+        {
+          "candidate_id": "c-82b0ec896d53",
+          "title": "Tanium launches AgentSight to boost visibility and control of AI agents",
+          "source_name": "디지털투데이"
+        }
+      ],
+      "normalized_title": "Tanium launches AgentSight (announced 17 Nov 2026)",
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Tanium introduced AgentSight at its Converge conference on 17 November 2026, giving visibility into AI agents, models and MCP servers on endpoints; control features are still in development.",
+      "original_event_date": {
+        "value": "2026-11-17T23:00:00Z",
+        "date_type": "announcement",
+        "evidence_id": "ev-4b241fe505ef",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVVEdFVQWVlodXFmWnRZVklMRzVYQWJYZEhHdmJYbHBjblNNcEthclZxS0VYTm1SWGJqY1NBM0FmYjBWTzEyZloyQ2JaQ1Y0Yk1FdGJEVGFRblNmWDVfMU0weVlWaFlCT2ZYOFB1c1BpVVdUa1IzNF8zM0RRcGR4X2VUNVFJZ0xTTG9FVk9mT2dXQlB0ekJpWnFoam9OOEU3RG9pMlJGWUZtV2x4RTlTcm9DTHplSFcz?oc=5",
+          "published_at": "2026-11-30T03:52:18Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "tanium.com",
+          "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+          "published_at": "2026-11-17T23:00:00Z",
+          "basis": "ev-4b241fe505ef:article_meta:article:published_time"
+        },
+        {
+          "source": "tanium.com",
+          "url": "https://www.tanium.com/platform/agentsight",
+          "published_at": "2026-07-06T00:00:00Z",
+          "basis": "ev-93c5cbcf7011:trafilatura_heuristic"
+        },
+        {
+          "source": "itbrief.com.au",
+          "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+          "published_at": "2026-11-18T01:49:00Z",
+          "basis": "ev-f3726b1e19ea:article_json_ld"
+        }
+      ],
+      "date_notes": [
+        "event date is later than coverage published before it: check for a scheduled or planned event reported in advance"
+      ],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 295.3,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": {
+        "evidence_id": "ev-4b241fe505ef",
+        "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+        "source_key": "tanium.com",
+        "source_name": "Tanium",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-4b241fe505ef",
+          "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+          "source_key": "tanium.com",
+          "source_name": "Tanium",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-f3726b1e19ea",
+          "url": "https://securitybrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+          "source_key": "itbrief.com.au",
+          "source_name": "IT Brief Australia",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Tanium press release",
+          "evidence_ids": [
+            "ev-4b241fe505ef"
+          ]
+        },
+        {
+          "origin_id": "o2",
+          "description": "IT Brief Australia report",
+          "evidence_ids": [
+            "ev-f3726b1e19ea"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1,
+          "credible_secondary": 1
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-003-c1",
+          "event_id": "event-003",
+          "text": "Tanium launched AgentSight, a product for discovering and governing AI agents on endpoints",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-82b0ec896d53",
+          "status": "supported",
+          "explanation": "Tanium's own press release and IT Brief confirm the launch.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-4b241fe505ef",
+              "stance": "supports",
+              "excerpt": "Tanium, the agentic defense company, today introduced Tanium AgentSight",
+              "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+              "source_key": "tanium.com",
+              "tier": "primary"
+            },
+            {
+              "evidence_id": "ev-f3726b1e19ea",
+              "stance": "supports",
+              "excerpt": "Tanium has launched AgentSight, a product designed to give organisations visibility into AI agents",
+              "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+              "source_key": "itbrief.com.au",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [
+        {
+          "field": "status",
+          "original": "boost visibility and control of AI agents",
+          "corrected": "visibility is available now; control is in development",
+          "reason": "Tanium's product page says approve, block or stop is coming next",
+          "evidence_id": "ev-93c5cbcf7011"
+        },
+        {
+          "field": "date",
+          "original": "reported 30 Nov 2026",
+          "corrected": "announced 17 Nov 2026",
+          "reason": "press release date",
+          "evidence_id": "ev-4b241fe505ef"
+        }
+      ],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Real launch, but it was announced on 17 Nov, outside the 72-hour recent-news window; the 30 Nov coverage is a late re-report.",
+      "limitations": [
+        "Announced 17 Nov 2026, outside the 72-hour recent-news window; 디지털투데이 original unresolved (403/network errors)."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-003.json"
+    },
+    {
+      "event_id": "event-004",
+      "candidate_ids": [
+        "c-1ae6fd8728ae"
+      ],
+      "lead_candidate_id": "c-1ae6fd8728ae",
+      "original_titles": [
+        {
+          "candidate_id": "c-1ae6fd8728ae",
+          "title": "Google Unveils Ask AdMob, Agent Skills, and MCP Server: Securing Agentic App Monetization Pipelines + Video",
+          "source_name": "Howl.Link"
+        }
+      ],
+      "normalized_title": "Google announces Ask AdMob, AdMob agent skills and an AdMob MCP server (16 Nov 2026)",
+      "headline_accuracy": "accurate",
+      "category": "web_mobile_development",
+      "event_summary": "On 16 November 2026 Google introduced AI tools for AdMob: agent skills available now, and Ask AdMob plus an MCP server that are still in testing.",
+      "original_event_date": {
+        "value": "2026-11-16",
+        "date_type": "announcement",
+        "evidence_id": "ev-f24463b94c59",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90Tmc1NEFqOW1DZEl4SnMxbW5KNVQwN0xsRU5tNXBkaUppeUVWZ25LVjI5eFRjT3A5Mks4?oc=5",
+          "published_at": "2026-11-29T08:33:46Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "developers.google.com",
+          "url": "https://developers.google.com/admob/ios/agent-skills",
+          "published_at": "2026-11-26T00:00:00Z",
+          "basis": "ev-4d5c10bed993:trafilatura_heuristic"
+        },
+        {
+          "source": "thenextweb.com",
+          "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+          "published_at": "2026-11-16T18:47:54Z",
+          "basis": "ev-ad7b49e69751:article_meta:article:published_time"
+        },
+        {
+          "source": "blog.google",
+          "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+          "published_at": "2026-11-16T00:00:00Z",
+          "basis": "ev-f24463b94c59:article_meta:article:published_time"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 318.3,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "primary_source": {
+        "evidence_id": "ev-f24463b94c59",
+        "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+        "source_key": "blog.google",
+        "source_name": "Google",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-4d5c10bed993",
+          "url": "https://developers.google.com/admob/ios/agent-skills",
+          "source_key": "developers.google.com",
+          "source_name": "Google for Developers",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-ad7b49e69751",
+          "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+          "source_key": "thenextweb.com",
+          "source_name": "TNW | Apps",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-f24463b94c59",
+          "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+          "source_key": "blog.google",
+          "source_name": "Google",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Google blog and developer docs",
+          "evidence_ids": [
+            "ev-f24463b94c59",
+            "ev-4d5c10bed993"
+          ]
+        },
+        {
+          "origin_id": "o2",
+          "description": "The Next Web report",
+          "evidence_ids": [
+            "ev-ad7b49e69751"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 2,
+          "credible_secondary": 1
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-004-c1",
+          "event_id": "event-004",
+          "text": "Google announced Ask AdMob, AdMob agent skills and an AdMob MCP server",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-1ae6fd8728ae",
+          "status": "supported",
+          "explanation": "Google's own blog post announces all three tools.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-f24463b94c59",
+              "stance": "supports",
+              "excerpt": "we’re introducing new AI tools for AdMob, Ask AdMob, agent skills and an MCP server",
+              "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+              "source_key": "blog.google",
+              "tier": "primary"
+            }
+          ]
+        },
+        {
+          "claim_id": "event-004-c2",
+          "event_id": "event-004",
+          "text": "AdMob agent skills can be installed now while the MCP server is in early testing",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": false,
+          "from_candidate_id": "c-1ae6fd8728ae",
+          "status": "supported",
+          "explanation": "The Next Web and Google's developer docs confirm availability status.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-ad7b49e69751",
+              "stance": "supports",
+              "excerpt": "It is in early testing and should reach more developers early next year.",
+              "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+              "source_key": "thenextweb.com",
+              "tier": "credible_secondary"
+            },
+            {
+              "evidence_id": "ev-4d5c10bed993",
+              "stance": "supports",
+              "excerpt": "To install agent skills for Google Mobile Ads SDK, run the following command",
+              "url": "https://developers.google.com/admob/ios/agent-skills",
+              "source_key": "developers.google.com",
+              "tier": "primary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [
+        {
+          "field": "status",
+          "original": "Google Unveils Ask AdMob, Agent Skills, and MCP Server",
+          "corrected": "Only agent skills are available; Ask AdMob and the MCP server are in testing",
+          "reason": "The Next Web reports the MCP server is in early testing",
+          "evidence_id": "ev-ad7b49e69751"
+        }
+      ],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Announced 16 Nov, two weeks before the 29 Nov Howl.Link coverage; outside the recent-news window.",
+      "limitations": [
+        "Announced 16 Nov 2026, outside the recent-news window; Howl.Link original unresolved (t.co publisher link)."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-004.json"
+    },
+    {
+      "event_id": "event-005",
+      "candidate_ids": [
+        "c-d3b6945b3779"
+      ],
+      "lead_candidate_id": "c-d3b6945b3779",
+      "original_titles": [
+        {
+          "candidate_id": "c-d3b6945b3779",
+          "title": "MCP Servers Now Carry Their Own Playbooks, and That Changes How Agents Use Tools",
+          "source_name": "DevOps.com"
+        }
+      ],
+      "normalized_title": "MCP servers carrying their own playbooks (DevOps.com analysis)",
+      "headline_accuracy": "unsupported",
+      "category": "ai_automation",
+      "event_summary": "DevOps.com analysis piece about MCP servers bundling usage guidance for agents; the article could not be retrieved.",
+      "original_event_date": {
+        "value": null,
+        "date_type": "unknown",
+        "evidence_id": null,
+        "basis": "none",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "DevOps.com",
+          "url": "https://devops.com/mcp-servers-now-carry-their-own-playbooks-and-that-changes-how-agents-use-tools",
+          "published_at": "2026-11-27T11:56:16Z",
+          "basis": "step02:google_news_rss_pubdate"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "unknown",
+        "freshness_class": "trending_technology",
+        "age_hours_min": null,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [],
+      "independent_source_count": 0,
+      "independent_credible_source_count": 0,
+      "evidence_origins": [],
+      "source_credibility": {
+        "best_supporting_tier": null,
+        "supporting_by_tier": {}
+      },
+      "verified_claims": [],
+      "partially_supported_claims": [],
+      "unverified_claims": [
+        {
+          "claim_id": "event-005-c1",
+          "event_id": "event-005",
+          "text": "MCP servers can now ship their own usage playbooks that agents load alongside the tools",
+          "claim_type": "feature_change",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-d3b6945b3779",
+          "status": "unverified",
+          "explanation": "DevOps.com returned HTTP 403 (not bypassed) and the HN search found nothing relevant.",
+          "contradiction_note": null,
+          "evidence": []
+        }
+      ],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "unverified",
+      "verification_confidence": "low",
+      "confidence_basis": "not every central claim has primary or credible secondary support",
+      "verification_reason": "No retrievable evidence for the claim.",
+      "limitations": [
+        "devops.com blocked automated access (403)."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-005.json"
+    },
+    {
+      "event_id": "event-006",
+      "candidate_ids": [
+        "c-6f97050d8025"
+      ],
+      "lead_candidate_id": "c-6f97050d8025",
+      "original_titles": [
+        {
+          "candidate_id": "c-6f97050d8025",
+          "title": "Google Antigravity’s Free Tier Drops From 5 Models to 1",
+          "source_name": "FourWeekMBA"
+        }
+      ],
+      "normalized_title": "Google Antigravity cut free and trial model access to one model on 2 Nov 2026",
+      "headline_accuracy": "corrected",
+      "category": "ai_automation",
+      "event_summary": "Antigravity removed Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b on 2 November 2026, leaving free and trial users with Gemini 3.8 Flash only.",
+      "original_event_date": {
+        "value": "2026-11-02",
+        "date_type": "event",
+        "evidence_id": "ev-78776328edce",
+        "basis": "excerpt",
+        "excerpt": "will remove Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b on November 2",
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJxM0V2Y1ViMHNpNGYzSUUyZUhVMDdnWERqcWYtYTU5aFNaUnFVUE80V040ZTMtUXdibnIxaDR5UmZHcDNMbGJDNnFIZGF2S2RWdElXYUx4ZkRXVjkydG9nSzY3bzRIcEl2Mk9qeVEyLTJTUGZKNEM1VWNqRVZ0aGp2Y0QtR2xySnc?oc=5",
+          "published_at": "2026-11-29T13:51:18Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "mixed-news.com",
+          "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+          "published_at": "2026-10-21T00:08:09Z",
+          "basis": "ev-78776328edce:article_meta:article:published_time"
+        },
+        {
+          "source": "nokiapoweruser.com",
+          "url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/",
+          "published_at": "2026-10-03T11:14:04Z",
+          "basis": "ev-c5490d6bf441:article_meta:article:published_time"
+        },
+        {
+          "source": "antigravity.google",
+          "url": "https://www.antigravity.google/blog/changes-to-antigravity-plans",
+          "published_at": "2026-05-19T17:37:00Z",
+          "basis": "ev-c9e1f2ada39b:article_json_ld"
+        }
+      ],
+      "date_notes": [
+        "event date is later than coverage published before it: check for a scheduled or planned event reported in advance"
+      ],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 654.3,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-78776328edce",
+          "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+          "source_key": "mixed-news.com",
+          "source_name": "MIXED News",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Mixed News report of Antigravity model documentation",
+          "evidence_ids": [
+            "ev-78776328edce"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 1
+        }
+      },
+      "verified_claims": [],
+      "partially_supported_claims": [
+        {
+          "claim_id": "event-006-c1",
+          "event_id": "event-006",
+          "text": "Google Antigravity's free tier now offers one model instead of five",
+          "claim_type": "pricing_change",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-6f97050d8025",
+          "status": "partially_supported",
+          "explanation": "Evidence confirms trial users are left with one model, but says four (not five) models were open to free or trial users.",
+          "contradiction_note": "The 'five models' count is contradicted: Mixed reports four models were open to free or trial users.",
+          "evidence": [
+            {
+              "evidence_id": "ev-78776328edce",
+              "stance": "supports",
+              "excerpt": "After November 2 a trial user is left with Gemini 3.8 Flash.",
+              "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+              "source_key": "mixed-news.com",
+              "tier": "credible_secondary"
+            },
+            {
+              "evidence_id": "ev-78776328edce",
+              "stance": "contradicts",
+              "excerpt": "Of the ten models listed, four are open to free or trial users, and three of those are the ones being removed.",
+              "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+              "source_key": "mixed-news.com",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [
+        {
+          "field": "statistic",
+          "original": "5 models to 1",
+          "corrected": "4 models (free or trial) to 1",
+          "reason": "Mixed News counts four models open to free or trial users",
+          "evidence_id": "ev-78776328edce"
+        },
+        {
+          "field": "headline",
+          "original": "Google Antigravity’s Free Tier Drops From 5 Models to 1",
+          "corrected": "Antigravity left free and trial users one model after 2 Nov (from four)",
+          "reason": "model count and timing differ from the headline",
+          "evidence_id": "ev-78776328edce"
+        }
+      ],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "low",
+      "confidence_basis": "not every central claim has primary or credible secondary support",
+      "verification_reason": "The change took effect on 2 Nov; the 29 Nov coverage is weeks later. The FourWeekMBA original was blocked (403).",
+      "limitations": [
+        "The official Antigravity plans post found is from May 2026 and does not state the November change."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-006.json"
+    },
+    {
+      "event_id": "event-007",
+      "candidate_ids": [
+        "c-f51d6676cc4e"
+      ],
+      "lead_candidate_id": "c-f51d6676cc4e",
+      "original_titles": [
+        {
+          "candidate_id": "c-f51d6676cc4e",
+          "title": "Which AI coding agents send your data by default and how to opt out",
+          "source_name": "Pasquale Pillitteri"
+        }
+      ],
+      "normalized_title": "Which AI coding agents send data by default (guide)",
+      "headline_accuracy": "unsupported",
+      "category": "ai_automation",
+      "event_summary": "Guide on telemetry defaults in AI coding agents; the page returned HTTP 520 twice.",
+      "original_event_date": {
+        "value": null,
+        "date_type": "unknown",
+        "evidence_id": null,
+        "basis": "none",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "Pasquale Pillitteri",
+          "url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+          "published_at": "2026-11-29T18:50:27Z",
+          "basis": "step02:google_news_rss_pubdate"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": null,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [],
+      "independent_source_count": 0,
+      "independent_credible_source_count": 0,
+      "evidence_origins": [],
+      "source_credibility": {
+        "best_supporting_tier": null,
+        "supporting_by_tier": {}
+      },
+      "verified_claims": [],
+      "partially_supported_claims": [],
+      "unverified_claims": [
+        {
+          "claim_id": "event-007-c1",
+          "event_id": "event-007",
+          "text": "Several AI coding agents send usage data by default and offer opt-out settings",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-f51d6676cc4e",
+          "status": "unverified",
+          "explanation": "The publisher page failed with HTTP 520 at prepare and at collect.",
+          "contradiction_note": null,
+          "evidence": []
+        }
+      ],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "unverified",
+      "verification_confidence": "low",
+      "confidence_basis": "not every central claim has primary or credible secondary support",
+      "verification_reason": "No retrievable evidence.",
+      "limitations": [
+        "Publisher page returned HTTP 520 twice; no other evidence was requested."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-007.json"
+    },
+    {
+      "event_id": "event-008",
+      "candidate_ids": [
+        "c-be5bf30687e2"
+      ],
+      "lead_candidate_id": "c-be5bf30687e2",
+      "original_titles": [
+        {
+          "candidate_id": "c-be5bf30687e2",
+          "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+          "source_name": "The Verge"
+        }
+      ],
+      "normalized_title": "Nvidia board reinstates Jensen Huang as CEO (23 Nov 2026)",
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "Nvidia's board unanimously reinstated Jensen Huang as president, CEO and board director on 23 November 2026, days after he resigned; The Verge's 30 Nov piece is follow-up analysis.",
+      "original_event_date": {
+        "value": "2026-11-23",
+        "date_type": "announcement",
+        "evidence_id": "ev-4fd9c7e1279b",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+          "published_at": "2026-11-30T04:10:30Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "pbs.org",
+          "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+          "published_at": "2026-11-23T14:10:52Z",
+          "basis": "ev-03f268fcf43c:article_meta:article:published_time"
+        },
+        {
+          "source": "nvidianews.nvidia.com",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "published_at": "2026-11-23T00:00:00Z",
+          "basis": "ev-4fd9c7e1279b:trafilatura_heuristic"
+        },
+        {
+          "source": "npr.org",
+          "url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
+          "published_at": "2026-11-23T00:00:00Z",
+          "basis": "ev-7beaec480e53:article_meta:date"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 150.3,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "primary_source": {
+        "evidence_id": "ev-4fd9c7e1279b",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+        "source_key": "nvidianews.nvidia.com",
+        "source_name": "NVIDIA Newsroom",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-03f268fcf43c",
+          "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+          "source_key": "pbs.org",
+          "source_name": "PBS News",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-4fd9c7e1279b",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "source_key": "nvidianews.nvidia.com",
+          "source_name": "NVIDIA Newsroom",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Nvidia press release",
+          "evidence_ids": [
+            "ev-4fd9c7e1279b"
+          ]
+        },
+        {
+          "origin_id": "o2",
+          "description": "PBS / AP reporting",
+          "evidence_ids": [
+            "ev-03f268fcf43c"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "credible_secondary": 1,
+          "primary": 1
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-008-c1",
+          "event_id": "event-008",
+          "text": "Nvidia's board reinstated Jensen Huang as CEO",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-be5bf30687e2",
+          "status": "supported",
+          "explanation": "Nvidia's own release and PBS confirm the reinstatement.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-4fd9c7e1279b",
+              "stance": "supports",
+              "excerpt": "Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+              "source_key": "nvidianews.nvidia.com",
+              "tier": "primary"
+            },
+            {
+              "evidence_id": "ev-03f268fcf43c",
+              "stance": "supports",
+              "excerpt": "In a surprise move, Nvidia's board on Monday reinstated CEO Jensen Huang",
+              "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+              "source_key": "pbs.org",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "The reinstatement happened on 23 Nov, a week before The Verge's analysis; the upcoming congressional testimony is tracked as event-011.",
+      "limitations": [
+        "The Verge original could not be resolved (title not found in its feed or sitemaps)."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-008.json"
+    },
+    {
+      "event_id": "event-013",
+      "candidate_ids": [
+        "c-dcb50968e41e"
+      ],
+      "lead_candidate_id": "c-dcb50968e41e",
+      "original_titles": [
+        {
+          "candidate_id": "c-dcb50968e41e",
+          "title": "ElevenLabs weighs raising new funding at a valuation of up to $33 billion",
+          "source_name": "jawlah.co"
+        }
+      ],
+      "normalized_title": "ElevenLabs in early talks to raise at a $33B valuation (Bloomberg, 25 Nov 2026)",
+      "headline_accuracy": "accurate",
+      "category": "entrepreneurship_business",
+      "event_summary": "Bloomberg reported on 25 November 2026 that ElevenLabs is in early talks to raise at a $33 billion valuation, with the process planned for Q1 2027. ElevenLabs declined to comment.",
+      "original_event_date": {
+        "value": "2026-11-25T20:08:11Z",
+        "date_type": "publication",
+        "evidence_id": "ev-04b0831d0c05",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Earliest fetched report of the Bloomberg story."
+      },
+      "publication_dates": [
+        {
+          "source": "jawlah.co",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Gby1VWWxjbE1JbzJjV3J2dkFLM1dhOGNlSXJsd3c5ZHdYemo3ZGRvRm1IZXVsZWRHZkNTWTQ2OA?oc=5",
+          "published_at": "2026-11-29T10:42:53Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "in.investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381",
+          "published_at": "2026-11-25T20:08:11Z",
+          "basis": "ev-04b0831d0c05:article_json_ld"
+        },
+        {
+          "source": "techfundingnews.com",
+          "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+          "published_at": "2026-11-26T09:08:54Z",
+          "basis": "ev-2bf84d3bb069:article_meta:article:published_time"
+        },
+        {
+          "source": "sifted.eu",
+          "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+          "published_at": "2026-11-26T00:00:00Z",
+          "basis": "ev-aff33023efdc:trafilatura_heuristic"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 106.1,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-2bf84d3bb069",
+          "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+          "source_key": "techfundingnews.com",
+          "source_name": "Tech Funding News",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-aff33023efdc",
+          "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+          "source_key": "sifted.eu",
+          "source_name": "Sifted",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Bloomberg report, relayed by Investing.com, Tech Funding News and Sifted",
+          "evidence_ids": [
+            "ev-04b0831d0c05",
+            "ev-2bf84d3bb069",
+            "ev-aff33023efdc"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 2
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-013-c1",
+          "event_id": "event-013",
+          "text": "ElevenLabs is in early talks to raise funding at a valuation of up to $33 billion",
+          "claim_type": "valuation",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-dcb50968e41e",
+          "status": "supported",
+          "explanation": "Three outlets relay the same Bloomberg report.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-2bf84d3bb069",
+              "stance": "supports",
+              "excerpt": "is in early talks to raise fresh capital at a valuation of $33 billion, up from $22 billion, according to Bloomberg",
+              "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+              "source_key": "techfundingnews.com",
+              "tier": "credible_secondary"
+            },
+            {
+              "evidence_id": "ev-aff33023efdc",
+              "stance": "supports",
+              "excerpt": "is in early talks with investors about a new funding round that could value the company at $33bn",
+              "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+              "source_key": "sifted.eu",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "medium",
+      "confidence_basis": "central claims supported by a single credible secondary origin",
+      "verification_reason": "Reported on 25 Nov, more than 72 hours before now; jawlah.co's 29 Nov item is a late re-report.",
+      "limitations": [
+        "jawlah.co blocked automated access (403); Bloomberg original not fetched."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-013.json"
+    },
+    {
+      "event_id": "event-016",
+      "candidate_ids": [
+        "c-762fe5bcf327"
+      ],
+      "lead_candidate_id": "c-762fe5bcf327",
+      "original_titles": [
+        {
+          "candidate_id": "c-762fe5bcf327",
+          "title": "GenUI SDK for Flutter Orchestrates Real-Time Agentic Interfaces While Introducing New UI-State Attack Surfaces + Video",
+          "source_name": "Howl.Link"
+        }
+      ],
+      "normalized_title": "Flutter's GenUI SDK for agent-generated interfaces (alpha, updated May 2026)",
+      "headline_accuracy": "unsupported",
+      "category": "web_mobile_development",
+      "event_summary": "The Flutter team's GenUI SDK builds UIs from an app's widget catalog based on agent output; it is not new this week, and the security claim in the Howl.Link headline is unsupported.",
+      "original_event_date": {
+        "value": "2026-05-14",
+        "date_type": "publication",
+        "evidence_id": "ev-18ca6d5974c2",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Latest major update post found."
+      },
+      "publication_dates": [
+        {
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qcGhfZkRDRGZhWlZreEZXa25QTk9tc1RBT0xYaXFxUmRwX1NOeUx4dDBabGF0QU9TeHQ0?oc=5",
+          "published_at": "2026-11-28T21:42:16Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "flutter.dev",
+          "url": "https://flutter.dev/blog/new-updates-to-a2ui-and-flutters-genui-package",
+          "published_at": "2026-05-14T00:00:00Z",
+          "basis": "ev-18ca6d5974c2:trafilatura_heuristic"
+        },
+        {
+          "source": "docs.flutter.dev",
+          "url": "https://docs.flutter.dev/ai/genui",
+          "published_at": "2026-08-19T00:00:00Z",
+          "basis": "ev-5940e3387ace:trafilatura_heuristic"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 4782.3,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "primary_source": {
+        "evidence_id": "ev-5940e3387ace",
+        "url": "https://docs.flutter.dev/ai/genui",
+        "source_key": "docs.flutter.dev",
+        "source_name": null,
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-18ca6d5974c2",
+          "url": "https://flutter.dev/blog/new-updates-to-a2ui-and-flutters-genui-package",
+          "source_key": "flutter.dev",
+          "source_name": null,
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-5940e3387ace",
+          "url": "https://docs.flutter.dev/ai/genui",
+          "source_key": "docs.flutter.dev",
+          "source_name": null,
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Flutter official docs and blog",
+          "evidence_ids": [
+            "ev-5940e3387ace",
+            "ev-18ca6d5974c2"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 2
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-016-c1",
+          "event_id": "event-016",
+          "text": "Google's Flutter team released the GenUI SDK for building agent-generated user interfaces",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-762fe5bcf327",
+          "status": "supported",
+          "explanation": "Official Flutter docs and blog.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-5940e3387ace",
+              "stance": "supports",
+              "excerpt": "Learn how to use GenUI SDK for Flutter to build more interactive experiences for applications and chatbots.",
+              "url": "https://docs.flutter.dev/ai/genui",
+              "source_key": "docs.flutter.dev",
+              "tier": "primary"
+            },
+            {
+              "evidence_id": "ev-18ca6d5974c2",
+              "stance": "supports",
+              "excerpt": "The latest release of genui introduces several architectural changes to the framework.",
+              "url": "https://flutter.dev/blog/new-updates-to-a2ui-and-flutters-genui-package",
+              "source_key": "flutter.dev",
+              "tier": "primary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [
+        {
+          "claim_id": "event-016-c2",
+          "event_id": "event-016",
+          "text": "GenUI introduces new UI-state attack surfaces",
+          "claim_type": "other",
+          "assertion_type": "opinion",
+          "central": false,
+          "from_candidate_id": "c-762fe5bcf327",
+          "status": "unverified",
+          "explanation": "No fetched evidence discusses UI-state attack surfaces.",
+          "contradiction_note": null,
+          "evidence": []
+        }
+      ],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "The SDK and its last major update predate the recent window; the Howl.Link item could not be resolved (t.co publisher link).",
+      "limitations": [
+        "SDK and its last major update predate the window; Howl.Link original unresolved; no evidence for the security claim."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-016.json"
+    },
+    {
+      "event_id": "event-017",
+      "candidate_ids": [
+        "c-d8b48ab56a7a"
+      ],
+      "lead_candidate_id": "c-d8b48ab56a7a",
+      "original_titles": [
+        {
+          "candidate_id": "c-d8b48ab56a7a",
+          "title": "Ghost launches Core, an AI computer without a screen",
+          "source_name": "Denkstrom"
+        }
+      ],
+      "normalized_title": "Ghost launched Core, a $3,499 screenless AI computer, on 5 Oct 2026",
+      "headline_accuracy": "corrected",
+      "category": "ai_automation",
+      "event_summary": "Ghost, founded by 19-year-old Zain Javaid with $11M in funding, opened preorders for Core, a $3,499 screenless computer for running personal AI agents, on 5 October 2026.",
+      "original_event_date": {
+        "value": "2026-10-05T18:07:07Z",
+        "date_type": "announcement",
+        "evidence_id": "ev-0740e94eddfe",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "Denkstrom",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVW5YTzFyTEJiMHhNTV9CNXZ5ZFV4X0VaRXhyT3V0YWZwTkpIWW9kdnNiVnQ2X3Z2UFQ0al9tWVl3d21LYTdrN245aUxTUTFxOUhkelpfN0VjdFRhWk5TRXo0VkdMcEYyZVhtYTFqcVNjb2p6ZkhCUlRTT2dIOU9EelhCSQ?oc=5",
+          "published_at": "2026-11-28T21:47:00Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+          "published_at": "2026-10-05T18:07:07Z",
+          "basis": "ev-0740e94eddfe:article_meta:article:published_time"
+        },
+        {
+          "source": "ibtimes.co.uk",
+          "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+          "published_at": "2026-10-06T14:10:54Z",
+          "basis": "ev-095723399f50:article_meta:article:published_time"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 1332.1,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-0740e94eddfe",
+          "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+          "source_key": "techcrunch.com",
+          "source_name": "TechCrunch",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-095723399f50",
+          "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+          "source_key": "ibtimes.co.uk",
+          "source_name": "International Business Times UK",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "TechCrunch",
+          "evidence_ids": [
+            "ev-0740e94eddfe"
+          ]
+        },
+        {
+          "origin_id": "o2",
+          "description": "IBTimes UK",
+          "evidence_ids": [
+            "ev-095723399f50"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 2
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-017-c1",
+          "event_id": "event-017",
+          "text": "Ghost launched Core, a $3,499 AI computer without a screen",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-d8b48ab56a7a",
+          "status": "supported",
+          "explanation": "TechCrunch and IBTimes UK report the launch.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-095723399f50",
+              "stance": "supports",
+              "excerpt": "launches Core, a $3,499 screenless computer designed to run AI agents continuously",
+              "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+              "source_key": "ibtimes.co.uk",
+              "tier": "credible_secondary"
+            },
+            {
+              "evidence_id": "ev-0740e94eddfe",
+              "stance": "supports",
+              "excerpt": "Core costs $3,499.",
+              "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+              "source_key": "techcrunch.com",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [
+        {
+          "field": "date",
+          "original": "launches (reported 28 Nov 2026)",
+          "corrected": "launched 5 Oct 2026",
+          "reason": "TechCrunch launch coverage date",
+          "evidence_id": "ev-0740e94eddfe"
+        },
+        {
+          "field": "headline",
+          "original": "Ghost launches Core, an AI computer without a screen",
+          "corrected": "Ghost launched Core in October 2026",
+          "reason": "presented as new but the launch was 5 Oct",
+          "evidence_id": "ev-0740e94eddfe"
+        }
+      ],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 2 independent credible origins",
+      "verification_reason": "Launched 5 Oct; the 28 Nov Denkstrom item reports a nearly two-month-old launch as news.",
+      "limitations": [
+        "Launched 5 Oct 2026; Denkstrom original unresolved (response too large)."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-017.json"
+    },
+    {
+      "event_id": "event-018",
+      "candidate_ids": [
+        "c-0f328468d696"
+      ],
+      "lead_candidate_id": "c-0f328468d696",
+      "original_titles": [
+        {
+          "candidate_id": "c-0f328468d696",
+          "title": "Agrani Labs eyes 2028 launch for homegrown AI chip",
+          "source_name": "The Times of India"
+        }
+      ],
+      "normalized_title": "Agrani Labs targets 2028 market launch for its data-centre AI GPU",
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "At a Groww event on 28 November 2026, Agrani Labs CEO Dheemanth Nagaraj reportedly said the company aims to bring its data-centre AI GPU to market in 2028.",
+      "original_event_date": {
+        "value": "2026-11-29T15:43:31Z",
+        "date_type": "publication",
+        "evidence_id": "ev-fce1ac3da063",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRWSmZmMTFWUlRuVGVfdFpNWV9NTWRwNWd5NG02aHg2TWp0ZGg3TEhLQkFuUlRmdk9pX0FCcDJZMEZSTjgyUWNuamtRVXdWLXJzUUhqQmFfVmh6VFNqTGlqUWI4UFJPY1N1TTJiQmFsRGowYzcycEpiYWJNY25xb0VOX0hqeE5mb1JObkFCQWJXSmVJZ3ZOY2E2bzQwTEpZc1FXMjd3Rk9JeC1nYnpmb2p0b0dzeWtFY0V0aERGUEhGVW9MNUJKQ0xyU3JvVGxrcVHSAdcBQVVfeXFMTzhLQkNaZVYwcGRmSGNaNHZQUFlBdnNhS1FlbDZKOWRWc29QQ0Vab2lGc1pmRTlGN25WdzNQSHIySVk3ZDFDZ1NvMDNFX0k4MTFJTE5tZElCLTZJSHdmZldGengwcWVrMGR3VDZMV2NGdHdMdmJuNzZBMVEzMUxZejBEa1NhUDZpZWxPRjRHRjhKQk96Y3pwMkJFNkNfWWdpWEJkQXAzajNDY29wTmtRWjFSdXZ3bE5uUWstYVViQnJkamJSUmx4RWVkd09td19GWHAxTTJMMW8?oc=5",
+          "published_at": "2026-11-29T14:47:00Z",
+          "basis": "step02:google_news_rss_pubdate"
+        },
+        {
+          "source": "emergent.sh",
+          "url": "https://emergent.sh/news/agrani-labs-eyes-2028-launch-homegrown-ai",
+          "published_at": "2026-11-29T15:11:27Z",
+          "basis": "ev-1fb7f022e106:article_json_ld"
+        },
+        {
+          "source": "newsforagent.com",
+          "url": "https://newsforagent.com/news/2026-11-29/agrani-labs-ai-gpu-2028-launch",
+          "published_at": "2026-11-29T15:43:31Z",
+          "basis": "ev-fce1ac3da063:article_meta:article:published_time"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 14.5,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-fce1ac3da063",
+          "url": "https://newsforagent.com/news/2026-11-29/agrani-labs-ai-gpu-2028-launch",
+          "source_key": "newsforagent.com",
+          "source_name": "News for Agent",
+          "tier": "community",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 0,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "NewsForAgent news desk",
+          "evidence_ids": [
+            "ev-fce1ac3da063"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "community",
+        "supporting_by_tier": {
+          "community": 1
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-018-c1",
+          "event_id": "event-018",
+          "text": "Agrani Labs plans to launch its homegrown data-centre AI chip in 2028",
+          "claim_type": "product_launch",
+          "assertion_type": "company_claim",
+          "central": true,
+          "from_candidate_id": "c-0f328468d696",
+          "status": "supported",
+          "explanation": "Only community/low-confidence sources carry the quote; the Times of India original and NewsBytes were not retrievable.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-fce1ac3da063",
+              "stance": "supports",
+              "excerpt": "when we get to market in 2028, it will also be one of the primary sovereign providers for the country",
+              "url": "https://newsforagent.com/news/2026-11-29/agrani-labs-ai-gpu-2028-launch",
+              "source_key": "newsforagent.com",
+              "tier": "community"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "unverified",
+      "verification_confidence": "low",
+      "confidence_basis": "not every central claim has primary or credible secondary support",
+      "verification_reason": "No primary or credible secondary source could be retrieved for the 2028 claim.",
+      "limitations": [
+        "Times of India original unresolved; newsbytesapp returned 403; emergent.sh content appears machine-written and speculative."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-018.json"
+    },
+    {
+      "event_id": "event-021",
+      "candidate_ids": [
+        "c-c2d584155c95"
+      ],
+      "lead_candidate_id": "c-c2d584155c95",
+      "original_titles": [
+        {
+          "candidate_id": "c-c2d584155c95",
+          "title": "A $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse",
+          "source_name": "finance.biggo.com"
+        }
+      ],
+      "normalized_title": "Lovable says annualized revenue passed $600M (disclosed 24 Sep 2026)",
+      "headline_accuracy": "corrected",
+      "category": "saas_product_engineering",
+      "event_summary": "Lovable co-founder and CTO Fabian Hedin said at HumanX Amsterdam on 24 September 2026 that revenue had reached $600M. BigGo's 28 Nov piece revisits that figure.",
+      "original_event_date": {
+        "value": "2026-09-24T13:45:39Z",
+        "date_type": "statement",
+        "evidence_id": "ev-dc7d83028b3d",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [
+        {
+          "source": "finance.biggo.com",
+          "url": "https://finance.biggo.com/news/9daf6651f27739a2",
+          "published_at": "2026-11-28T13:08:25Z",
+          "basis": "step02:article_meta:article:published_time"
+        },
+        {
+          "source": "finance.biggo.com",
+          "url": "https://finance.biggo.com/news/9daf6651f27739a2",
+          "published_at": "2026-11-28T13:08:25Z",
+          "basis": "ev-451785571521:article_meta:article:published_time"
+        },
+        {
+          "source": "thenextweb.com",
+          "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+          "published_at": "2026-09-24T13:45:39Z",
+          "basis": "ev-dc7d83028b3d:article_meta:article:published_time"
+        },
+        {
+          "source": "theaiinsider.tech",
+          "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+          "published_at": "2026-09-25T14:29:42Z",
+          "basis": "ev-e0f56938b2e8:article_meta:article:published_time"
+        }
+      ],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "recent_news",
+        "age_hours_min": 1600.5,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-dc7d83028b3d",
+          "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+          "source_key": "thenextweb.com",
+          "source_name": "TNW | Artificial-intelligence",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-e0f56938b2e8",
+          "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+          "source_key": "theaiinsider.tech",
+          "source_name": "AI Insider",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "The Next Web",
+          "evidence_ids": [
+            "ev-dc7d83028b3d"
+          ]
+        },
+        {
+          "origin_id": "o2",
+          "description": "The AI Insider",
+          "evidence_ids": [
+            "ev-e0f56938b2e8"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 2
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-021-c1",
+          "event_id": "event-021",
+          "text": "Lovable's annualized revenue run rate is about $600 million",
+          "claim_type": "financial_market",
+          "assertion_type": "company_claim",
+          "central": true,
+          "from_candidate_id": "c-c2d584155c95",
+          "status": "supported",
+          "explanation": "Company-reported figure, reported by The Next Web and The AI Insider.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-dc7d83028b3d",
+              "stance": "supports",
+              "excerpt": "A sked for Lovable’s current revenue, he said it was $600m.",
+              "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+              "source_key": "thenextweb.com",
+              "tier": "credible_secondary"
+            },
+            {
+              "evidence_id": "ev-e0f56938b2e8",
+              "stance": "supports",
+              "excerpt": "has surpassed $600 million in annual run-rate revenue, co-founder Fabian Hedin said",
+              "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+              "source_key": "theaiinsider.tech",
+              "tier": "credible_secondary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [
+        {
+          "field": "statistic",
+          "original": "A $600M Vibe-Coding Platform",
+          "corrected": "about $600M in annualized revenue (company-reported), not a valuation",
+          "reason": "the figure is a revenue run rate",
+          "evidence_id": "ev-e0f56938b2e8"
+        },
+        {
+          "field": "headline",
+          "original": "A $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse",
+          "corrected": "Lovable, at about $600M annualized revenue (disclosed in September)",
+          "reason": "$600M is revenue run rate, disclosed two months earlier",
+          "evidence_id": "ev-dc7d83028b3d"
+        }
+      ],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 2 independent credible origins",
+      "verification_reason": "The $600M figure was disclosed in September; the 28 Nov item is not a new development.",
+      "limitations": [
+        "Company-reported, unaudited figure."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-021.json"
+    },
+    {
+      "event_id": "event-027",
+      "candidate_ids": [
+        "c-152a66ba122a"
+      ],
+      "lead_candidate_id": "c-152a66ba122a",
+      "original_titles": [
+        {
+          "candidate_id": "c-152a66ba122a",
+          "title": "Npflared – Serverless NPM registry on top of Cloudflare",
+          "source_name": "github.com"
+        }
+      ],
+      "normalized_title": "Npflared: open-source npm registry hostable on Cloudflare (project since Dec 2024)",
+      "headline_accuracy": "accurate",
+      "category": "web_mobile_development",
+      "event_summary": "Npflared is an open-source npm registry fully hostable on Cloudflare. The project dates from December 2024 and has no GitHub releases; the 28 Nov HN post resurfaced it.",
+      "original_event_date": {
+        "value": "2024-12-06T20:07:41Z",
+        "date_type": "release",
+        "evidence_id": "ev-e28910811182",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "publication_dates": [],
+      "date_notes": [],
+      "freshness_status": {
+        "status": "stale",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 17362.1,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "primary_source": {
+        "evidence_id": "ev-e28910811182",
+        "url": "https://github.com/Thomascogez/npflared",
+        "source_key": "github.com",
+        "source_name": "Thomascogez",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "github_repository"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-e28910811182",
+          "url": "https://github.com/Thomascogez/npflared",
+          "source_key": "github.com",
+          "source_name": "Thomascogez",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "github_repository"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "evidence_origins": [
+        {
+          "origin_id": "o1",
+          "description": "Project repository",
+          "evidence_ids": [
+            "ev-e28910811182"
+          ]
+        }
+      ],
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verified_claims": [
+        {
+          "claim_id": "event-027-c1",
+          "event_id": "event-027",
+          "text": "Npflared is an open-source npm registry fully hostable on Cloudflare",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-152a66ba122a",
+          "status": "supported",
+          "explanation": "Repository description.",
+          "contradiction_note": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-e28910811182",
+              "stance": "supports",
+              "excerpt": "Open source npm registry fully hostable on Cloudflare",
+              "url": "https://github.com/Thomascogez/npflared",
+              "source_key": "github.com",
+              "tier": "primary"
+            }
+          ]
+        }
+      ],
+      "partially_supported_claims": [],
+      "unverified_claims": [],
+      "contradicted_claims": [],
+      "corrections": [],
+      "new_development": null,
+      "verification_status": "outdated",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "The project is about two years old with no new release; resurfacing on HN is not a new development.",
+      "limitations": [
+        "Repository created Dec 2024 with no GitHub releases; the 28 Nov HN post is a resurfacing, not a new development."
+      ],
+      "verified_at": "2026-11-30T06:15:24Z",
+      "eligible_for_topic_selection": false,
+      "evidence_file": "evidence/event-027.json"
+    }
+  ]
+}

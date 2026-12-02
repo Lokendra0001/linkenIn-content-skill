@@ -1,0 +1,358 @@
+# Format selection — enabled formats, scoring, asset subtypes, generation capabilities and policy.
+# Authoritative for: which formats may be used, how Claude scores them, which creative asset subtypes
+# each format allows, how each subtype can be produced, and which generation capabilities exist.
+# Claude chooses the format per post (Step 06); guidance below is recommendation, not a mandatory mapping.
+# Used by: Steps 06, 08, 09, 11
+version: 2
+
+# What LinkedIn actually receives when the post is published (the publishing format).
+# linkedin_content is the Posts API content type a publishing integration would use; Step 10
+# confirms it against the live API before anything is exported. asset_count is the number of
+# generated deliverables Step 08 produces for that publishing format.
+publishing_media_types:
+  text:        { linkedin_content: none,       asset_count: { min: 0, max: 0 } }   # commentary only
+  image:       { linkedin_content: media,      asset_count: { min: 1, max: 1 } }   # one image
+  multi_image: { linkedin_content: multiImage, asset_count: { min: 2, max: 20 } }  # several images
+  video:       { linkedin_content: media,      asset_count: { min: 1, max: 1 } }
+  document:    { linkedin_content: media,      asset_count: { min: 1, max: 1 } }   # one PDF, shown as a swipeable carousel
+  article:     { linkedin_content: article,    asset_count: { min: 0, max: 0 } }   # external link with preview
+
+# Format categories Claude evaluates. Each maps to the publishing format(s) it can publish as and
+# the creative asset subtypes it allows. A creative style is a subtype, never a publishing format.
+formats:
+  - id: text_post
+    enabled: true
+    media_types: [text]
+    asset_subtypes: [text_only]
+    guidance: >-
+      Used rarely (at most one per run): a short news flash whose whole story fits in 2-4 lines (a quick update,
+      a short announcement, a people move) and that no visual would explain better. The post is those few lines
+      and nothing else (writing.text_post in content-preferences.yaml). Anything that needs explaining gets a
+      visual format instead.
+  # Disabled (user's decision, 2026-12-02): a standalone generated picture does not carry the news. When a post
+  # needs an image, it is an infographic; otherwise text, a carousel, a video or an article link.
+  - id: single_image
+    enabled: false
+    media_types: [image]
+    asset_subtypes: [editorial_image, conceptual_illustration, photorealistic_editorial_image, product_showcase,
+                     news_announcement_graphic, code_generated_visual, official_visual_asset]
+    guidance: >-
+      Simple news, announcements, launches and industry developments: one premium image that captures the central
+      message and attracts attention, with minimal or no text, while the caption explains the story.
+  - id: infographic
+    enabled: true
+    media_types: [image, document]   # one graphic as an image, or a multi-page graphic as a PDF
+    asset_subtypes: [timeline, process_workflow, architecture_diagram, decision_framework, checklist,
+                     comparison_table, data_chart, layered_diagram, ecosystem_map]
+    guidance: >-
+      The only image format. Use it when statistics, comparisons, workflows, architectures, timelines or a release's
+      key facts genuinely become clearer as a structured visual. Never a decorative picture.
+  - id: multi_image
+    enabled: false                   # disabled with single_image: images are infographics only
+    media_types: [multi_image]
+    asset_subtypes: [image_series, before_after_comparison, feature_set]
+    guidance: Several independent visual concepts, related examples or comparisons; each image must add value.
+  - id: document_carousel
+    enabled: true
+    media_types: [document]
+    asset_subtypes: [educational_carousel, step_by_step_guide, checklist_document, framework_breakdown,
+                     comparison_document]
+    guidance: >-
+      Detailed guides, structured checklists, frameworks, multi-feature releases and multi-step explanations read
+      in sequence, page by page.
+  - id: video
+    enabled: true
+    media_types: [video]
+    asset_subtypes: [kinetic_news_brief, motion_graphics_explainer, animated_workflow, animated_data_story,
+                     product_demonstration, generated_footage]
+    guidance: >-
+      Launches and announcements with a few punchy facts (kinetic news brief), changes, flows and before/after
+      stories, numbers that move (animated data story), and how something works step by step. Motion design in
+      HyperFrames; strong for brand and product news.
+  - id: article_link
+    enabled: true
+    media_types: [article]
+    asset_subtypes: [link_preview]
+    guidance: Research papers, official documentation or publications the reader should open; always with original context.
+
+# Creative asset subtypes. production_routes lists alternative ways to produce the subtype; a
+# route is usable only when every capability in it is usable. Flags make scripts check facts:
+#   synthetic                  the asset is AI-generated imagery: disclosure is considered
+#   requires_dated_claims      every dated item must cite an approved claim (no unsupported timelines)
+#   requires_verified_data     every value must cite an approved claim containing it (no fabricated charts)
+#   requires_authentic_source  the asset must come from an official or permitted source
+#   requires_resource_url      the post links an approved evidence URL
+asset_subtypes:
+  text_only:                      { production_routes: [[]], purpose: "No visual: the caption carries the whole post." }
+  # single_image: one picture that carries the central message; the caption explains the news.
+  editorial_image:                { synthetic: true, production_routes: [[codex_imagegen]], purpose: "Premium editorial image or magazine-style cover visual that captures the central idea of a news story or development, with minimal or no text." }
+  conceptual_illustration:        { synthetic: true, production_routes: [[codex_imagegen], [headless_browser_render], [hf_inference_image], [pollinations_image], [self_hosted_image]], purpose: "Illustration or visual metaphor for an abstract idea, trend or consequence, with minimal or no text." }
+  photorealistic_editorial_image: { synthetic: true, production_routes: [[codex_imagegen], [hf_inference_image], [pollinations_image], [self_hosted_image]], purpose: "Realistic or cinematic scene that sets the mood of a story; never presented as a photo of a real event, person or product." }
+  product_showcase:               { synthetic: true, production_routes: [[codex_imagegen]], purpose: "A product or device presented as a hero visual for a launch or update; never a fabricated interface, screenshot or official product photo." }
+  news_announcement_graphic:      { synthetic: true, production_routes: [[codex_imagegen]], purpose: "Bold announcement visual: a striking image with a short headline or key name, date or number; not an explanation." }
+  code_generated_visual:          { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "A simple designed graphic, such as a single statement or one key figure." }
+  official_visual_asset:          { requires_authentic_source: true, production_routes: [[authentic_asset_retrieval]], purpose: "An authentic official image, logo or screenshot from a permitted source." }
+  # infographic: structured visual explanation; only when structure helps the reader understand.
+  timeline:                       { requires_dated_claims: true, production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Dated sequence of verified events." }
+  process_workflow:               { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Steps of a workflow or process." }
+  architecture_diagram:           { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Technical diagram: components of a system and how they connect." }
+  decision_framework:             { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Criteria or paths that lead to a decision." }
+  checklist:                      { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Short list of actions or checks." }
+  comparison_table:               { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Side-by-side comparison of options on the same criteria." }
+  data_chart:                     { requires_verified_data: true, production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Data visualization of comparable verified numbers." }
+  layered_diagram:                { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Technical diagram of layers or a stack." }
+  ecosystem_map:                  { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "Players or parts of an ecosystem and their relationships." }
+  # multi_image
+  image_series:                   { production_routes: [[codex_imagegen], [headless_browser_render], [hf_inference_image]], purpose: "Several images, each a separate visual idea worth its own slot." }
+  before_after_comparison:        { production_routes: [[codex_imagegen], [headless_browser_render]], purpose: "A before and an after, shown as separate images." }
+  feature_set:                    { production_routes: [[codex_imagegen], [headless_browser_render], [authentic_asset_retrieval]], purpose: "One image per feature of a release." }
+  # document_carousel: page images packed into one PDF.
+  educational_carousel:           { production_routes: [[codex_imagegen], [headless_browser_render], [python_pdf_library]], purpose: "A concept taught page by page." }
+  step_by_step_guide:             { production_routes: [[codex_imagegen], [headless_browser_render], [python_pdf_library]], purpose: "A procedure the reader follows in order." }
+  checklist_document:             { production_routes: [[codex_imagegen], [headless_browser_render], [python_pdf_library]], purpose: "A checklist too long for one image." }
+  framework_breakdown:            { production_routes: [[codex_imagegen], [headless_browser_render], [python_pdf_library]], purpose: "A framework explained part by part." }
+  comparison_document:            { production_routes: [[codex_imagegen], [headless_browser_render], [python_pdf_library]], purpose: "A detailed comparison across several pages." }
+  # video: motion design. Claude composes it in HyperFrames (HTML + GSAP, optionally three.js): kinetic type,
+  # self-drawing diagrams and charts, approved logos, optional Codex-generated layers, music and sound effects.
+  animated_workflow:              { production_routes: [[hyperframes_render], [hyperframes_render, codex_imagegen]], purpose: "A workflow whose movement is the point: steps light up, data flows, pieces connect." }
+  motion_graphics_explainer:      { production_routes: [[hyperframes_render], [hyperframes_render, codex_imagegen]], purpose: "An explainer where motion shows change or relationships, with kinetic captions instead of a voice." }
+  kinetic_news_brief:             { production_routes: [[hyperframes_render], [hyperframes_render, codex_imagegen]], purpose: "A fast, punchy announcement: the brand's real logo, the headline facts and numbers landing in rhythm." }
+  animated_data_story:            { production_routes: [[hyperframes_render]], purpose: "Numbers that count up and charts that draw themselves; the change over time is the story." }
+  product_demonstration:          { requires_authentic_source: true, production_routes: [[authentic_asset_retrieval, ffmpeg_encode]], purpose: "Real footage or screenshots of a product in use." }
+  generated_footage:              { synthetic: true, production_routes: [[hosted_video_generation]], purpose: "Generated video footage (paid; blocked by default)." }
+  link_preview:                   { requires_resource_url: true, production_routes: [[]], purpose: "A link to a resource the reader should open." }
+
+# Editorial scoring of each format against the content strategy. Claude scores; scripts check the
+# ranges and add the totals. Scores are reasoned editorial assessments, not engagement statistics.
+scoring:
+  max_total_score: 100
+  minimum_selection_score: 60     # the primary format and the fallback must reach this
+  criteria:
+    - id: communication_effectiveness
+      max_score: 25
+      note: How clearly the format carries the primary message and supporting messages.
+    - id: audience_suitability
+      max_score: 15
+      note: Fit with the audience's knowledge level, reading effort and how they consume LinkedIn.
+    - id: structure_compatibility
+      max_score: 15
+      note: >-
+        Fit with the content's real shape. One central message fits a single image or a text post fully (score
+        it high); structured formats score high only when the content genuinely has stages, comparisons or data.
+    - id: visual_value
+      max_score: 15
+      note: >-
+        What the medium adds over plain text. A premium editorial image that captures the central idea and stops
+        the scroll is real visual value, as much as a diagram. For text-only, score whether leaving visuals out
+        costs the reader anything (high when visuals would add nothing).
+    - id: production_feasibility
+      max_score: 15
+      note: Can it be produced professionally with usable capabilities before the topic's use_by.
+    - id: factual_clarity
+      max_score: 10
+      note: >-
+        Keeps claims, attributions and limitations visible and accurate; no unsupported data or visuals. Facts the
+        caption carries count fully: the media does not need to show them.
+    - id: originality_diversity
+      max_score: 5
+      note: Adds value beyond the source coverage; secondary preference for format diversity when history exists.
+
+# Generation capabilities Step 08 could use. Step 06 only inspects them: it detects local tools and
+# whether credentials are set (never their values) and calls no provider. Status:
+#   available              every local requirement detected (not test-rendered)
+#   configured_unverified  hosted provider credentials present; not called, quota unknown
+#   not_configured         a requirement is missing
+#   disabled               enabled: false here
+#   blocked_by_policy      paid, and production_policy.allow_paid_providers is false
+#   unknown                no detection rule
+# requires (binary, path, glob, python_module, env): every entry must hold; an entry with any_of holds when one alternative holds.
+generation_capabilities:
+  - id: codex_imagegen
+    kind: local_tool
+    method: ai_image_generation
+    cost_class: free_local
+    enabled: true
+    produces: [png]
+    note: >-
+      The codex-imagegen Claude Code plugin, run by Claude in Step 08 through the user's own ChatGPT account (Codex
+      CLI); no API key and no extra cost. Detection finds Node and the plugin only: Step 08 `check` verifies the
+      Codex sign-in before anything is generated. Step 08 produces every image and page this way, and any
+      generated layer a video composition uses.
+    requires:
+      - { binary: node }
+      - any_of:
+          - { env: CODEX_IMAGEGEN_SCRIPT }
+          - { glob: ~/.claude/plugins/cache/codex-imagegen/codex-imagegen/*/skills/codex-imagegen/scripts/imagegen.mjs }
+  - id: headless_browser_render
+    kind: local_tool
+    method: code_generated_visuals_and_documents
+    cost_class: free_local
+    enabled: true
+    produces: [png, pdf]
+    note: HTML, CSS, SVG, Canvas or D3 rendered to PNG or PDF by a headless Chromium browser (Playwright or the browser's own headless mode).
+    requires:
+      - any_of:
+          - { python_module: playwright }
+          - { binary: chromium }
+          - { binary: google-chrome }
+          - { binary: microsoft-edge }
+          - { path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome }
+          - { path: /Applications/Chromium.app/Contents/MacOS/Chromium }
+          - { path: /Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge }
+  - id: hyperframes_render
+    kind: local_tool
+    method: programmatic_video
+    cost_class: free_local
+    enabled: true
+    produces: [mp4]
+    note: >-
+      HyperFrames (pinned in asset-generation.yaml video.package) renders Claude's HTML/GSAP composition to MP4
+      frame by frame through npx, with telemetry and update checks turned off. Free and local; no account.
+    requires:
+      - { binary: npx }
+      - { binary: ffmpeg }
+  - id: ffmpeg_encode
+    kind: local_tool
+    method: programmatic_video
+    cost_class: free_local
+    enabled: true
+    produces: [mp4]
+    note: Encodes rendered frames and audio into video; on its own it does not draw anything.
+    requires:
+      - { binary: ffmpeg }
+  - id: remotion_render
+    kind: local_tool
+    method: programmatic_video
+    cost_class: free_local
+    enabled: true
+    produces: [mp4]
+    licensing: Remotion is free for individuals and small companies; larger companies need a company licence. Confirm before use.
+    note: React-based animation rendered to video.
+    requires:
+      - { binary: node }
+      - { path: node_modules/remotion }
+  - id: python_pdf_library
+    kind: local_tool
+    method: document_generation
+    cost_class: free_local
+    enabled: true
+    produces: [pdf]
+    note: Programmatic PDF generation without a browser.
+    requires:
+      - { python_module: reportlab }
+  - id: authentic_asset_retrieval
+    kind: local_tool
+    method: authentic_asset_retrieval
+    cost_class: free_local
+    enabled: true
+    produces: [png, svg, jpg, mp4]
+    note: Downloads official logos, screenshots or media through the existing HTTP client. Usage permission and attribution must be confirmed per asset in Step 08.
+    requires:
+      - { python_module: httpx }
+  - id: hf_inference_image
+    kind: hosted_api
+    method: ai_image_generation
+    cost_class: free_tier
+    enabled: true
+    produces: [png]
+    note: Open-weight models (FLUX, Z-Image-Turbo) through Hugging Face inference providers; free credits are limited.
+    requires:
+      - { env: HF_TOKEN }
+  - id: pollinations_image
+    kind: hosted_api
+    method: ai_image_generation
+    cost_class: free_tier
+    enabled: false
+    produces: [png]
+    note: Not set up for this project. Enable after confirming the current terms, rate limits and licence.
+    requires:
+      - { env: POLLINATIONS_API_TOKEN }
+  - id: self_hosted_image
+    kind: local_service
+    method: ai_image_generation
+    cost_class: free_local
+    enabled: true
+    produces: [png]
+    note: A self-hosted image model service (needs suitable local hardware).
+    requires:
+      - { env: IMAGE_GENERATION_SERVICE_URL }
+  - id: hosted_video_generation
+    kind: hosted_api
+    method: ai_video_generation
+    cost_class: paid
+    enabled: true
+    produces: [mp4]
+    note: Hosted generative video (e.g. Veo); no unlimited free access is assumed.
+    requires:
+      - { env: VIDEO_GENERATION_API_KEY }
+
+# Free-first production policy.
+production_policy:
+  allow_paid_providers: false            # paid capabilities are blocked_by_policy
+  # A primary route that is only configured_unverified (credentials present, never called) needs a
+  # fallback whose route is fully available.
+  unverified_primary_needs_available_fallback: true
+
+# Guards against defaulting to one format (checked in finalize):
+#  - an infographic or carousel needs real structure in visual_necessity;
+#  - after this many consecutive posts in one format, choosing it again needs repeat_format_reason;
+#  - format totals identical to an earlier run's decision are refused (score each strategy afresh).
+format_bias:
+  max_consecutive_same_format: 2   # a third post in a row in one format needs repeat_format_reason
+  max_same_format_per_run: 1       # posts of one run use different formats unless repeat_format_reason explains
+  min_distinct_score_notes: 4      # an evaluation's notes must be specific to the format and post, not one stock line
+
+# The format mix of one full run (user's decision, 2026-12-02). A run of `applies_from_posts` or more posts has
+# exactly one video (a HyperFrames motion-design video, given to the story where motion helps most) and at most
+# two infographics; the rest are whatever fits the news (text, carousel, article link). To meet the mix a post may
+# take a format that is not its single highest total, only with `mix_reason` and a total of at least
+# minimum_selection_score. Runs with fewer posts are not held to the mix.
+format_mix:
+  applies_from_posts: 3
+  exactly: { video: 1 }
+  at_most: { infographic: 2, text_post: 1 }
+
+selection_factors:
+  - Topic complexity
+  - Communication objective
+  - Audience requirements
+  - Available information
+  - Visual communication opportunities
+  - Educational value
+  - Required media generation effort
+  - Available generation capabilities
+  - Publishing urgency
+  - LinkedIn compatibility
+
+creative_freedom:
+  use_design_templates: false
+  fixed_layouts: false
+  fixed_typography: false
+  fixed_color_palettes: false
+  fixed_compositions: false
+  fixed_illustration_styles: false
+  repetitive_visual_structures: false
+  media_required_for_every_post: false
+  # Use only when they improve communication.
+  allowed_visual_elements:
+    - Images
+    - Official brand logos
+    - Screenshots
+    - Illustrations
+    - Charts
+    - Diagrams
+    - Icons
+    - Technical workflows
+    - Animations
+    - Video demonstrations
+  never_fabricate:
+    - Product screenshots
+    - Brand logos
+    - Benchmarks
+    - Statistics
+
+fallback:
+  allow_fallback_format: true      # when the chosen format cannot be generated
+  record_fallback_reason: true
+  # Media counts as generated only when the file exists and has passed validation.
+  success_requires_validated_file: true

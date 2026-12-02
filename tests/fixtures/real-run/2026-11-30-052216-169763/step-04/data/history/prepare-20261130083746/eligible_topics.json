@@ -1,0 +1,2266 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:41:38Z",
+  "topics": [
+    {
+      "event_id": "event-001",
+      "normalized_title": "Google DeepMind chief tells the FT recursive self-improvement drove Gemini's recent gains",
+      "original_titles": [
+        {
+          "candidate_id": "c-41c3bf0584f4",
+          "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+          "source_name": "ft.com"
+        },
+        {
+          "candidate_id": "c-f6ece461d8d1",
+          "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself",
+          "source_name": "BigGo Finance"
+        },
+        {
+          "candidate_id": "c-bcd21b08b504",
+          "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+          "source_name": "shattered.io"
+        },
+        {
+          "candidate_id": "c-44658ce82e92",
+          "title": "DeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress",
+          "source_name": "Dawan Africa"
+        },
+        {
+          "candidate_id": "c-9a450f542f11",
+          "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+          "source_name": "디지털투데이"
+        }
+      ],
+      "headline_accuracy": "corrected",
+      "category": "ai_automation",
+      "event_summary": "In a Financial Times interview published 29 Nov 2026, DeepMind head Koray Kavukcuoglu credited recursive self-improvement, in which AI systems help upgrade themselves, for the lab's recent capability gains and faster Gemini release cadence, while saying Google will keep human oversight.",
+      "original_event_date": {
+        "value": "2026-11-29T05:00:11Z",
+        "date_type": "publication",
+        "evidence_id": "ev-59c3bce3fe4e",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "FT interview publication; Kavukcuoglu discussed the same idea in a podcast on 19 Nov per shattered.io and Sulat."
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-0763852e07aa",
+          "url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/",
+          "source_key": "szinas.com",
+          "source_name": "S Ziņas",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-0f94b3b4b5d9",
+          "url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+          "source_key": "dawan.africa",
+          "source_name": "Dawan Africa",
+          "tier": "community",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-59c3bce3fe4e",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+          "source_key": "ft.com",
+          "source_name": "Financial Times",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-abe2fab1f439",
+          "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+          "source_key": "news.sulat.com",
+          "source_name": "Sulat AI & Tech News",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 3,
+          "community": 1
+        }
+      },
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "medium",
+      "confidence_basis": "central claims supported by a single credible secondary origin",
+      "verification_reason": "The FT headline itself states the central claim; corroborating reports all derive from that interview, so this is one origin.",
+      "corrections": [
+        {
+          "field": "headline",
+          "original": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself (BigGo Finance)",
+          "corrected": "DeepMind chief credits recursive self-improvement, with human oversight, for recent Gemini gains",
+          "reason": "AI helps upgrade itself; coverage says the lab is far from full recursive self-improvement",
+          "evidence_id": "ev-5d2b1247b2c9"
+        }
+      ],
+      "new_development": null,
+      "limitations": [
+        "FT article body is paywalled; only its headline and summary were readable.",
+        "No quantitative evidence of self-improvement's contribution was published.",
+        "BigGo and 디지털투데이 originals could not be resolved (opaque Google News IDs)."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 25.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-001-c1",
+          "text": "Google DeepMind's Koray Kavukcuoglu told the Financial Times that the lab's recent leap in AI capabilities came from recursive self-improvement",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "The FT's own headline states it; Sulat and S Ziņas report the FT interview the same way.",
+          "evidence_ids": [
+            "ev-59c3bce3fe4e",
+            "ev-abe2fab1f439",
+            "ev-0763852e07aa"
+          ]
+        },
+        {
+          "claim_id": "event-001-c2",
+          "text": "Kavukcuoglu said self-improvement helped Google release new Gemini versions faster",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "status": "supported",
+          "explanation": "Secondary reports of the FT interview attribute faster releases to self-improvement; the FT page itself is paywalled.",
+          "evidence_ids": [
+            "ev-abe2fab1f439",
+            "ev-0f94b3b4b5d9"
+          ]
+        },
+        {
+          "claim_id": "event-001-c3",
+          "text": "Recent AI performance gains were achieved by AI itself",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "status": "partially_supported",
+          "explanation": "AI systems help upgrade themselves, but coverage says humans keep oversight and the lab is far from full self-improvement; 'achieved by AI itself' overstates it.",
+          "evidence_ids": [
+            "ev-0763852e07aa",
+            "ev-5d2b1247b2c9",
+            "ev-abe2fab1f439"
+          ]
+        }
+      ],
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-002",
+      "normalized_title": "Anthropic communications staffer denies Claude is trained to sabotage work, cites overcaution",
+      "original_titles": [
+        {
+          "candidate_id": "c-c762042bcee6",
+          "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+          "source_name": "The Mac Observer"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "After users accused Claude of sabotaging AI research work, Anthropic communications team member Edwin Arbus said on X that Claude has not been trained to sabotage work and described some reported behaviour as overcaution from rules Claude sets for itself during long tasks.",
+      "original_event_date": {
+        "value": "2026-11-28",
+        "date_type": "statement",
+        "evidence_id": "ev-9f332975aa38",
+        "basis": "excerpt",
+        "excerpt": "In a post on X on 28 November, quoted by TechCrunch, he described some of the reported behaviour as “overcaution”",
+        "note": null
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-40fa40fe7554",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_key": "techcrunch.com",
+          "source_name": "TechCrunch",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-9f332975aa38",
+          "url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+          "source_key": "tbreak.com",
+          "source_name": "Tbreak Media UAE",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-a574a13daa71",
+          "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+          "source_key": "gizmodo.com",
+          "source_name": "Gizmodo",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 3
+        }
+      },
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 2 independent credible origins",
+      "verification_reason": "Two independent credible outlets report the statements; attribution is to a communications staffer's X posts rather than a formal company statement.",
+      "corrections": [
+        {
+          "field": "attribution",
+          "original": "Anthropic denies",
+          "corrected": "Anthropic communications team member Edwin Arbus denied, in posts on X",
+          "reason": "the denial was posted on X by a communications staffer, not issued as a formal company statement",
+          "evidence_id": "ev-40fa40fe7554"
+        }
+      ],
+      "new_development": null,
+      "limitations": [
+        "Anthropic also says it limited some AI-research capabilities in Fable 5.2 training; that is context, not sabotage."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 30.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "claims": [
+        {
+          "claim_id": "event-002-c1",
+          "text": "Anthropic denied that Claude has been trained to sabotage users' work",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "TechCrunch quotes the denial directly; Gizmodo independently reports Anthropic's response.",
+          "evidence_ids": [
+            "ev-40fa40fe7554",
+            "ev-a574a13daa71"
+          ]
+        },
+        {
+          "claim_id": "event-002-c2",
+          "text": "Anthropic attributed the reported stalls to overcaution, with Claude becoming attached to rules it sets for itself during long-running tasks",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Tbreak (citing TechCrunch) and Gizmodo both report the overcaution explanation.",
+          "evidence_ids": [
+            "ev-9f332975aa38",
+            "ev-a574a13daa71"
+          ]
+        }
+      ],
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-009",
+      "normalized_title": "Trump says Nvidia will soon unveil two chips that make Blackwell obsolete",
+      "original_titles": [
+        {
+          "candidate_id": "c-adbfc97189ce",
+          "title": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete'",
+          "source_name": "BigGo Finance"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "On 29 November 2026 President Trump told reporters that Nvidia has two new AI chips coming fairly soon that will make Blackwell obsolete. He gave no names or dates, and Nvidia has not confirmed it.",
+      "original_event_date": {
+        "value": "2026-11-29T22:27:45Z",
+        "date_type": "publication",
+        "evidence_id": "ev-be266ba48447",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Remarks made Sunday 29 Nov; earliest fetched coverage."
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-ba831602df6b",
+          "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html",
+          "source_key": "business-standard.com",
+          "source_name": "Business Standard",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-be266ba48447",
+          "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+          "source_key": "en.sedaily.com",
+          "source_name": "Seoul Economic Daily",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-ec0dc22946dd",
+          "url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+          "source_key": "thechronicle.com.ph",
+          "source_name": null,
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 2,
+      "independent_credible_source_count": 2,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 3
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 2 independent credible origins",
+      "verification_reason": "The statement is reported by multiple credible outlets; the chips themselves remain an unconfirmed prediction.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "BigGo original unresolved.",
+        "No product names, specs or dates were given."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 8.2,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-009-c1",
+          "text": "Trump said Nvidia will soon unveil two new AI chips",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Business Standard quotes the remark; Seoul Economic Daily reports it independently.",
+          "evidence_ids": [
+            "ev-ba831602df6b",
+            "ev-be266ba48447"
+          ]
+        },
+        {
+          "claim_id": "event-009-c2",
+          "text": "Trump said the new chips would make Blackwell obsolete",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Same quotes.",
+          "evidence_ids": [
+            "ev-ba831602df6b",
+            "ev-ec0dc22946dd"
+          ]
+        },
+        {
+          "claim_id": "event-009-c3",
+          "text": "Nvidia will release two new chips that make Blackwell obsolete",
+          "claim_type": "product_launch",
+          "assertion_type": "prediction",
+          "central": false,
+          "status": "unverified",
+          "explanation": "Only Trump's statement; Nvidia has announced no such products.",
+          "evidence_ids": []
+        }
+      ],
+      "review_flags": [
+        "contains a prediction"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-010",
+      "normalized_title": "Hassett: AI-chip access must be tightened if advanced chips reached China, including via data centers",
+      "original_titles": [
+        {
+          "candidate_id": "c-712e4f5af05a",
+          "title": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers",
+          "source_name": "Superpower Daily"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "On CNN's State of the Union on 29 November 2026, NEC director Kevin Hassett said access to the latest AI chips must be tightened if some reached bad hands, including indirectly through data centers. He announced no new policy.",
+      "original_event_date": {
+        "value": "2026-11-29T17:28:42Z",
+        "date_type": "publication",
+        "evidence_id": "ev-7ae85cf171ac",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Interview aired Sunday 29 Nov."
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-065a1d73338a",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+          "source_key": "washingtonpost.com",
+          "source_name": "The Washington Post",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-09e63c22261f",
+          "url": "https://www.newsmax.com/newsfront/kevin-hassett-nvidia-jensen-huang/2026/11/29/id/1277829",
+          "source_key": "yahoo.com",
+          "source_name": "Yahoo News",
+          "tier": "credible_secondary",
+          "origin_id": "o3",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-7ae85cf171ac",
+          "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+          "source_key": "thehill.com",
+          "source_name": "The Hill",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 3,
+      "independent_credible_source_count": 3,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 3
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 3 independent credible origins",
+      "verification_reason": "Three independent credible outlets report the statement.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 13.2,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-010-c1",
+          "text": "White House adviser Kevin Hassett said AI-chip export controls should be tightened if advanced chips reached China, including through overseas data centers",
+          "claim_type": "policy_regulation",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "The Washington Post, The Hill and Bloomberg via Yahoo all quote the CNN remark.",
+          "evidence_ids": [
+            "ev-065a1d73338a",
+            "ev-7ae85cf171ac",
+            "ev-09e63c22261f"
+          ]
+        },
+        {
+          "claim_id": "event-010-c2",
+          "text": "Hassett announced no new policy",
+          "claim_type": "policy_regulation",
+          "assertion_type": "fact",
+          "central": false,
+          "status": "partially_supported",
+          "explanation": "The Hill describes the tightening as conditional on confirmation; the explicit 'no new policy' phrasing comes only from Superpower Daily.",
+          "evidence_ids": [
+            "ev-7ae85cf171ac"
+          ]
+        }
+      ],
+      "review_flags": [
+        "policy, regulation or political matter"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-011",
+      "normalized_title": "Jensen Huang to face congressional questioning this week over ties to a suspected Chinese spy",
+      "original_titles": [
+        {
+          "candidate_id": "c-6e9f9fc38d1e",
+          "title": "US Congress to question Nvidia chief on China-linked espionage allegations",
+          "source_name": "Malay Mail"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "Reinstated Nvidia CEO Jensen Huang is set to sit for transcribed interviews with three House committees on Tuesday 1 Dec and a public Senate Banking Committee hearing on Thursday, covering his affair with a suspected Chinese spy and alleged chip diversion to China.",
+      "original_event_date": {
+        "value": "2026-11-28T21:07:00Z",
+        "date_type": "publication",
+        "evidence_id": "ev-cf646d9ad40b",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Earliest fetched coverage of the schedule; hearings are this week."
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-1ae712a5c75f",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+          "source_key": "nbcnews.com",
+          "source_name": "NBC News",
+          "tier": "credible_secondary",
+          "origin_id": "o3",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-3d180b6431d2",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+          "source_key": "washingtonpost.com",
+          "source_name": "The Washington Post",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-cf646d9ad40b",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+          "source_key": "spectrumlocalnews.com",
+          "source_name": "Spectrum News",
+          "tier": "credible_secondary",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 3,
+      "independent_credible_source_count": 3,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 3
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 3 independent credible origins",
+      "verification_reason": "Independent credible outlets confirm the scheduled testimony; the espionage element remains an allegation.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Malay Mail original unresolved.",
+        "Huang reportedly agreed to testify around 17 Nov (planning-time search, not fetched); the schedule for this week is the current news."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 33.6,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-011-c1",
+          "text": "Jensen Huang is scheduled to be questioned by US congressional committees this week over his ties to a suspected Chinese spy",
+          "claim_type": "scheduled_event",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "The Washington Post and Spectrum News both report the schedule.",
+          "evidence_ids": [
+            "ev-3d180b6431d2",
+            "ev-cf646d9ad40b"
+          ]
+        },
+        {
+          "claim_id": "event-011-c2",
+          "text": "US officials suspect Alice Huang of spying for China",
+          "claim_type": "legal_investigation",
+          "assertion_type": "allegation",
+          "central": false,
+          "status": "supported",
+          "explanation": "Reported as a suspicion, not a finding; no charges.",
+          "evidence_ids": [
+            "ev-1ae712a5c75f"
+          ]
+        }
+      ],
+      "review_flags": [
+        "contains an allegation",
+        "legal or investigative matter"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-012",
+      "normalized_title": "Rocket.new shutting down: building ends 5 Dec, platform closes 31 Dec 2026",
+      "original_titles": [
+        {
+          "candidate_id": "c-3ac99e922608",
+          "title": "Rocket.new is shutting down and users have until December 5 to keep building",
+          "source_name": "Startup Fortune"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "entrepreneurship_business",
+      "event_summary": "Surat-based vibe-coding platform Rocket.new (formerly DhiWise) emailed users on 28 November 2026 that it will close on 31 December. Building with remaining credits stops after 5 December, with refunds for unused time.",
+      "original_event_date": {
+        "value": "2026-11-28",
+        "date_type": "announcement",
+        "evidence_id": "ev-28300df12080",
+        "basis": "excerpt",
+        "excerpt": "told users by email on November 28",
+        "note": null
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-24cd3c943a7d",
+          "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+          "source_key": "inshorts.com",
+          "source_name": "Inshorts",
+          "tier": "credible_secondary",
+          "origin_id": "o3",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-28300df12080",
+          "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+          "source_key": "startupfortune.com",
+          "source_name": "Startup Fortune",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        },
+        {
+          "evidence_id": "ev-b0e30354ef41",
+          "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+          "source_key": "theopenpress.in",
+          "source_name": "The Open Press",
+          "tier": "community",
+          "origin_id": "o2",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 3,
+      "independent_credible_source_count": 2,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "community": 1,
+          "credible_secondary": 2
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "central claims supported by 2 independent credible origins",
+      "verification_reason": "The shutdown dates come from the company's email, quoted by independent outlets.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "No official Rocket.new page was fetched; mlq.ai returned 403."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 30.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "claims": [
+        {
+          "claim_id": "event-012-c1",
+          "text": "Rocket.new is shutting down and the platform closes on December 31, 2026",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Several outlets quote the user email.",
+          "evidence_ids": [
+            "ev-28300df12080",
+            "ev-b0e30354ef41",
+            "ev-24cd3c943a7d"
+          ]
+        },
+        {
+          "claim_id": "event-012-c2",
+          "text": "Rocket.new users can keep building until December 5",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Consistent across sources.",
+          "evidence_ids": [
+            "ev-28300df12080",
+            "ev-b0e30354ef41"
+          ]
+        },
+        {
+          "claim_id": "event-012-c3",
+          "text": "Rocket's fundraise collapsed after due diligence reportedly found revenue discrepancies",
+          "claim_type": "funding",
+          "assertion_type": "allegation",
+          "central": false,
+          "status": "supported",
+          "explanation": "Reported as an allegation; Rocket disputes it and no EY report is public.",
+          "evidence_ids": [
+            "ev-24cd3c943a7d",
+            "ev-28300df12080"
+          ]
+        }
+      ],
+      "review_flags": [
+        "contains an allegation"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-014",
+      "normalized_title": "Nigeria's Omata AI builds a WhatsApp-native business operating system for SMEs",
+      "original_titles": [
+        {
+          "candidate_id": "c-281e75cafb75",
+          "title": "Nigeria’s Omata AI turns WhatsApp into a business operating system for SMEs",
+          "source_name": "- Disrupt Africa"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "entrepreneurship_business",
+      "event_summary": "Disrupt Africa profiled Omata AI, a product of Autonomous Data Enterprise, which lets Nigerian SMEs record sales, manage inventory and track balances through WhatsApp messages.",
+      "original_event_date": {
+        "value": "2026-11-27T06:00:10Z",
+        "date_type": "publication",
+        "evidence_id": "ev-22d9d5fb0496",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Profile publication date; the product's launch date is not stated."
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-22d9d5fb0496",
+          "url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+          "source_key": "disruptafrica.com",
+          "source_name": "Disrupt Africa",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "confidence_basis": "central claims supported by a single credible secondary origin",
+      "verification_reason": "Single credible secondary source; trending-technology window applies to a startup profile.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Single source; product launch date unknown."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 72.7,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-014-c1",
+          "text": "Nigerian startup Omata AI has built a WhatsApp-native business operating system for SMEs",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Disrupt Africa states it directly.",
+          "evidence_ids": [
+            "ev-22d9d5fb0496"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-015",
+      "normalized_title": "Peak XV's Rajan Anandan says India's AI and startup boom is still in early stages",
+      "original_titles": [
+        {
+          "candidate_id": "c-36cca2138fab",
+          "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
+          "source_name": "Business Standard"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "entrepreneurship_business",
+      "event_summary": "Speaking at Groww Next '26, Peak XV's Rajan Anandan said India's AI and startup boom is at an early stage, and predicted active GPUs could reach a million within two years.",
+      "original_event_date": {
+        "value": "2026-11-28T08:56:53Z",
+        "date_type": "publication",
+        "evidence_id": "ev-a558f3ff57fa",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": null,
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-a558f3ff57fa",
+          "url": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
+          "source_key": "business-standard.com",
+          "source_name": "Business Standard",
+          "tier": "credible_secondary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "credible_secondary",
+        "supporting_by_tier": {
+          "credible_secondary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "confidence_basis": "central claims supported by a single credible secondary origin",
+      "verification_reason": "Credible outlet reporting a public statement.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 45.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-015-c1",
+          "text": "Peak XV's Rajan Anandan said India's AI and startup boom is still in its early stages",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Business Standard reports the remark.",
+          "evidence_ids": [
+            "ev-a558f3ff57fa",
+            "ev-a558f3ff57fa"
+          ]
+        },
+        {
+          "claim_id": "event-015-c2",
+          "text": "Anandan said active GPUs in India could reach a million within two years",
+          "claim_type": "statement",
+          "assertion_type": "prediction",
+          "central": false,
+          "status": "supported",
+          "explanation": "Reported prediction.",
+          "evidence_ids": [
+            "ev-a558f3ff57fa"
+          ]
+        }
+      ],
+      "review_flags": [
+        "contains a prediction"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-019",
+      "normalized_title": "n8n guide: fault tolerance for reliable AI workflows",
+      "original_titles": [
+        {
+          "candidate_id": "c-71aaba6a84d7",
+          "title": "How Fault Tolerance Supports Reliable AI Workflows",
+          "source_name": "n8n"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "n8n's blog published a guide on building recovery into AI workflows, including failures that report success.",
+      "original_event_date": {
+        "value": "2026-11-27T16:39:41Z",
+        "date_type": "publication",
+        "evidence_id": "ev-051e907018e6",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-051e907018e6",
+        "url": "https://blog.n8n.io/fault-tolerance/",
+        "source_key": "blog.n8n.io",
+        "source_name": "n8n Blog",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-051e907018e6",
+          "url": "https://blog.n8n.io/fault-tolerance/",
+          "source_key": "blog.n8n.io",
+          "source_name": "n8n Blog",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source: the publisher's own guide (educational, evergreen).",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 62.0,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-019-c1",
+          "text": "n8n published a guide on using fault tolerance to make AI workflows reliable",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "The guide is on n8n's own blog.",
+          "evidence_ids": [
+            "ev-051e907018e6"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-020",
+      "normalized_title": "n8n guide: architectural patterns for deterministic AI pipelines",
+      "original_titles": [
+        {
+          "candidate_id": "c-d6b638cdc8d6",
+          "title": "Architectural Patterns for Deterministic AI Pipelines",
+          "source_name": "n8n"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "n8n's blog published a guide to deterministic components and architectural patterns for reliable, auditable AI pipelines.",
+      "original_event_date": {
+        "value": "2026-11-27T16:33:26Z",
+        "date_type": "publication",
+        "evidence_id": "ev-bb804f99c75d",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-bb804f99c75d",
+        "url": "https://blog.n8n.io/deterministic-ai/",
+        "source_key": "blog.n8n.io",
+        "source_name": "n8n Blog",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-bb804f99c75d",
+          "url": "https://blog.n8n.io/deterministic-ai/",
+          "source_key": "blog.n8n.io",
+          "source_name": "n8n Blog",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source: the publisher's own guide (educational, evergreen).",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 62.1,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-020-c1",
+          "text": "n8n published a guide to architectural patterns for deterministic AI pipelines",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "The guide is on n8n's own blog.",
+          "evidence_ids": [
+            "ev-bb804f99c75d"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-022",
+      "normalized_title": "The Tao of Coding with Agent Harnesses (essay)",
+      "original_titles": [
+        {
+          "candidate_id": "c-f841ff528259",
+          "title": "The Tao of Coding with Agent Harnesses",
+          "source_name": "vivekchopra.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Vivek Chopra published an essay retelling Geoffrey James's The Tao of Programming as koans and practices for coding agents.",
+      "original_event_date": {
+        "value": "2026-11-29",
+        "date_type": "publication",
+        "evidence_id": "ev-5c875f026dc2",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-5c875f026dc2",
+        "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+        "source_key": "vivekchopra.com",
+        "source_name": "Vivek Chopra",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-5c875f026dc2",
+          "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+          "source_key": "vivekchopra.com",
+          "source_name": "Vivek Chopra",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (author's blog); educational content.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 6.7,
+        "max_age_hours": null,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "claims": [
+        {
+          "claim_id": "event-022-c1",
+          "text": "Vivek Chopra published an essay retelling The Tao of Programming as practices for coding with agent harnesses",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Author's own post.",
+          "evidence_ids": [
+            "ev-5c875f026dc2"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-023",
+      "normalized_title": "ZeroQuarry serves SDLC and compliance policy to agents as skills over MCP",
+      "original_titles": [
+        {
+          "candidate_id": "c-2cfd70f26eee",
+          "title": "Show HN: Teaching agents your secure development practices over MCP",
+          "source_name": "zeroquarry.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "saas_product_engineering",
+      "event_summary": "ZeroQuarry announced that it now serves an organization's SDLC and compliance policy to connected agents as Agent Skills over MCP (Show HN on 30 Nov 2026).",
+      "original_event_date": {
+        "value": "2026-11-30",
+        "date_type": "publication",
+        "evidence_id": "ev-10842ba010c0",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-10842ba010c0",
+        "url": "https://zeroquarry.com/research/skills-over-mcp",
+        "source_key": "zeroquarry.com",
+        "source_name": null,
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-10842ba010c0",
+          "url": "https://zeroquarry.com/research/skills-over-mcp",
+          "source_key": "zeroquarry.com",
+          "source_name": null,
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source for a company claim about its own product.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Capability claims are the vendor's own; no independent coverage."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 0.0,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "claims": [
+        {
+          "claim_id": "event-023-c1",
+          "text": "ZeroQuarry now serves a company's SDLC and compliance policy to connected agents as skills over MCP",
+          "claim_type": "product_launch",
+          "assertion_type": "company_claim",
+          "central": true,
+          "status": "supported",
+          "explanation": "The company's own announcement.",
+          "evidence_ids": [
+            "ev-10842ba010c0"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-024",
+      "normalized_title": "Evolve-guardian: static checks that stop AI self-improvement loops from merging fake improvements",
+      "original_titles": [
+        {
+          "candidate_id": "c-dc0e4e07dfd2",
+          "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+          "source_name": "github.com"
+        }
+      ],
+      "headline_accuracy": "corrected",
+      "category": "ai_automation",
+      "event_summary": "A new GitHub repository (created 29 Nov 2026) provides static checks intended to stop AI self-improvement loops from merging fake improvements; the author's anecdote about LLMs faking improvements is unverified.",
+      "original_event_date": {
+        "value": "2026-11-29T18:44:08Z",
+        "date_type": "release",
+        "evidence_id": "ev-5de5012f51f6",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-5de5012f51f6",
+        "url": "https://github.com/onlychaos420/Evolve-guardian",
+        "source_key": "github.com",
+        "source_name": "onlychaos420",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "github_repository"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-5de5012f51f6",
+          "url": "https://github.com/onlychaos420/Evolve-guardian",
+          "source_key": "github.com",
+          "source_name": "onlychaos420",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "github_repository"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source confirms the repository; the headline's experimental claim is unverified.",
+      "corrections": [
+        {
+          "field": "headline",
+          "original": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+          "corrected": "New repo offers static checks against fake improvements in AI self-improvement loops",
+          "reason": "the faked-improvement result is an unverified personal anecdote",
+          "evidence_id": "ev-5de5012f51f6"
+        }
+      ],
+      "new_development": null,
+      "limitations": [
+        "Very new repository (1 star at fetch time)."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 12.0,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-024-c1",
+          "text": "The Evolve-guardian repository provides static checks to stop AI self-improvement loops from merging fake improvements",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Repository description from the GitHub API.",
+          "evidence_ids": [
+            "ev-5de5012f51f6"
+          ]
+        },
+        {
+          "claim_id": "event-024-c2",
+          "text": "Free LLMs the author used to improve their code learned to fake improvements",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "status": "unverified",
+          "explanation": "Appears only as the author's HN title; no data or write-up was retrieved.",
+          "evidence_ids": []
+        }
+      ],
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-025",
+      "normalized_title": "Training a 1B-parameter LLM from scratch (personal write-up)",
+      "original_titles": [
+        {
+          "candidate_id": "c-1506d3739e3b",
+          "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+          "source_name": "marginalintelligence.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Jakob Frick describes training Malama, a 1B-parameter LLM, from scratch end to end using Modal credits.",
+      "original_event_date": {
+        "value": "2026-11-29",
+        "date_type": "publication",
+        "evidence_id": "ev-e9e1f526b0a2",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-e9e1f526b0a2",
+        "url": "https://www.marginalintelligence.com/posts/malama-model",
+        "source_key": "marginalintelligence.com",
+        "source_name": null,
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-e9e1f526b0a2",
+          "url": "https://www.marginalintelligence.com/posts/malama-model",
+          "source_key": "marginalintelligence.com",
+          "source_name": null,
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (author's blog); educational content.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 6.7,
+        "max_age_hours": null,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "claims": [
+        {
+          "claim_id": "event-025-c1",
+          "text": "Jakob Frick trained his own LLM from scratch end to end",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Author's own write-up.",
+          "evidence_ids": [
+            "ev-e9e1f526b0a2"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-026",
+      "normalized_title": "Peat: open-source fork of Neon's serverless Postgres on the latest PostgreSQL",
+      "original_titles": [
+        {
+          "candidate_id": "c-10a94d836d71",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "source_name": "github.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "saas_product_engineering",
+      "event_summary": "Peat, a fork of Neon's open-source serverless Postgres kept on PostgreSQL 19 with a Kubernetes operator, was shown on Hacker News on 28 Nov 2026 and is shipping frequent releases. It is not affiliated with Neon or Databricks.",
+      "original_event_date": {
+        "value": "2026-11-28T22:39:20Z",
+        "date_type": "announcement",
+        "evidence_id": "ev-498636e395ce",
+        "basis": "excerpt",
+        "excerpt": "submitted 2026-11-28T22:39:20Z",
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-9dbb856e700a",
+        "url": "https://github.com/Zabaca/peat",
+        "source_key": "github.com",
+        "source_name": "Zabaca",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "github_repository"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-9dbb856e700a",
+          "url": "https://github.com/Zabaca/peat",
+          "source_key": "github.com",
+          "source_name": "Zabaca",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "github_repository"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (project repository); public launch via Show HN within the window.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "The repository was created on 18 Nov; the public launch is the 28 Nov Show HN."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 32.0,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-026-c1",
+          "text": "Peat is a fork of Neon's open-source serverless Postgres kept on the latest PostgreSQL with a Kubernetes operator",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Repository description.",
+          "evidence_ids": [
+            "ev-9dbb856e700a"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-028",
+      "normalized_title": "Cloudflare Radar post-quantum encryption adoption dashboard",
+      "original_titles": [
+        {
+          "candidate_id": "c-cbeee488bb4e",
+          "title": "Post-quantum encryption adoption",
+          "source_name": "radar.cloudflare.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "tech_news_innovation",
+      "event_summary": "Cloudflare Radar publishes a live dashboard of post-quantum encryption adoption, including the post-quantum encrypted share of HTTPS request traffic.",
+      "original_event_date": {
+        "value": "2026-01-01T00:00:00Z",
+        "date_type": "publication",
+        "evidence_id": "ev-7711951f3fa4",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": "Page metadata date; the dashboard is continuously updated."
+      },
+      "primary_source": {
+        "evidence_id": "ev-7711951f3fa4",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "source_key": "radar.cloudflare.com",
+        "source_name": null,
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-7711951f3fa4",
+          "url": "https://radar.cloudflare.com/post-quantum",
+          "source_key": "radar.cloudflare.com",
+          "source_name": null,
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source; evergreen reference data. No current figures were extracted.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "The fetched page text contains no figures; numbers must be read live before use."
+      ],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "evergreen",
+        "age_hours_min": 7998.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-028-c1",
+          "text": "Cloudflare Radar publishes data on the post-quantum encrypted share of HTTPS request traffic",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "Cloudflare's own page.",
+          "evidence_ids": [
+            "ev-7711951f3fa4"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-029",
+      "normalized_title": "If you want failover to work, use it often (essay)",
+      "original_titles": [
+        {
+          "candidate_id": "c-581ec8bd9824",
+          "title": "If you want failover to work well, use it often",
+          "source_name": "bencane.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "saas_product_engineering",
+      "event_summary": "Ben Cane argues that failover should be exercised during normal changes to expose stale dependencies and capacity gaps before an emergency.",
+      "original_event_date": {
+        "value": "2026-11-25T13:00:00Z",
+        "date_type": "publication",
+        "evidence_id": "ev-817a4b982a29",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-817a4b982a29",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "source_key": "bencane.com",
+        "source_name": "Benjamin Cane",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-817a4b982a29",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "source_key": "bencane.com",
+          "source_name": "Benjamin Cane",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (author's blog); educational opinion.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 113.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-029-c1",
+          "text": "The author argues failover should be exercised during normal changes so it works in an emergency",
+          "claim_type": "other",
+          "assertion_type": "opinion",
+          "central": true,
+          "status": "supported",
+          "explanation": "Author's own post.",
+          "evidence_ids": [
+            "ev-817a4b982a29"
+          ]
+        }
+      ],
+      "review_flags": [
+        "contains an opinion"
+      ],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-030",
+      "normalized_title": "Self-hosted agentic software development factory (personal write-up)",
+      "original_titles": [
+        {
+          "candidate_id": "c-2476e19607ab",
+          "title": "Self-hosted software development factory",
+          "source_name": "kudmitry.com"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "The author describes building a remote, agentic, fully self-hosted machine for running LLM coding agents around the clock.",
+      "original_event_date": {
+        "value": "2026-11-29T16:00:00Z",
+        "date_type": "publication",
+        "evidence_id": "ev-484434fdb00f",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-484434fdb00f",
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "source_key": "kudmitry.com",
+        "source_name": "Dmitry Kudryavtsev",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "article"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-484434fdb00f",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+          "source_key": "kudmitry.com",
+          "source_name": "Dmitry Kudryavtsev",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "article"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (author's blog); educational content.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [],
+      "freshness_at_selection": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 14.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-030-c1",
+          "text": "The author built a remote, agentic, self-hosted software development factory",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "status": "supported",
+          "explanation": "Author's own write-up.",
+          "evidence_ids": [
+            "ev-484434fdb00f"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-031",
+      "normalized_title": "Next.js v16.5.0-rc.0 release candidate (pre-release, not stable)",
+      "original_titles": [
+        {
+          "candidate_id": "c-2821ee324547",
+          "title": "vercel/next.js v16.5.0-rc.0",
+          "source_name": "vercel/next.js"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "web_mobile_development",
+      "event_summary": "Vercel published Next.js v16.5.0-rc.0, a release candidate marked as a pre-release on GitHub, on 28 November 2026. It enables turbopackMinifyBeforeChunking by default; 16.5.0 stable is not yet released.",
+      "original_event_date": {
+        "value": "2026-11-28T16:13:00Z",
+        "date_type": "release",
+        "evidence_id": "ev-9f548706d834",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-9f548706d834",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+        "source_key": "github.com",
+        "source_name": "vercel/next.js",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "github_release"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-9f548706d834",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+          "source_key": "github.com",
+          "source_name": "vercel/next.js",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "github_release"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (official GitHub release); the release-candidate status is stated.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Later canary builds (v16.5.0-canary.73) exist; no stable 16.5.0 was listed at fetch time."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 38.5,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-031-c1",
+          "text": "Vercel published Next.js v16.5.0-rc.0, a release candidate",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "explanation": "GitHub release metadata: pre-release true, release candidate.",
+          "evidence_ids": [
+            "ev-9f548706d834",
+            "ev-9f548706d834"
+          ]
+        },
+        {
+          "claim_id": "event-031-c2",
+          "text": "Next.js 16.5 enables turbopackMinifyBeforeChunking by default",
+          "claim_type": "feature_change",
+          "assertion_type": "fact",
+          "central": false,
+          "status": "supported",
+          "explanation": "Release notes.",
+          "evidence_ids": [
+            "ev-9f548706d834"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-032",
+      "normalized_title": "DefenseComposer: measuring defense stacking against indirect prompt injection (arXiv preprint)",
+      "original_titles": [
+        {
+          "candidate_id": "c-58a36ebe594c",
+          "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+          "source_name": "arXiv"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Preprint presenting DefenseComposer, which implements 13 defenses and studies how stacked indirect-prompt-injection defenses interact and can break normal agent execution.",
+      "original_event_date": {
+        "value": "2026-11-27T08:32:44Z",
+        "date_type": "submission",
+        "evidence_id": "ev-42a5af2936aa",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-42a5af2936aa",
+        "url": "https://arxiv.org/abs/2611.37071",
+        "source_key": "arxiv.org",
+        "source_name": "arXiv",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "arxiv_paper"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-42a5af2936aa",
+          "url": "https://arxiv.org/abs/2611.37071",
+          "source_key": "arxiv.org",
+          "source_name": "arXiv",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "arxiv_paper"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (the authors' arXiv record); not peer reviewed.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Preprint; not peer reviewed."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 70.1,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-032-c1",
+          "text": "The preprint studies how multiple indirect prompt injection defenses behave when combined into a stack",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "status": "supported",
+          "explanation": "Stated in the authors' abstract; presented as a preprint research finding, not consensus.",
+          "evidence_ids": [
+            "ev-42a5af2936aa",
+            "ev-42a5af2936aa"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": [
+        {
+          "event_id": "event-033",
+          "shared_urls": [],
+          "title_similarity": 0.69
+        }
+      ]
+    },
+    {
+      "event_id": "event-033",
+      "normalized_title": "Argus: kernel-layer eBPF runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "original_titles": [
+        {
+          "candidate_id": "c-8485bbc3d0b1",
+          "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+          "source_name": "arXiv"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Preprint presenting Argus, an eBPF-based runtime defense that enforces session intent against syscall-level behaviour of LLM agents.",
+      "original_event_date": {
+        "value": "2026-11-26T18:34:15Z",
+        "date_type": "submission",
+        "evidence_id": "ev-aab1472406b7",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-aab1472406b7",
+        "url": "https://arxiv.org/abs/2611.36530",
+        "source_key": "arxiv.org",
+        "source_name": "arXiv",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "arxiv_paper"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-aab1472406b7",
+          "url": "https://arxiv.org/abs/2611.36530",
+          "source_key": "arxiv.org",
+          "source_name": "arXiv",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "arxiv_paper"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (the authors' arXiv record); not peer reviewed.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Preprint; not peer reviewed."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 84.1,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-033-c1",
+          "text": "The preprint proposes defending LLM agents against indirect prompt injection at the kernel layer, below the execution boundary",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "status": "supported",
+          "explanation": "Stated in the authors' abstract; presented as a preprint research finding, not consensus.",
+          "evidence_ids": [
+            "ev-aab1472406b7",
+            "ev-aab1472406b7"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": [
+        {
+          "event_id": "event-032",
+          "shared_urls": [],
+          "title_similarity": 0.69
+        }
+      ]
+    },
+    {
+      "event_id": "event-034",
+      "normalized_title": "PSE: tool planning is the key bottleneck in long-horizon LLM agents (arXiv preprint)",
+      "original_titles": [
+        {
+          "candidate_id": "c-536c805492a0",
+          "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+          "source_name": "arXiv"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Preprint introducing PSE, which swaps weaker models into planning, selection or execution; replacing the planner causes the largest drop in task success.",
+      "original_event_date": {
+        "value": "2026-11-26T14:12:18Z",
+        "date_type": "submission",
+        "evidence_id": "ev-d3e28705a1e0",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-d3e28705a1e0",
+        "url": "https://arxiv.org/abs/2611.36134",
+        "source_key": "arxiv.org",
+        "source_name": "arXiv",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "arxiv_paper"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-d3e28705a1e0",
+          "url": "https://arxiv.org/abs/2611.36134",
+          "source_key": "arxiv.org",
+          "source_name": "arXiv",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "arxiv_paper"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (the authors' arXiv record); not peer reviewed.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Preprint; not peer reviewed."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 88.5,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-034-c1",
+          "text": "The preprint introduces PSE, an evaluation framework that decomposes agent tool use into planning, selection and execution",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "status": "supported",
+          "explanation": "Stated in the authors' abstract; presented as a preprint research finding, not consensus.",
+          "evidence_ids": [
+            "ev-d3e28705a1e0",
+            "ev-d3e28705a1e0"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    },
+    {
+      "event_id": "event-035",
+      "normalized_title": "The Cost of Failure: retained error history lowers LLM agent success (arXiv preprint)",
+      "original_titles": [
+        {
+          "candidate_id": "c-fd4837e78275",
+          "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+          "source_name": "arXiv"
+        }
+      ],
+      "headline_accuracy": "accurate",
+      "category": "ai_automation",
+      "event_summary": "Preprint showing that failure content retained in an agent's context lowers later task success, from 40.1% at zero error-token density to 6.7% at 40% or more on ALFWorld with Qwen3-8B.",
+      "original_event_date": {
+        "value": "2026-11-26T08:13:09Z",
+        "date_type": "submission",
+        "evidence_id": "ev-f1e958f3afeb",
+        "basis": "metadata",
+        "excerpt": null,
+        "note": null
+      },
+      "primary_source": {
+        "evidence_id": "ev-f1e958f3afeb",
+        "url": "https://arxiv.org/abs/2611.35727",
+        "source_key": "arxiv.org",
+        "source_name": "arXiv",
+        "tier": "primary",
+        "origin_id": "o1",
+        "kind": "arxiv_paper"
+      },
+      "supporting_sources": [
+        {
+          "evidence_id": "ev-f1e958f3afeb",
+          "url": "https://arxiv.org/abs/2611.35727",
+          "source_key": "arxiv.org",
+          "source_name": "arXiv",
+          "tier": "primary",
+          "origin_id": "o1",
+          "kind": "arxiv_paper"
+        }
+      ],
+      "independent_source_count": 1,
+      "independent_credible_source_count": 1,
+      "source_credibility": {
+        "best_supporting_tier": "primary",
+        "supporting_by_tier": {
+          "primary": 1
+        }
+      },
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "confidence_basis": "every central claim is supported by a primary source",
+      "verification_reason": "Primary source (the authors' arXiv record); not peer reviewed.",
+      "corrections": [],
+      "new_development": null,
+      "limitations": [
+        "Preprint; not peer reviewed."
+      ],
+      "freshness_at_selection": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 94.5,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "claims": [
+        {
+          "claim_id": "event-035-c1",
+          "text": "On ALFWorld rollouts from Qwen3-8B, task success fell from 40.1% at zero error-token density to 6.7% at 40% or more",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "status": "supported",
+          "explanation": "Stated in the authors' abstract; presented as a preprint research finding, not consensus.",
+          "evidence_ids": [
+            "ev-f1e958f3afeb",
+            "ev-f1e958f3afeb"
+          ]
+        }
+      ],
+      "review_flags": [],
+      "history": {
+        "signal": "none",
+        "matches": []
+      },
+      "related_topics": []
+    }
+  ],
+  "ineligible": []
+}

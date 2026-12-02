@@ -1,0 +1,82 @@
+# Quality assurance — how Step 09 scores, corrects and decides.
+# Authoritative for: score weights, the approval minimum, correction rounds, which issue types are
+# critical, and the LinkedIn media limits checked before export.
+# Claude inspects the real caption and media and scores each criterion; code only converts the
+# scores to points, applies critical overrides and computes the status. Nothing is scheduled or
+# published here: approved posts go to Step 10 (Final Export), and n8n schedules and publishes.
+# Used by: Step 09
+version: 1
+
+scoring:
+  scale: 10                    # Claude scores every applicable criterion 0-10 with a note
+  min_approval_score: 90       # out of 100, after normalisation
+  criteria:                    # points out of 100; visual criteria are dropped for text-only posts
+    factual_accuracy:   { points: 25, visual: false }
+    content_quality:    { points: 20, visual: false }   # quality and originality of the writing
+    visual_quality:     { points: 25, visual: true }    # visual quality and storytelling
+    information_coverage: { points: 10, visual: false }
+    creator_alignment:  { points: 10, visual: false }   # creator and audience alignment
+    technical_validity: { points: 10, visual: false }   # technical validity and readability
+
+# Infographic review, scored on the actual image (references/visual-quality-standards.md, section 9).
+# Used twice: Step 08 picks among the candidates with it, and Step 09 applies it to the final image as a gate on
+# top of the post score. Every reject flag must be answered; any true flag rejects the image whatever the score.
+infographic_review:
+  scale: 10
+  min_score: 85                # out of 100, weighted
+  criteria:                    # weights out of 100
+    factual_accuracy: 20
+    information_completeness: 20
+    visual_communication: 15
+    readability: 15
+    visual_hierarchy: 10
+    layout_and_space: 10
+    practical_value: 10
+  reject_if: [unsupported_or_incorrect_fact, missing_essential_information, unreadable_text, overlapping_or_clipped,
+              misleading_visual, incorrect_logo, excessive_decoration, ai_generated_look, text_only_layout, thin_detail, off_style,
+              differs_from_plan]
+
+corrections:
+  max_rounds: 3                # correction rounds per post before an unresolved post is rejected
+
+# Every issue Claude records has one of these types. Critical types override any score.
+issue_types:
+  critical: [wrong_fact, wrong_date, wrong_statistic, missing_essential, fake_logo, corrupted_media,
+             misleading_content, misleading_illustration, wrong_technical_relation, hallucination,
+             unsupported_claim, fabricated_experience, prompt_leakage, outdated_news, duplicate]
+  other: [misspelling, meaningless_text, missing_attribution, wrong_qualification, excessive_text,
+          poor_visual_quality, generic_ai_look, document_like, weak_hierarchy, mobile_unreadable,
+          inconsistent_series, wrong_order, weak_hook, weak_insight, weak_cta, hashtag_issue,
+          generic_writing, repetition, tone, audience_mismatch, off_brand, technical,
+          confusing_explanation, unnecessary_information, wrong_format, caption_media_duplication,
+          text_heavy_visual, other]
+
+# Caption checks Claude must answer for every post.
+caption_checks: [facts_dates_statistics, attribution, writing_quality_human_tone, hook, audience_relevance,
+                 insight, cta, hashtags, creator_alignment, no_fabrication_or_unsupported_claims,
+                 no_repetition_or_generic_ai_writing,
+                 # content understanding, judged on the final caption and media together
+                 central_message_clear, explains_why_it_matters, understandable_to_non_technical_readers,
+                 every_detail_useful, format_appropriate, caption_and_media_complement, meaningful_takeaway]
+
+# Visual criteria Claude must answer for every inspected image, page or frame set.
+# These describe quality, never a palette, font or template. Each is judged against the asset's intended purpose
+# (its Step 06 subtype and the Step 07 brief's text_in_visual): an editorial image or illustration with little or no
+# text passes the text checks when its text is absent by design, and is never failed for lacking statistics, labels
+# or infographic sections.
+visual_checks: [fits_intended_purpose, premium_look, meaningful_visuals, visual_storytelling, concise_text,
+                not_document_like, hierarchy_and_composition, mobile_readability, not_generic_ai, topic_appropriate,
+                text_accurate_and_complete, no_prompt_leakage]
+
+# LinkedIn limits checked on the approved media (Images, Documents, Videos and MultiImage API docs).
+linkedin:
+  caption_max_chars: 3000      # legacy UGC limit; Step 07 records it as unconfirmed for the Posts API
+  max_hashtags: 3              # project default (content-preferences / Step 07 platform constraints)
+  image: { formats: [png, jpeg, gif], max_pixels: 36152320 }
+  multi_image: { min_images: 2, max_images: 20 }
+  document: { formats: [pdf], max_bytes: 104857600, max_pages: 300 }
+  video: { formats: [mp4], min_seconds: 3, max_seconds: 1800, min_bytes: 76800, max_bytes: 524288000 }
+  min_readable_side_pixels: 800   # shorter side of an image or page; below this text is hard to read on a phone
+
+freshness:
+  require_check_when_stale: true  # a post older than its freshness window needs a fresh relevance check

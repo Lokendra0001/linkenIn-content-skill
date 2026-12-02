@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-010",
+  "working_title": "Hassett: tighten AI-chip controls if China gained access via overseas data centers",
+  "candidate_ids": [
+    "c-712e4f5af05a"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-010-c1",
+      "text": "White House adviser Kevin Hassett said AI-chip export controls should be tightened if advanced chips reached China, including through overseas data centers",
+      "claim_type": "policy_regulation",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-712e4f5af05a"
+    },
+    {
+      "claim_id": "event-010-c2",
+      "text": "Hassett announced no new policy",
+      "claim_type": "policy_regulation",
+      "assertion_type": "fact",
+      "central": false,
+      "from_candidate_id": "c-712e4f5af05a"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-065a1d73338a",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+      },
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+      "final_url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+      "canonical_url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+      "source_key": "washingtonpost.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt; paywalled",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+      "publisher": "The Washington Post",
+      "author": "Violet Jira",
+      "published_at": "2026-11-29T18:30:00Z",
+      "updated_at": "2026-11-29T18:30:00Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says\nKevin Hassett, the National Economic Council director, addressed the Nvidia situation on CNN’s “State of the Union.”\nJensen Huang goes before Congress this week. Here’s what lawmakers want to know. Jensen Huang, CEO of Nvidia, during a television interview in London on Oct. 14. (Jose Sarmento Matos/Bloomberg/Getty Images) 2 min Loading... Jensen Huang, the newly reinstated president and chief executive of Nvidia, is headed to Capitol Hill this week — and members of Congress have a lot of questions. Huang resigned as CEO on Nov. 12 after revelations that he had an affair with Alice Huang, a Chinese business executive suspected by U.S. officials of being a spy. Eleven days later, Nvidia’s board reversed course, hiring him back at President Donald Trump’s urging. He is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday before the Senate Banking Committee. “The first question that needs to be answered is: Did he hold a security clearance?” Rep. Brian Fitzpatrick (R-Pennsylvania), a former FBI agent who sits on the House Intelligence Committee, said Sunday on CBS News’s “Face the Nation.” “Did he ever? Did he have it and it lapsed? Did he have it and it was current? Because with that comes responsibilities.” Rep. Ro Khanna (California), the top Democrat on the House select committee on China, said he wants to know whether Alice Huang sent advanced Nvidia computer chips to China in potential violation of export controls. “The alleged affair has gotten all the attention,” Khanna said Sunday on NBC’s “Meet the Press.” “The [question] is: Is China stealing our most advanced chips?” Rep. Jim Himes (Connecticut), the top Democrat on the House Intelligence Committee, said he was more interested in talking to Commerce Secretary Howard Lutnick — whose agency oversees export controls — and Alice Huang than in talking to Jensen Huang. “Alice Huang is really the key person here,” Himes told CNN’s “State of the Union.” ”I don’t know that we’re going to get a chance to talk to her. My suspicion is she’s not coming back to the States anytime soon.” Correction A previous version of this article said Huang was reinstated 12 days after he resigned. It was 11 days. Correction A headline with a previous version of this article misspelled the last name of Jensen Huang. Influencers push Van Hollen in video that spotlights fights over DOGE, detentions Sen. Chris Van Hollen (D-Maryland) during a Nov. 19 news conference at the Capitol. (Tierney L. Cross/For The Washington Post) 1 min Loading... A group of influencers is planning to share a video Sunday night promoting Sen. Chris Van Hollen (D-Maryland) for majority leader over Sen. Chuck Schumer (D-New York), the latest push by online creators to pressure Senate Democrats into supporting Van Hollen ahead of the Tuesday vote. The video features more than two dozen influencers, including actor Mark Ruffalo, who has spoken publicly against both Schumer and House Democratic leader Hakeem Jeffries (New York) to his more than 21 million followers on Instagram in recent weeks. The video collaboration, which will publish on Instagram, Facebook, TikTok and Substack, was organized by the creator “Friends of USAID.” In the video, creators praise Van Hollen’s record — including how the Maryland Democrat spoke out against the U.S. DOGE Service and flew to El Salvador in support of Kilmar Ábrego Garcia — and ask that people call their senators and urge them to vote Tuesday for Van Hollen, whom they promote as the candidate for change. Van Hollen is fighting to topple Schumer in the first contested election for Senate Democratic leader in more than three decades. Seventeen senators support Schumer, seven support Van Hollen and two have opposed Schumer without specifying whom they will support, while 29 remain publicly uncommitted. The Tuesday vote will take place by secret ballot. - C Christy Bieber·3h Should you close a credit card you no longer use? (iStock) 1 min Loading... If you’ve stopped using a credit card, closing it may seem like a no-brainer. It’s not. Closing a card can actually hurt your credit score and should be considered carefully. Credit utilization ratio is a key factor affecting your credit score, and a lower ratio is preferred. In fact, most experts recommend keeping your utilization below 30 percent of your available credit. Closing an unused card affects your utilization ratio because the available credit on that card disappears. If you have two cards with $5,000 credit lines and a $3,000 total balance, your utilization ratio is 30 percent because you have $10,000 in available credit. Closing one card raises your ratio to 60 percent because you cut available credit in half. Average age of accounts and payment history also impact your score. Closing old accounts means eventually losing their payment history and shortening your credit history. Unless you have a good reason to close an old card, like not trusting yourself to be responsible with credit or a high annual fee, keep the card open. Use it occasionally so the card issuer doesn’t shut it down, and benefit from the credit-building support it provides. White House reporter covering President Donald Trump and his political movement Vance flies to Palm Beach for round of golf with Trump Air Force Two and Air Force One on the tarmac after Vice President JD Vance flew into Donald J. Trump International Airport in West Palm Beach to play a round of golf with the president on Sunday. (Kevin Lamarque/Reuters) 1 min Loading... Vice President JD Vance made an unannounced trip to Florida, where he golfed with President Donald Trump on Sunday at the president’s private course in West Palm Beach. “The President and Vice President played a round of golf together this morning,” the White House said in a statement. The White House and the vice president’s office did not respond to a request for comment about what prompted the rare visit by Vance to Trump’s private golf club. The last time Vance visited Trump at the club was Jan. 2, ahead of a U.S. military strike that night in Venezuela, leading to the capture of Venezuelan President Nicolás Maduro. It’s unclear when Vance arrived in West Palm Beach. He flew on Wednesday to Ohio, where he planned to spend a few days visiting family over the Thanksgiving holiday, Vance said at the time. The vice president’s motorcade could be seen arriving at Trump International Golf Club around 8:45 a.m. Sunday, roughly 25 minutes after Trump got to the course. Vance’s motorcade left just behind Trump’s at 12:15 p.m. Vance was then spotted by a television camera boarding Air Force Two in golfing clothes just after 1 p.m. Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ President Donald Trump speaks with troops from Mar-a-Lago on Thanksgiving. (Julia Demaree Nikhinson/AP) 2 min Loading... Fox News host Shannon Bream used the term “artificial intelligence” during her show Sunday after President Donald Trump criticized Bream and Fox News for not referring to the technology as “super intelligence.” Trump said in a Saturday post on Truth Social that Fox News goes out of its way to use the term “artificial intelligence.” Trump ordered federal agencies earlier this year to use “super intelligence” and “SI” instead of “artificial intelligence” and “AI.” “Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again,” Trump wrote in another post Saturday. “Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence.” Trump said Saturday that Securities and Exchange Commission Chair Paul Atkins would soon make the term mandatory. It’s unclear for whom — the SEC has yet to announce any formal changes. On Sunday, Fox News devoted the entire hour “Fox News Sunday With Shannon Bream” to a special segment on the state of artificial intelligence. Bream did not refer to it as super intelligence, though she did briefly acknowledge Trump’s name for the technology. “Whether you want to call it AI, super intelligence, whatever it is — the questions are still the same,” Bream said. Fox News did not immediately return a request for comment. Brit Hume, chief political analyst for Fox News, said in a Sunday post on X that no government agency can make the name mandatory. “Can someone please explain to this man that this is America, where he is free to call it Super Intelligence if he likes and the rest of us are free to continue calling it Artificial intelligence if we like,” Hume wrote. U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says National Economic Council Director Kevin Hassett appeared on CNN’s “State of the Union” on Sunday. (Annabelle Gordon/For The Washington Post) 2 min Loading... Access to advanced artificial intelligence chips must be “tightened up” if it is found that China accessed them, Kevin Hassett, a top White House economic adviser, said Sunday. Revelations this month that Nvidia CEO Jensen Huang had an affair with Alice Huang, a former Megaspeed executive whom U.S. officials suspect of working for Chinese intelligence, heightened scrutiny of AI chip exports to China. Chinese companies have remotely accessed Nvidia chips through overseas data centers. The chips are for sale in China despite a U.S. ban, The Washington Post reported. Asked on CNN’s “State of the Union” about the administration’s support for Jensen Huang, Hassett, the National Economic Council director, said that if some of the latest chips have ended up in “bad hands,” including indirectly through data centers, it “absolutely has to be tightened up, if that’s true.” Inquiries over semiconductor chips are ongoing — the Justice and Commerce departments are investigating Megaspeed for potentially violating export controls. Huang is scheduled to testify before Congress this week, on Tuesday and Thursday. The Trump administration published a rule Nov. 16 that aims to curb the ability of Chinese companies to access advanced chips remotely. “We can still win the race because now we recognize that there is something that could have been done better,” Hassett said. “And we’re going to make sure that we do it better henceforth.” GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement Rep. Michael McCaul (R-Texas) at the Capitol on Nov. 18. 2 min Loading... Rep. Michael McCaul (R-Texas) said Sunday it was not appropriate for President Donald Trump to intervene by urging Nvidia to reinstate Jensen Huang as its chief executive after it was revealed that Huang had an affair with a suspected Chinese spy. McCaul, a former chairman of the House Foreign Affairs Committee, said he believed Trump pushed Nvidia’s board of directors to rehire Huang in an effort to help the stock market. “It’s unprecedented,” McCaul told ABC News’s Martha Raddatz on “This Week.” “I think maybe after the election the president heard this message that the economy is the issue — and let’s be honest, the AI industry drives the economy. And so I think that was his motivation.” Huang is set to testify Thursday before the Senate Banking Committee. He has never testified publicly before a congressional committee, and he has hired top law firms to help him prepare. He is also scheduled to appear Tuesday for a closed-door interview with multiple House panels. Huang resigned as CEO after admitting to an affair, though he did not refer directly to Alice Huang, who is suspected of links to Chinese intelligence. Alice Huang is also a former executive at Megaspeed, an Nvidia customer that is under federal investigation for potentially violating export controls. McCaul, who did not run for reelection and is set to leave Congress in January, said it was incumbent on lawmakers to investigate what happened. “I would hope that the admin",
+      "text_sha256": "sha256:4f668ed98365eeb6744ac852db4670391c1331da239badc377301f08f1b82680",
+      "text_truncated": true,
+      "structured": {
+        "paywalled": true
+      },
+      "attribution_snippets": [
+        "“Alice Huang is really the key person here,” Himes told CNN’s “State of the Union.” ”I don’t know that we’re going to get a chance to talk to her.",
+        "“The President and Vice President played a round of golf together this morning,” the White House said in a statement.",
+        "“It’s unprecedented,” McCaul told ABC News’s Martha Raddatz on “This Week.” “I think maybe after the election the president heard this message that the economy is the issue — and let’s be honest, the AI industry drives the economy."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-09e63c22261f",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html"
+      },
+      "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html",
+      "final_url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html",
+      "canonical_url": "https://www.newsmax.com/newsfront/kevin-hassett-nvidia-jensen-huang/2026/11/29/id/1277829",
+      "source_key": "yahoo.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:03Z",
+      "title": "Hassett: US May Need Tighter Nvidia Chip Safeguards",
+      "publisher": "Yahoo News",
+      "author": "Jim Thomas",
+      "published_at": "2026-11-29T18:40:19Z",
+      "updated_at": "2026-11-29T18:40:19Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Hassett: US May Need Tighter Nvidia Chip Safeguards\nHassett: US May Need Tighter Nvidia Chip Safeguards\nHassett: US May Need Tighter Nvidia Chip Safeguards White House economic adviser Kevin Hassett said Sunday the administration must tighten export safeguards if Nvidia's newest chips reach China, but argued that any that slipped through will soon be outdated. Hassett, director of the National Economic Council, made the remarks in an interview with CNN's Jake Tapper on \"State of the Union\" as Nvidia CEO Jensen Huang prepares to testify before Congress on Tuesday and Thursday. Nvidia reinstated Huang on Nov. 23 after President Donald Trump pressed the company's board to bring him back. Huang had resigned after revelations of an affair with Alice Huang, no relation, a former executive at Megaspeed, a Singapore company suspected of funneling controlled chips to China. Megaspeed has denied sending chips to China. Hassett said the administration's policy was to allow sales of older chips worldwide while keeping the newest models out of China. He told Tapper that if some of the latest chips reached \"bad hands,\" directly or through data centers, \"absolutely that has to be tightened up if that's true.\" Hassett played down the potential impact of China gaining access to older chips. Because chip technology advances quickly, Hassett said, access to previous-generation chips would amount to \"a short-term closing of a big advantage that the U.S. has.\" \"Those chips are actually soon going to be outdated,\" he said, adding that their replacements will face \"even closer scrutiny.\" Hassett did not confirm that Nvidia's most advanced chips reached China. Bloomberg News has reported that two Chinese firms had installed Nvidia's powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang. Tapper also pressed Hassett on Treasury Secretary Scott Bessent's criticism of how long Commerce Secretary Howard Lutnick took to blacklist Megaspeed. \"It absolutely hasn't been slow-walked,\" Hassett said, adding that Commerce referred the matter to the Justice Department about a year and a half ago. Commerce added Megaspeed to its trade blacklist Nov. 23. A separate Commerce Department rule, announced Nov. 16 and effective Nov. 19, requires licenses for certain shipments of advanced artificial intelligence chips to Indonesia, Malaysia, Singapore, Thailand, and Brazil. It also requires licenses in certain cases when data centers, wherever they are located, provide significant computing power to companies headquartered in China or other covered jurisdictions. Rep. Jim Himes, D-Conn., who is expected to chair the House Intelligence Committee in the next Congress, called Hassett's comments \"absolute nonsense\" on the same program. Himes said he had no doubt some of the most advanced chips were already being used to train Chinese AI models. He said lawmakers have asked Lutnick to appear. Rep. Michael McCaul, R-Texas, said on ABC's \"This Week\" that Trump's decision to intervene in Jensen Huang's reinstatement was a \"national security risk.\" The congressman predicted strong bipartisan support in the next Congress for tighter export controls on China. © 2026 Newsmax. All rights reserved.",
+      "text_sha256": "sha256:b75847f386dc6c6827e51e05d874256393feaabbf23cc8b5bb680edae9e1c1c0",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Hassett, director of the National Economic Council, made the remarks in an interview with CNN's Jake Tapper on \"State of the Union\" as Nvidia CEO Jensen Huang prepares to testify before Congress on Tuesday and Thursday.",
+        "He told Tapper that if some of the latest chips reached \"bad hands,\" directly or through data centers, \"absolutely that has to be tightened up if that's true.\" Hassett played down the potential impact of China gaining access to older chips."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-0f7c9883cb30",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "final_url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "canonical_url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "source_key": "superpowerdaily.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:03Z",
+      "title": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers",
+      "publisher": "Superpower Daily",
+      "author": "Superpower Daily Editorial Desk",
+      "published_at": "2026-11-29T19:08:41Z",
+      "updated_at": "2026-11-29T19:08:41Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers\nThe White House adviser announced no new policy, as the Megaspeed investigation continues and Nvidia executives prepare for congressional interviews.\nHassett urges tighter AI-chip controls if China has gained access through overseas data centers The White House adviser announced no new policy, as the Megaspeed investigation continues and Nvidia executives prepare for congressional interviews. Loading page… Listen to this story The policy fight is shifting from where advanced chips are shipped to who can use their computing power: Kevin Hassett said controls should tighten if restricted chips reach unauthorized users through foreign data centers, but announced no policy change. Commerce had issued a rule targeting remote access on November 16, while its and the Justice Department’s Megaspeed investigation—opened in 2024 and still alleging only possible violations—shows enforcement attention predates Hassett’s comments. Congressional interviews with Jensen Huang and Nvidia counsel Tim Teter were scheduled for December 1–2. Commerce requested records on Nvidia’s direct or indirect sales to Megaspeed in May 2025, and Nvidia put the company on its no-sell list the following month. Commerce agents and Singaporean law enforcement inspected Megaspeed’s technology use in June 2025 and interviewed CEO Alice Huang; DOJ later took the lead in the criminal investigation. The agencies have not announced that Megaspeed illegally diverted chips; their statement described potential violations and possible enforcement. White House economic adviser Kevin Hassett said November 29 that access to advanced AI chips should be tightened if they have reached unauthorized hands. His warning included indirect access through overseas data centers, but he announced no new policy. Asked on CNN’s “State of the Union” about the administration’s support for Nvidia chief Jensen Huang, Hassett said access “absolutely has to be tightened up, if that’s true,” according to The Washington Post. He was responding to concerns that some of the latest chips had reached what he called “bad hands.” The route under scrutiny separates a chip’s location from the location of its user. Chinese companies have accessed Nvidia chips remotely through data centers outside China, the Post reported. In that arrangement, the processors remain overseas while the companies use their computing power. Physical availability is a separate concern. The Post also reported that the chips were for sale in China despite a U.S. ban. Those two forms of access—obtaining hardware and using it remotely—explain why the scrutiny extends beyond the destination of a shipment to the users of overseas computing facilities. The administration had already published a rule on November 16 aimed at curbing Chinese companies’ remote access to advanced chips. The Justice and Commerce departments are investigating Singapore-based Megaspeed for potential export-control violations. In a November 17 joint statement, the departments said Commerce began investigating after proactive monitoring identified suspicious activity involving possible diversion of sensitive semiconductors. Their chronology places the start of the inquiry in 2024. Following that enforcement action, the Justice Department took the lead in the criminal investigation, the departments said. Their statement described possible violations and promised enforcement for any criminal conduct that may have occurred. It did not announce a finding that Megaspeed had illegally diverted chips. In a separate November 29 appearance on CBS’s “Face the Nation,” Hassett framed Nvidia’s position as a national-security issue. He argued that maintaining the U.S. lead in advanced AI was crucial and said losing that lead could leave American systems vulnerable. Congressional scrutiny now moves to scheduled transcribed interviews. The House Intelligence Committee announced that Huang would appear on December 1 and Nvidia General Counsel Tim Teter on December 2. Both voluntarily agreed to appear before the Intelligence and Foreign Affairs committees and the Select Committee on the Chinese Communist Party. The chairmen said they wanted answers about potential national-security breaches involving access to advanced chips. Loading discussion... Join the conversation Explain whether the hardware’s location should make a difference. Be the first to share a perspective or an experience.",
+      "text_sha256": "sha256:6bce0b2f4f8b2222e22f43172154149f574dca0a8a56063f7afea522f5f21547",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Asked on CNN’s “State of the Union” about the administration’s support for Nvidia chief Jensen Huang, Hassett said access “absolutely has to be tightened up, if that’s true,” according to The Washington Post."
+      ],
+      "candidate_ids": [
+        "c-712e4f5af05a"
+      ]
+    },
+    {
+      "evidence_id": "ev-7ae85cf171ac",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
+      },
+      "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+      "final_url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+      "canonical_url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+      "source_key": "thehill.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Hassett says US can still &#8216;win the race&#8217; despite chips getting into &#8216;bad hands&#8217;",
+      "publisher": "The Hill",
+      "author": "Finya Swai",
+      "published_at": "2026-11-29T17:28:42Z",
+      "updated_at": "2026-11-29T17:28:47Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Hassett says US can still &#8216;win the race&#8217; despite chips getting into &#8216;bad hands&#8217;\nNational Economic Council Director Kevin Hassett says the U.S. can still win the artificial intelligence race despite reports of advanced Nvidia chips reaching China.\nHassett says US can still ‘win the race’ despite chips getting into ‘bad hands’ Kevin Hassett, the director of the National Economic Council (NEC), said Sunday that the U.S. can still win the AI race against China, downplaying concerns that some of Nvidia’s most advanced chips may have reached China. In an interview with CNN’s “State of the Union,” Hassett defended the Trump administration’s handling of semiconductor export controls amid the fallout of a scandal involving Nvidia founder and CEO Jensen Huang, who resigned and was later reinstated after admitting to an extramarital affair with a suspected Chinese spy. “To the extent that the greatest chips, the latest chips, did a few of them get over into bad hands — or through data centers that they indirectly got them into bad hands — is something that, absolutely, has to be tightened up if that’s true,” he told CNN’s Jake Tapper. Black Friday-Cyber Monday Deals BestReviews is reader-supported and may earn an affiliate commission. Hassett said the administration would tighten export controls if reports that the chips reached China were confirmed, but he argued that the technology would soon be outdated. “Those chips are actually soon going to be outdated and reproduced with better chips,” he told Tapper. “We can still win the race because now we recognize that there is something that could have been done better.” He added, “We’re going to make sure that we do it better henceforth.” Bloomberg News reported that two Chinese companies had installed Nvidia’s advanced Blackwell chips at a Shanghai data center linked to Alice Huang, a former executive at the Singapore-based firm Megaspeed who had an affair with Jensen Huang. The Nvidia chief returned to the company last week with the backing of President Trump after resigning, prompting questions on how the president’s support for Huang’s reinstatement was consistent with his goal of beating China in the AI race. Hassett said the intent of the administration’s export policy was always to allow American companies to sell older chips overseas while restricting access to the latest models. The Trump administration moved to close some of the loopholes in its export controls. The Commerce Department’s Bureau of Industry and Security earlier this month issued a new rule targeting overseas data centers that give Chinese companies remote access to advanced American chips. Copyright 2026 Nexstar Media Inc. All rights reserved. This material may not be published, broadcast, rewritten, or redistributed.",
+      "text_sha256": "sha256:8278c9070ef5115ffc1ee6c8afc268958550411c6be1dab874bb3d7f0fc3aa8f",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "In an interview with CNN’s “State of the Union,” Hassett defended the Trump administration’s handling of semiconductor export controls amid the fallout of a scandal involving Nvidia founder and CEO Jensen Huang, who resigned and was later reinstated…",
+        "“To the extent that the greatest chips, the latest chips, did a few of them get over into bad hands — or through data centers that they indirectly got them into bad hands — is something that, absolutely, has to be tightened up if that’s true,” he to…",
+        "“Those chips are actually soon going to be outdated and reproduced with better chips,” he told Tapper."
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
+      },
+      "evidence_ids": [
+        "ev-7ae85cf171ac"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html"
+      },
+      "evidence_ids": [
+        "ev-09e63c22261f"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+      },
+      "evidence_ids": [
+        "ev-065a1d73338a"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

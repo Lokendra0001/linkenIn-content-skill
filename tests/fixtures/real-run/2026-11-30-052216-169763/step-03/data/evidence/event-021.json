@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-021",
+  "working_title": "Lovable CTO on a $600M vibe-coding platform",
+  "candidate_ids": [
+    "c-c2d584155c95"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-021-c1",
+      "text": "Lovable's annualized revenue run rate is about $600 million",
+      "claim_type": "financial_market",
+      "assertion_type": "company_claim",
+      "central": true,
+      "from_candidate_id": "c-c2d584155c95"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-451785571521",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://finance.biggo.com/news/9daf6651f27739a2",
+        "purpose": "candidate source"
+      },
+      "url": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "final_url": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "canonical_url": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "source_key": "finance.biggo.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:57Z",
+      "title": "Lovable CTO Fabian Hedin: How a $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse",
+      "publisher": "BigGo Finance",
+      "author": "BigGo Finance",
+      "published_at": "2026-11-28T13:08:25Z",
+      "updated_at": "2026-11-28T13:09:26Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Lovable CTO Fabian Hedin: How a $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse\nLovable, the AI app builder that lets anyone generate software by typing a prompt, is running at roughly $600 million in annual recurring revenue with…\nLovable CTO Fabian Hedin: How a $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse Lovable's co-founder and CTO Fabian Hedin has one number that ought to make every traditional software CEO nervous: agent traffic on the internet has already surpassed human traffic. Speaking on The Cognitive Revolution, Hedin wasn't boasting — he was diagnosing. If the customers of the future are software agents rather than people clicking through a dashboard, then an entire generation of subscription software businesses is built on a user who is about to stop showing up. That is the frame for everything else Hedin says. Lovable, the AI app builder he co-founded, has grown to roughly $600 million in annual recurring revenue, 800,000 paying customers, and 1.2 million new projects a week — figures he mentions early and then largely leaves behind. The more interesting question, and the one the conversation spends its time on, is how a platform that generates software for people who aren't programmers intends to stay in business as the models underneath it get better, the security problems get worse, and the incumbents get hollowed out. The \"SaaS apocalypse\" isn't a metaphor for Lovable — it's a strategic opening Hedin is blunt about what's happening to traditional software vendors. In his account, they are being valued at roughly 1x revenue, acquired, and cut, because users simply no longer interact with software the way they used to. But he doesn't think that's the end of the value they hold — he thinks it's a forced relocation. \"What we see some of these traditional SaaS providers do is be able to turn that into a capability that is provided to agents,\" he said. \"That, I think, is kind of the critical thing for these SaaS companies to transition to, where they're not serving humans anymore, they're serving agents.\" Picture a CRM company that stops selling a web interface and starts selling email-sending and prospect-search as an agent-callable capability. Lovable itself is already on the other side of that divide — it exposes an MCP, a connector that lets external agents drive the platform directly. For Lovable, the model-improvement wave is a tailwind rather than a threat. Hedin's argument is that Lovable's engineering isn't the model — it's the system the model runs inside. \"Millions\" of sandboxes run per day; 70 million apps are hosted on the platform, all fully managed so users never think about infrastructure. Better models make his product better, which is not a position every software company can claim. Model routing: the defense against model churn that users never see Most AI products put a dropdown in front of the user and let them pick between GPT, Claude, and the rest. Lovable deliberately does the opposite — and Hedin's reasoning is that humans are simply bad at the job. \"We don't think that humans necessarily should have to play with a model selector for every query they make,\" he said. \"And I don't think humans are the best at selecting the most optimal model either.\" Instead, every request is routed internally, drawing on a palette of proprietary and open-source models evaluated through offline benchmarks, AI judges, and production data on which model actually performs best. The routing logic is roughly a tier system: complex builds go to the best available frontier model, medium-complexity requests get a more economical one, and trivial changes — recolor a button, tweak some copy — go to a fine-tuned open-source model chosen for speed and cost. The commitment Hedin makes is that routing never lowers quality, only improves speed and usually cuts cost. That lets Lovable keep pricing simple for its users while protecting margins from model churn — and it means when a new frontier model drops, Lovable can adopt it without touching the user experience. But routing is also a moat argument. Hedin says the router can combine model families that a customer going directly to a single provider simply couldn't: \"We're able to route between model families of different providers that you couldn't get if you go directly to a provider. So we're able to combine a voice model from one provider with a coding model from another.\" Security is the product now — and the company is giving the scan away The vulnerability wave that hit vibe-coded apps through 2025 and 2026 is the question any serious platform has to answer. Lovable's answer is to make security something the user never manages, rather than something they get warned about. The mechanics Hedin describes are concrete. Lovable runs security scanners on every project and doesn't charge for it — explicitly to make sure people use them. It manages the underlying infrastructure so apps stay on current runtimes, and it bumps vulnerable dependencies without requiring the user to do anything. Previously the platform would email users and show an in-app pop-up flagging a vulnerability with a \"fix\" button, because an automatic change risked breaking business logic. Hedin says small changes have now become reliable enough that more of that is being automated. \"We're moving towards this way of handling security where you truly do not have to manage it as a user,\" he said. He anchors the problem in Murphy's law: software that has run for a decade still turns up remote-execution bugs, and half the internet runs on PHP. Asking non-technical builders to reason about security isn't viable. But he's careful about the limits — the company is \"not quite there yet\" and still educates users in-product, distinguishing prototyping (where security matters less) from apps with real end users. The scale he cites is 70 million apps built and iterated on the platform. The mechanism that makes automatic patching possible is unusual: as Lovable builds an app, it writes unit tests and can drive its own browser to click through end-to-end flows. Those tests then become the regression net for later security patches. Hedin separates patch-level updates, which may not need a full end-to-end crawl, from business-logic changes, which do. Formal verification isn't a buzzword here — it guards your database The most technically surprising part of the conversation is that Lovable already uses formal methods in production, in a narrow but high-stakes spot: proving that the data in a user's database cannot be reached through misconfigured access rules. When a user creates a database, Lovable generates row-level security rules, then formally verifies accessibility rather than relying on tests. If the verifier finds a counterexample — a way in — that counterexample is fed back to the coding agent, and the loop repeats until the data is provably inaccessible. Hedin draws a distinction that explains why this matters more than it might sound. The output of Lovable isn't only code — it's a product, or a business. So verification has to target user intent, not just build-time and runtime errors. In his words, unit and end-to-end tests are not formal verification of intent. On certification, Hedin confirms Lovable went through AIUC's process and describes it as complementary to SOC 2. SOC 2 audits standard development processes and encryption practices; AIUC examines how the agents themselves are built and whether they're secure. Part of his motivation is moral — \"if you find a way to make them safer everyone should follow that\" — and he expects the certification to matter mainly with larger companies that scrutinize vendor certifications. He doesn't claim anyone buys Lovable because of it. Enterprises don't get a login — they get forward-deployed engineers The gap Hedin identifies between a solo founder and a Fortune 500 employee is red tape that exists for good reasons: customer obligations, regulation, and data that may not legally be published. His picture of the end state is stark — thousands of applications across hundreds of thousands of employees — and the goal is that an employee inside a large company has an experience as simple as a solo founder's chat-and-preview. The governance model has three parts. Apps hook into existing corporate systems so audit logging and similar controls apply. Data is tiered, so finance and people-team data stay separated with different classification and permissioning. Lovable then works with the customer's IT and engineering teams to reflect that model in the platform. Delivery runs through forward-deployed engineers and deployment teams, who may focus on a single use case or work with the board, executives, and IT on best practices; partners extend that at scale. The adoption evidence Hedin cites: two-thirds of Fortune 500 employees have tried Lovable, and roughly 800,000 customers are paying. He does not give a figure for how many enterprises have completed a formal governance engagement — a gap that matters, because forward-deployed services are a very different business from self-serve software. The product is drifting from app builder to business operator Eight in ten Lovable users arrive intending to create value for others or make money, Hedin says — and that pulls the company into helping them operate, not just build. The capabilities he names are unusually specific: SEO tooling with Google Search Console integration, ad creation for Meta and Google, and agents that draft and eventually send customer messages. The trust ladder for those agents runs from drafting to autonomy. In a WhatsApp-style small-business inbox, Lovable drafts replies, the owner edits and sends them, and the owner gives corrective instructions. At some point, the owner hands over the thread. Hedin identifies marketing and customer support as the highest-ROI areas for proactive automation, with internal operations — paying invoices, ordering supplies, iterating on site copy, building requested features — as the next frontier. His stated mission is removing friction so owners can focus on what they want to focus on. On where the platform draws its own boundaries, the test for build-versus-partner is whether it creates the best user experience. Core capabilities get made seamless: a database is provisioned automatically (still Postgres underneath) rather than sending users to Supabase to create a separate account. Where users have existing vendor relationships, connectors to Supabase, Stripe, and email providers remain, with metered billing. At Lovable's scale, he adds, not all providers keep up — which itself pushes the company to take more control for reliability. A framework migration bought server-side rendering, and 30 million old apps were left alone Lovable moved its default stack from a bare Vite setup to TanStack, and Hedin's explanation is SEO, not developer taste. React remains; TanStack is a meta-framework on top of Vite that allows per-route rendering choices. Server-side rendering lets a crawler get full page contents from a single request, whereas a single-page app requires the crawler to run a headless browser. Google handles the latter well; other indexers do worse — a growing problem as AI bots become a discovery channel. His prediction here cuts against a decade of web-development fashion: \"Server-side rendering will matter more for discoverability as a growing share of website discovery happens through AI bots and indexers that are less capable than Google's crawler.\" Rather than migrate more than 30 million existing projects, Lovable added pre-rendering to give older apps the same capability. Users who want the new stack can ask Lovable to migrate their project. It's a direct answer to host Nathan Labenz's complaint that Google has been slow to index the app he built on the platform. The provider relationship is collaborative — and the risk is real anyway Hedin rejects the power-struggle frami",
+      "text_sha256": "sha256:2f826caf4d2d21dec2661914c365d606ba57c364f2a5bd26cca185a246228dad",
+      "text_truncated": true,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-c2d584155c95"
+      ]
+    },
+    {
+      "evidence_id": "ev-dc7d83028b3d",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx"
+      },
+      "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+      "final_url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+      "canonical_url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx",
+      "source_key": "thenextweb.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:59Z",
+      "title": "Lovable says employees at nearly two thirds of Fortune 500 companies use Lovable",
+      "publisher": "TNW | Artificial-intelligence",
+      "author": "Ana Maria Constantin",
+      "published_at": "2026-09-24T13:45:39Z",
+      "updated_at": "2026-09-24T13:45:39Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Lovable says employees at nearly two thirds of Fortune 500 companies use Lovable\nLovable co-founder Fabian Hedin said revenue has reached $600m and two-thirds of the Fortune 500 use Lovable, often after staff found it themselves.\nThe employees at nearly two-thirds of Fortune 500 companies use Lovable, co-founder Fabian Hedin said, often because staff found the tool on their own. Those companies then come to Lovable with thousands of apps and ask what to do, he said. Hedin, Lovable’s chief technology officer, spoke to Forbes senior editor Iain Martin on Wednesday at HumanX in Amsterdam. A sked for Lovable’s current revenue, he said it was $600m. Martin said revenue stood at about $200m when he visited the Stockholm company last summer. In August, a $400m round valued Lovable at $13.3bn. “If you look at the Fortune 500, two thirds of them are using Lovable because people within those companies, they kind of just figure out, oh, I can use this tool to solve our problems,” Hedin said. Thousands of apps, then a call to Lovable Lovable then helps those companies get insight into the apps and set the right permissions for their data, Hedin said. Deutsche Telekom has built more than 2,000 applications on Lovable for load-bearing uses, he said. He also named Microsoft and Nvidia among the large companies Lovable works with. Users sit in finance, HR, engineering, product and design, Hedin said. He described a sales leader at Uber Eats who knew the restaurant pitch process end to end. A tool built on Lovable created a pitch customized for each restaurant. A first version takes a few hours or a daytake , and later changes about 10 minutes, Hedin said. Such changes used to wait months on an engineering backlog. Companies are also replacing costly internal software that offered little customization, he said. Users own what they build and can take it and run it themselves. Who should build what Security teams sometimes worry about all the new code, “rightfully so,” Hedin said. Lovable works with CIOs on who should build what, which data each app can reach and who can edit it, since editors indirectly gain access to that allowo-code tools allowed more deterministic guardrails, he said. “You’re kind of giving everyone a lot more power to create, which is great. But it comes with this flip side of, okay, but how do you actually make sure that they create things in a safe way?” Hedin said. AI agents also change security inside large companies, he said. “I think before, a lot of people have been able to rely on kind of security by obscurity, where like the permission system internally in a large enterprise has not been perfect, but no one knows how to navigate it. Now you can have an agent navigate it,” Hedin said. Lovable creates more than a million projects a week, too many to review by hand, Hedin said. It uses AI to scan all of them, and it keeps scanning after users stop building. It fixes critical flaws in dependencies and proposes fixes for the rest. Hedin said the tool, free for all users, was the first in its category. Martin raised a pattern of vibe-coded apps that took off and then leaked user data. Hedin said builders have to assume vulnerabilities will exist, and he pointed to a flaw recently found in the curl command-line tool. More than 100 models under the hood Lovable has never offered users a model picker, Hedin said. For a single task, it may use more than 100 models, weighing cost, speed and quality. Martin asked whether that means routing users to a cheaper open-source model rather than the most expensive Anthropic model. Hedin said Lovable can pass the savings on to users, and a cheaper model is often faster. Customers ask for the routing after the industry’s talk of token maxing turned into bills, he said. Lovable is increasingly tuning its own models to cut cost and raise quality on some tasks. A product, not code Martin asked why users would not go straight to Codex or Claude. “The difference, if you compare that with what Lovable does, is that Lovable does not output code. The output is a product,” Hedin said. Increasingly, that product is a business, he said. Security is an ongoing job, because an app that is secure today may not be secure in a month. Lovable handles hosting, deployment and scaling. Apps built on Lovable get close to a billion visits a month, an order of magnitude more than Lovable itself, Hedin said. 80% of the ideas users bring to Lovable are about creating a business, he said. Lovable Cloud now adds payments, email, SEO and ads. Hedin gave the example of Rafael, a founder in Brazil who built an AI education platform on Lovable. His 50 employees use Lovable for all internal processes, and the company is on track for about $20m in annual recurring revenue this year, Hedin said. Agentic coding, built from Europe Martin noted that many people link Lovable to vibe coding, the term Andrej Karpathy coined more than two years ago. Lovable chief executive Anton Osika said last week that the company is way past vibes. “Describing the whole thing as a vibe doesn’t feel fully correct. So you know, I prefer the term agentic coding,” Hedin said. Asked why Lovable stayed in Sweden, Hedin said he and Osika visited San Francisco early on and did their due diligence. Europe gave them competitive advantages, he said, including access to talent. Lovable mixes Y Combinator ways of working with Sweden’s team-first mentality. In June, Osika spoke about Europe’s confidence problem. “So I don’t look back from building from Europe,” Hedin said. Get the TNW newsletter Get the most important tech news in your inbox each week.",
+      "text_sha256": "sha256:c70a8978d7973e91682ae069a526581980dc98201ed860ead2bf7e48cd149359",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-e0f56938b2e8",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/"
+      },
+      "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+      "final_url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+      "canonical_url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/",
+      "source_key": "theaiinsider.tech",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:05Z",
+      "title": "Lovable Passes $600M in Annual Run-Rate Revenue as Enterprise Adoption Grows",
+      "publisher": "AI Insider",
+      "author": "James Dargan",
+      "published_at": "2026-09-25T14:29:42Z",
+      "updated_at": "2026-09-25T14:29:49Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Lovable Passes $600M in Annual Run-Rate Revenue as Enterprise Adoption Grows\nAI vibe-coding platform Lovable has surpassed $600 million in annual run-rate revenue, co-founder Fabian Hedin said at the HumanX summit in Amsterdam on\nLovable Passes $600M in Annual Run-Rate Revenue as Enterprise Adoption Grows AI vibe-coding platform Lovable has surpassed $600 million in annual run-rate revenue, co-founder Fabian Hedin said at the HumanX summit in Amsterdam on Thursday, up from around $500 million reported in June. Hedin said the company has concentrated on expanding its enterprise business, and that people at two-thirds of Fortune 500 companies now use the platform. Customers include Microsoft, Nvidia and Deutsche Telekom. He set Lovable apart from AI coding tools such as Codex and Claude Code, explaining that while those tools output code, Lovable delivers finished products and increasingly full businesses. He said the company handles hosting, deployment and scaling, and that apps built on the platform now draw close to a billion visits a month, an order of magnitude more traffic than Lovable itself receives. The startup has raised more than $700 million across two rounds eight months apart. In December, it secured $300 million from Menlo Ventures and CapitalG at a $6.6 billion valuation, followed in August by $400 million from Menlo Ventures and the Scaleup Europe Fund, which doubled its valuation to $13.3 billion.",
+      "text_sha256": "sha256:dd59a4c86e82c868ded9f79712a0a7d7513bbaa4efba0107f9296d1c6a8c4a31",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx"
+      },
+      "evidence_ids": [
+        "ev-dc7d83028b3d"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/"
+      },
+      "evidence_ids": [
+        "ev-e0f56938b2e8"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

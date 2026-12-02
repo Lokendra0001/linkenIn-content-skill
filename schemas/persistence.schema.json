@@ -1,0 +1,1057 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "persistence.schema.json",
+  "title": "Persistent operational state (Google Sheets worksheets / local provider)",
+  "description": "One $defs entry per worksheet row. Property order is the worksheet column order; x-key is the unique column rows are upserted on; x-worksheet is the worksheet title. New columns are only ever appended, so existing sheets can be extended without moving data.",
+  "$defs": {
+    "topic_id": {
+      "type": "string",
+      "pattern": "^tp-[0-9a-f]{12}$"
+    },
+    "lifecycle_status": {
+      "type": "string",
+      "enum": [
+        "discovered",
+        "awaiting_verification",
+        "available",
+        "reserve",
+        "selected",
+        "generating",
+        "generated",
+        "awaiting_approval",
+        "scheduled",
+        "publishing",
+        "published",
+        "expired",
+        "rejected",
+        "archived",
+        "superseded",
+        "failed"
+      ]
+    },
+    "topic_backlog_row": {
+      "type": "object",
+      "description": "Topic Backlog: every verified content opportunity and its lifecycle state.",
+      "x-key": "topic_id",
+      "properties": {
+        "topic_id": {
+          "$ref": "#/$defs/topic_id"
+        },
+        "creator_id": {
+          "type": "string"
+        },
+        "event_fingerprint": {
+          "type": "string"
+        },
+        "normalized_title": {
+          "type": "string"
+        },
+        "event_summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "freshness_class": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "first_discovered_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "last_discovered_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "last_verified_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "last_evaluated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_confidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "primary_source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "supporting_source_urls": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "evidence_reference": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "latest_score": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "score_breakdown": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "selection_priority": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "content_opportunity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "discovered",
+            "awaiting_verification",
+            "available",
+            "reserve",
+            "selected",
+            "generating",
+            "generated",
+            "awaiting_approval",
+            "scheduled",
+            "publishing",
+            "published",
+            "expired",
+            "rejected",
+            "archived",
+            "superseded",
+            "failed"
+          ]
+        },
+        "status_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "related_post_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "previous_score": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "score_change_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "related_topic_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reserved_by_run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reservation_expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "time_sensitivity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discovery_run_ids": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "status_history": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "generation_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 07/08 result, e.g. content_written"
+        },
+        "qa_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 09 status"
+        },
+        "qa_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Step 09 score"
+        },
+        "export_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10: queued (in the Publishing Queue, not published)"
+        },
+        "exported_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10 export time (UTC)"
+        },
+        "queue_reference": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Publishing Queue key (post_id) for this topic's post"
+        },
+        "post_title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10: the exported post's title"
+        },
+        "post_format": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10: the exported post's format"
+        },
+        "post_content": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10: the exported caption, literal text"
+        },
+        "media_urls": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Step 10: Cloudinary secure URLs, in publishing order"
+        },
+        "publishing_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10: the queue row's status at export (n8n's later changes live in the Publishing Queue)"
+        }
+      },
+      "required": [
+        "topic_id",
+        "creator_id",
+        "event_fingerprint",
+        "normalized_title",
+        "status"
+      ],
+      "additionalProperties": false,
+      "x-worksheet": "Topic Backlog"
+    },
+    "publishing_queue_row": {
+      "type": "object",
+      "description": "Publishing Queue: generated content awaiting scheduling and publication by n8n (written by Step 10 Final Export; read by Step 04).",
+      "x-key": "post_id",
+      "properties": {
+        "post_id": {
+          "type": "string",
+          "description": "Globally unique: <run_id>/<post-NNN>."
+        },
+        "topic_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "creator_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_content": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "hashtags": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "source_urls": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "media_urls": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "media_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scheduled_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "timezone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_expires_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "quality_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approval_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            null,
+            "pending",
+            "approved",
+            "rejected",
+            "changes_requested"
+          ]
+        },
+        "publishing_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            null,
+            "draft",
+            "awaiting_approval",
+            "ready_to_publish",
+            "queued",
+            "scheduled",
+            "publishing",
+            "published",
+            "failed",
+            "cancelled",
+            "uncertain"
+          ],
+          "description": "Step 10 sets awaiting_approval (a human must approve: set approval_status to approved) or ready_to_publish. n8n owns every later value (scheduled, publishing, published, failed, uncertain)."
+        },
+        "publishing_attempts": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "last_attempt_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "linkedin_post_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "linkedin_post_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "error_message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "content_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 07 content ID"
+        },
+        "topic_title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Verified topic title (Step 03/04)"
+        },
+        "topic_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Topic category"
+        },
+        "format_subtype": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Creative subtype, e.g. educational_carousel"
+        },
+        "media_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of media files attached to the post (0 for text-only)"
+        },
+        "media_public_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Cloudinary public IDs, in publishing order"
+        },
+        "media_manifest": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object"
+          },
+          "description": "JSON media manifest n8n parses: order, media_type, resource_type, filename, public_id, secure_url, format, alt_text, bytes, width, height, pages, duration_seconds, sha256"
+        },
+        "alt_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Alternative text for the media (first asset; per-file alt text is in media_manifest)"
+        },
+        "external_link": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Verified URL for an external-link post"
+        },
+        "topic_score": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Step 04 topic score (0-100)"
+        },
+        "qa_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Step 09 quality score (0-100)"
+        },
+        "exported_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "When Step 10 finished and verified this export (UTC)"
+        }
+      },
+      "required": [
+        "post_id"
+      ],
+      "additionalProperties": false,
+      "x-worksheet": "Publishing Queue"
+    },
+    "published_history_row": {
+      "type": "object",
+      "description": "Published History: written only by the publishing workflow after LinkedIn confirms success.",
+      "x-key": "post_id",
+      "properties": {
+        "post_id": {
+          "type": "string"
+        },
+        "topic_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "creator_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_fingerprint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "post_format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "primary_source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "linkedin_post_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "linkedin_post_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_fingerprint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "related_event_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "impressions": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "actual LinkedIn metric, read from the Content tab when n8n fills it; never estimated"
+        },
+        "reactions": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "actual LinkedIn metric, read from the Content tab when n8n fills it; never estimated"
+        },
+        "comments": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "actual LinkedIn metric, read from the Content tab when n8n fills it; never estimated"
+        },
+        "reposts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "actual LinkedIn metric, read from the Content tab when n8n fills it; never estimated"
+        },
+        "metrics_updated_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "post_id",
+        "published_at"
+      ],
+      "additionalProperties": false,
+      "x-worksheet": "Published History"
+    },
+    "execution_log_row": {
+      "type": "object",
+      "description": "Execution Logs: one row per run.",
+      "x-key": "run_id",
+      "properties": {
+        "run_id": {
+          "type": "string"
+        },
+        "creator_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "execution_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "started_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "finished_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "new_research_candidates": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "new_verified_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "existing_backlog_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "combined_eligible_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "duplicate_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "expired_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "selected_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "reserve_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "rejected_topics": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "generated_posts": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "execution_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "additional_api_cost": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "warnings": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "errors": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "run_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "export_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10 outcome"
+        },
+        "exported_posts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Posts exported to the Publishing Queue"
+        },
+        "uploaded_media_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Media files uploaded to Cloudinary"
+        },
+        "export_completed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Step 10 completion time (UTC)"
+        },
+        "export_errors": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Step 10 errors"
+        }
+      },
+      "required": [
+        "run_id"
+      ],
+      "additionalProperties": false,
+      "x-worksheet": "Execution Logs"
+    },
+    "archive_row": {
+      "type": "object",
+      "description": "Rejected and Archived: topics that do not enter the daily pool automatically.",
+      "x-key": "topic_id",
+      "properties": {
+        "topic_id": {
+          "$ref": "#/$defs/topic_id"
+        },
+        "event_fingerprint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "normalized_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_score": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "previous_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "archive_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_urls": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "evidence_reference": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "first_discovered_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "archived_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 instant with offset"
+        },
+        "source_run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reconsideration_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "topic_id",
+        "archive_reason",
+        "archived_at"
+      ],
+      "additionalProperties": false,
+      "x-worksheet": "Rejected and Archived"
+    }
+  }
+}

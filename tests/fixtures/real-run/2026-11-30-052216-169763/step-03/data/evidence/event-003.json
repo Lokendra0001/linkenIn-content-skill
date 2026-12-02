@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-003",
+  "working_title": "Tanium launches AgentSight for AI agent visibility",
+  "candidate_ids": [
+    "c-82b0ec896d53"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-003-c1",
+      "text": "Tanium launched AgentSight, a product for discovering and governing AI agents on endpoints",
+      "claim_type": "product_launch",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-82b0ec896d53"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-4b241fe505ef",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints"
+      },
+      "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+      "final_url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+      "canonical_url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints",
+      "source_key": "tanium.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:59Z",
+      "title": "Tanium Launches AgentSight to Observe and Govern AI Across Endpoints | Tanium",
+      "publisher": "Tanium",
+      "author": null,
+      "published_at": "2026-11-17T23:00:00Z",
+      "updated_at": "2026-11-17T23:00:01Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Tanium Launches AgentSight to Observe and Govern AI Across Endpoints | Tanium\nAgentSight extends Tanium’s real-time endpoint visibility and control to every AI agent, model, and MCP server on the fleet\nEMERYVILLE, Calif., November 17, 2026 — Tanium, the agentic defense company, today introduced Tanium AgentSight, bringing real-time visibility and agentic defense to every AI agent, model, and MCP server on the fleet. The announcement was made at Tanium Converge (opens in a new tab), the company’s annual conference in Las Vegas. Shadow IT never went away, but with AI, it now acts on its own. Coding assistants, MCP servers, local models, and AI extensions are already running on endpoints and working with employees’ access, whether IT rolled them out or not. In either case, organizations need to know what AI is there and have a way to govern it. AgentSight closes that gap on the endpoint itself, using the same real-time visibility Tanium already delivers at scale. “An agent misusing its access may look like legitimate activity, so you need to know what's expected and normal. Tanium already builds behavioral baselines for endpoints, and AgentSight extends that discipline to agents,” said Harman Kaur, chief technology officer at Tanium. “It will rank AI risk findings and give a plain reason for each. It will also record what each agent did, in order, to the session and the prompt that started it, and alert when an agent departs from its own normal. Endpoints, agents, the infrastructure they depend on, and the identities behind them are managed as one estate on one platform.” AgentSight delivers visibility today in the Tanium console, including on-premises and air-gapped environments. It finds AI components on the fleet across Windows, macOS, and Linux: local models, coding agents, MCP servers, desktop AI apps, IDE and browser extensions, and skills. Each one is mapped to the device it runs on and the person who installed it. AI cost tracking in Asset shows IT and finance what AI software is costing the organization and where it’s deployed. At Converge, Tanium is demonstrating the AgentSight Shadow AI page in Atlas, a single page that shows the full inventory and what changed since yesterday. Teams can query it in natural language and ask Atlas to explain any finding. Alongside visibility, activity, and risk, Tanium is also developing fleet-wide control, letting teams set AI policy once and act on devices running something that breaks it, including removing or blocking unsanctioned AI in one action, with detect-only mode first so nothing breaks by surprise. Because Tanium already treats endpoints as an object with an identity, a state, an owner, and a history, the same discipline applies to agents, including a tamper-evident record of what each agent did and who it acted for. When an agent steps out of bounds, teams need to act on endpoints at once. Some response capabilities, including kill process, quarantine, and Live Response, are available today through Threat Response. Tanium AgentSight is its own product, standing alongside Security Operations, Endpoint Management, Exposure Management, and Atlas. To learn more about Tanium AgentSight, visit www.tanium.com/platform/agentsight. Tanium’s statements and content regarding its plans, directions, and intent are subject to change without notice at Tanium’s sole discretion. Information regarding potential future products or functionality is intended to outline Tanium’s general product direction and it should not be relied on in making a purchasing decision, nor is it incorporated into any contract. It is not a commitment, promise, or legal obligation. The development, release, and timing of any future products or functionality remain at Tanium’s sole discretion. About Tanium Tanium — Agentic Defense at Machine Speed. IT and security operators can’t protect what they can’t see, and they can’t fix what they haven’t found. Tanium closes that gap with real-time visibility and machine-speed control of endpoints, bringing security operations, exposure management, endpoint management, and Tanium Integrations together on a single unified agentic platform. The full power of the platform is unleashed with Tanium Atlas, the agentic intelligence layer. Atlas connects to external data sources and AI models, turning real-time truth into governed action, with a single operator able to control millions of devices in seconds using natural language prompts and a generative user interface. The company is recognized as a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Endpoint Management Tools, as a Leader in the IDC MarketScape: Worldwide Client Endpoint Management Software for Windows Device Management 2025–2026 Vendor Assessment, and as a Leader in The Forrester Wave™: Endpoint Management Platforms, Q2 2026. Large organizations and growing companies alike trust Tanium to protect their critical data from today’s threats and be ready for what comes next. To learn how Tanium delivers Real-time Visibility. Agentic Defense., visit www.tanium.com. Media Contact Tanium PR [email protected]",
+      "text_sha256": "sha256:f0d2e35cb9557bfacc188a511413ed398992932883153d75f2133dc0243ee9cb",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-93c5cbcf7011",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.tanium.com/platform/agentsight"
+      },
+      "url": "https://www.tanium.com/platform/agentsight",
+      "final_url": "https://www.tanium.com/platform/agentsight",
+      "canonical_url": "https://www.tanium.com/platform/agentsight",
+      "source_key": "tanium.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:00Z",
+      "title": "Tanium AgentSight | Say yes to AI without losing control | Tanium",
+      "publisher": "Tanium",
+      "author": null,
+      "published_at": "2026-07-06T00:00:00Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "trafilatura_heuristic"
+      },
+      "text": "Tanium AgentSight | Say yes to AI without losing control | Tanium\nAI agents are already running across your environment, and most are not governed. Tanium will help you find them, show what they did, and approve, block or stop them everywhere.\nINTRODUCING TANIUM AGENTSIGHT Say yes to AI without losing control. Observe and govern AI, where it runs. AI agents are already running across your environment, and they’re acting with your access. Tanium AgentSight finds agents now, with the ability to see what it did and approve, block, or stop it, coming next. AI AGENT VISIBILITY AND CONTROL Tanium AgentSight. Does for AI agents what Tanium has always done for endpoints. Understand, Govern and Protect are in development. See Every AI component, installed or running. Understand What each agent did, and what it touched. Govern Set policy once. The fleet follows it. Protect Stop it. Prove what happened. TANIUM AGENTSIGHT See it. Understand it. Govern it. Protect it. Start with visibility today, then grow into risk and activity, control, and response. Each step builds on the one before it. VISIBILITY (AVAILABLE NOW) See the AI on your endpoints You can't govern what you can't see. Tanium finds the AI components covered by its AI sensors across your endpoints today and helps surface AI that is running out of sight. BUILT ON TANIUM ATLAS One place to see, ask, and act. Atlas is where the four steps come together as one experience, starting with the AgentSight Shadow AI page. START Start at the AgentSight Shadow AI page Inventory, risk queue, and what changed since yesterday, in one page template. ASK Ask Atlas Query the AI inventory in plain language, explain any finding, and build board reports. ACT Act from the same place Launch remove, block, and response actions as control capabilities arrive. PLATFORM Your endpoints. Your agents. One platform. Endpoints, agents, the infrastructure they depend on, and the identities behind them, managed as one estate on one platform, so you can answer what’s running, who it’s acting for, and what to do about it from one place. ANALYST RECOGNITION Named a Leader by Gartner, IDC, and Forrester Independent validation from the firms you trust most. Recognized as a Leader in endpoint management for the real-time visibility, scale, and control that make autonomous IT possible. FAQ Still have questions? Find out what Tanium AgentSight does today, what is in development, and how it fits with the rest of the platform, or talk to our team. SEE IT FOR YOURSELF See and govern the AI on your endpoints. See Tanium AgentSight in action.",
+      "text_sha256": "sha256:9b0f301ed09e34ab5112f423122437546eb3889bdb7c16b3c67e3ada9d29240d",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-f3726b1e19ea",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices"
+      },
+      "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+      "final_url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+      "canonical_url": "https://securitybrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices",
+      "source_key": "itbrief.com.au",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:58Z",
+      "title": "Tanium launches AgentSight to track AI agents on devices",
+      "publisher": "IT Brief Australia",
+      "author": "Mara Sugue",
+      "published_at": "2026-11-18T01:49:00Z",
+      "updated_at": "2026-11-18T02:00:08Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Tanium launches AgentSight to track AI agents on devices\nIt gives IT and security teams a way to spot unsanctioned AI tools on devices and link each agent to a user, even offline.\nTanium launches AgentSight to track AI agents on devices Wed, 18th Nov 2026 Tanium has launched AgentSight, a product designed to give organisations visibility into AI agents, models and MCP servers running on endpoint devices. It extends the company's endpoint monitoring to AI software used across corporate fleets. The product targets a growing problem for IT and security teams as employees install or use AI tools on work devices without central oversight. Those tools can include coding assistants, local models, desktop AI applications, browser extensions, IDE extensions and MCP servers running on Windows, macOS and Linux systems. Available through the Tanium console, AgentSight supports on-premises and air-gapped environments. It identifies AI components on devices, links them to the machines where they are running and associates them with the person who installed them. Tanium is positioning the product as a way for organisations to manage AI use on endpoints with the same approach they already apply to devices. That includes visibility into what is installed, records of activity and risk findings tied to individual agents. Harman Kaur, Chief Technology Officer at Tanium, said the company is applying its existing behavioural monitoring methods to AI software operating on endpoints. \"An agent misusing its access may look like legitimate activity, so you need to know what's expected and normal. Tanium already builds behavioral baselines for endpoints, and AgentSight extends that discipline to agents,\" said Harman Kaur, Chief Technology Officer at Tanium. Kaur said the system is designed to track agent behaviour, explain risk findings and keep a record of actions taken by AI tools during a session. \"It will rank AI risk findings and give a plain reason for each. It will also record what each agent did, in order, in the session and the prompt that started it, and alert when an agent departs from its own normal. Endpoints, agents, the infrastructure they depend on, and the identities behind them are managed as one estate on one platform,\" Kaur said. What it tracks According to Tanium, the product creates an inventory of AI software discovered across a device fleet and highlights day-to-day changes. It also adds cost tracking for AI software through the company's Asset product, giving IT and finance teams a view of spending and deployment across the organisation. Tanium is also building policy controls for AI software on endpoints. These are intended to let administrators define a policy once and then identify devices that fall outside it. The framework will include a detect-only mode before any automated enforcement is applied. Some enforcement and response tools are already available elsewhere in the company's platform, including process termination, device quarantine and Live Response functions through Threat Response when an organisation needs to act on a device quickly. Broader push AgentSight sits as a separate product alongside Tanium's Security Operations, Endpoint Management, Exposure Management and Atlas offerings. Atlas is the company's AI layer and can be used to query findings in natural language and explain results shown on a Shadow AI page. The launch reflects a wider shift in enterprise technology management as companies try to bring AI use under the same controls applied to conventional software and hardware. Unlike standard applications, AI agents may act using the permissions of individual employees, making it harder for security teams to distinguish normal activity from misuse. Tanium argues that endpoint-level monitoring remains central to that task because many AI tools are deployed locally on employee devices rather than only through centrally managed cloud services. By tying agents and models back to individual devices and users, the company aims to give security and IT teams a clearer view of where those tools are operating and what they are doing. The product is also intended for organisations with environments that do not rely entirely on cloud infrastructure. By making these visibility functions available in on-premises and air-gapped settings, Tanium is targeting customers in sectors where data handling restrictions or operational requirements limit the use of internet-connected services. Tanium said it keeps a tamper-evident record of what each agent did and who it acted for, extending the data it already tracks for endpoints as objects with an identity, state, owner and history.",
+      "text_sha256": "sha256:a0462ffd2f28c015670d2eb0af53b7e70be5929f654ea6af12b5532aad9b7b3c",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "What it tracks According to Tanium, the product creates an inventory of AI software discovered across a device fleet and highlights day-to-day changes."
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints"
+      },
+      "evidence_ids": [
+        "ev-4b241fe505ef"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices"
+      },
+      "evidence_ids": [
+        "ev-f3726b1e19ea"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.tanium.com/platform/agentsight"
+      },
+      "evidence_ids": [
+        "ev-93c5cbcf7011"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

@@ -1,0 +1,1595 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "strategy.schema.json",
+  "title": "Content Strategy",
+  "description": "Step 05 contract. The root validates step-05/posts/<post-id>/content_strategy.json, the record Steps 06 and 07 consume. $defs hold Claude's decision input (strategy_decisions) and every other Step 05 document.",
+  "$ref": "#/$defs/content_strategy",
+  "$defs": {
+    "run_id": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+    },
+    "post_id": {
+      "type": "string",
+      "pattern": "^post-\\d{3}$"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^(event-\\d{3}|tp-[0-9a-f]{12})$"
+    },
+    "topic_id": {
+      "type": "string",
+      "pattern": "^tp-[0-9a-f]{12}$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_list": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "nullable_text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "statement_type": {
+      "type": "string",
+      "description": "verified_fact needs approved claim_ids. Every other type is the creator's framing and must never be presented as a verified fact.",
+      "enum": [
+        "verified_fact",
+        "technical_explanation",
+        "illustrative_example",
+        "professional_recommendation",
+        "editorial_interpretation",
+        "prediction_or_uncertainty"
+      ]
+    },
+    "point": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/text",
+          "description": "What to communicate, as an instruction; never post copy."
+        },
+        "type": {
+          "$ref": "#/$defs/statement_type"
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        }
+      },
+      "required": [
+        "text",
+        "type",
+        "claim_ids"
+      ],
+      "additionalProperties": false
+    },
+    "section": {
+      "type": "object",
+      "properties": {
+        "section_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,40}$"
+        },
+        "purpose": {
+          "$ref": "#/$defs/text"
+        },
+        "information": {
+          "$ref": "#/$defs/text"
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/point"
+          }
+        },
+        "audience_value": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "section_id",
+        "purpose",
+        "information",
+        "points",
+        "audience_value"
+      ],
+      "additionalProperties": false
+    },
+    "audience": {
+      "type": "object",
+      "properties": {
+        "segments": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "Names from creator-profile.yaml target_audience."
+        },
+        "problem": {
+          "$ref": "#/$defs/text"
+        },
+        "knowledge_level": {
+          "type": "string",
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "mixed"
+          ]
+        },
+        "why_it_matters": {
+          "$ref": "#/$defs/text"
+        },
+        "useful_outcome": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "segments",
+        "problem",
+        "knowledge_level",
+        "why_it_matters",
+        "useful_outcome"
+      ],
+      "additionalProperties": false
+    },
+    "objective": {
+      "type": "object",
+      "properties": {
+        "objective": {
+          "$ref": "#/$defs/text"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "objective",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "rating": {
+      "type": "object",
+      "properties": {
+        "rating": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "note": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "rating",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "angle": {
+      "type": "object",
+      "properties": {
+        "angle_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]{1,40}$"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "approach": {
+          "$ref": "#/$defs/text",
+          "description": "e.g. business implications, practical implementation, risk analysis."
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
+        "required_claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        },
+        "evidence_gaps": {
+          "$ref": "#/$defs/text_list"
+        },
+        "assessment": {
+          "type": "object",
+          "properties": {
+            "creator_relevance": {
+              "$ref": "#/$defs/rating"
+            },
+            "audience_value": {
+              "$ref": "#/$defs/rating"
+            },
+            "originality": {
+              "$ref": "#/$defs/rating"
+            },
+            "evidence_availability": {
+              "$ref": "#/$defs/rating"
+            },
+            "practical_usefulness": {
+              "$ref": "#/$defs/rating"
+            },
+            "professional_suitability": {
+              "$ref": "#/$defs/rating"
+            },
+            "timeliness": {
+              "$ref": "#/$defs/rating"
+            },
+            "engagement_potential": {
+              "$ref": "#/$defs/rating"
+            }
+          },
+          "required": [
+            "creator_relevance",
+            "audience_value",
+            "originality",
+            "evidence_availability",
+            "practical_usefulness",
+            "professional_suitability",
+            "timeliness",
+            "engagement_potential"
+          ],
+          "additionalProperties": false
+        },
+        "risks": {
+          "$ref": "#/$defs/text_list"
+        }
+      },
+      "required": [
+        "angle_id",
+        "name",
+        "approach",
+        "description",
+        "required_claim_ids",
+        "evidence_gaps",
+        "assessment",
+        "risks"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_ref": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^ev-[0-9a-f]{12}$"
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 20,
+          "description": "Verbatim from the evidence document text."
+        }
+      },
+      "required": [
+        "evidence_id",
+        "excerpt"
+      ],
+      "additionalProperties": false
+    },
+    "additional_claim": {
+      "type": "object",
+      "description": "A factual claim the angle needs that Step 04 did not hand off. It must quote evidence fetched in Step 03 or the Step 05 collect phase, and always carries an attribution.",
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "pattern": "^(event-\\d{3}|tp-[0-9a-f]{12})-x\\d{1,2}$"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "assertion_type": {
+          "type": "string",
+          "enum": [
+            "fact",
+            "reported_statement",
+            "company_statement"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence_ref"
+          }
+        },
+        "attribution": {
+          "$ref": "#/$defs/text"
+        },
+        "independence_note": {
+          "$ref": "#/$defs/text",
+          "description": "Whether the cited sources are independent or repeat one origin."
+        },
+        "needed_for": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "assertion_type",
+        "evidence",
+        "attribution",
+        "independence_note",
+        "needed_for"
+      ],
+      "additionalProperties": false
+    },
+    "strategy_decision": {
+      "type": "object",
+      "description": "Claude's strategy for one post. A blocked strategy needs only identity, status and blocked_reason.",
+      "properties": {
+        "post_id": {
+          "$ref": "#/$defs/post_id"
+        },
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "strategy_status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "blocked"
+          ]
+        },
+        "blocked_reason": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "topic_analysis": {
+          "type": "object",
+          "properties": {
+            "what_happened": {
+              "$ref": "#/$defs/text"
+            },
+            "why_it_matters": {
+              "$ref": "#/$defs/text"
+            },
+            "underlying_significance": {
+              "$ref": "#/$defs/text"
+            },
+            "value_for_audience": {
+              "$ref": "#/$defs/text"
+            },
+            "what_is_not_known": {
+              "$ref": "#/$defs/text_list"
+            },
+            "what_changed": {
+              "$ref": "#/$defs/text",
+              "description": "what is different from the previous situation"
+            },
+            "who_is_affected": {
+              "$ref": "#/$defs/text"
+            },
+            "how_it_works": {
+              "$ref": "#/$defs/text",
+              "description": "how the technology, product or solution works, in plain words"
+            },
+            "benefits_and_limitations": {
+              "$ref": "#/$defs/text",
+              "description": "practical benefits and real limitations"
+            },
+            "why_read_this": {
+              "$ref": "#/$defs/text",
+              "description": "why a reader should spend time on this post"
+            }
+          },
+          "required": [
+            "what_happened",
+            "why_it_matters",
+            "underlying_significance",
+            "value_for_audience",
+            "what_is_not_known",
+            "what_changed",
+            "who_is_affected",
+            "how_it_works",
+            "benefits_and_limitations",
+            "why_read_this"
+          ],
+          "additionalProperties": false
+        },
+        "information_selection": {
+          "type": "object",
+          "description": "What the post uses and what it deliberately leaves out (judged on importance, relevance and usefulness to the audience, not on presence in the article)",
+          "properties": {
+            "prioritized": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "description": "announcement, important changes, meaningful statistics, use cases, technical explanation, impact, limitations, takeaways"
+            },
+            "removed": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "information": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "reason": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "required": [
+                  "information",
+                  "reason"
+                ],
+                "additionalProperties": false
+              },
+              "description": "background, repetition, irrelevant statistics, marketing language, unverified claims, jargon"
+            },
+            "qualifications_kept": {
+              "$ref": "#/$defs/text_list",
+              "description": "context or qualifications that must stay because removing them would change the meaning"
+            }
+          },
+          "required": [
+            "prioritized",
+            "removed",
+            "qualifications_kept"
+          ],
+          "additionalProperties": false
+        },
+        "primary_objective": {
+          "$ref": "#/$defs/objective"
+        },
+        "secondary_objective": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/objective"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "primary_audience": {
+          "$ref": "#/$defs/audience"
+        },
+        "secondary_audience": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/audience"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "audience_focus_note": {
+          "$ref": "#/$defs/text",
+          "description": "Who the post deliberately does not try to serve."
+        },
+        "candidate_angles": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/angle"
+          }
+        },
+        "selected_angle_id": {
+          "type": "string"
+        },
+        "angle_selection_reason": {
+          "$ref": "#/$defs/text"
+        },
+        "originality_strategy": {
+          "type": "object",
+          "properties": {
+            "value_added": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "beyond_the_source": {
+              "$ref": "#/$defs/text",
+              "description": "Why the post will not paraphrase the coverage."
+            },
+            "authenticity_note": {
+              "$ref": "#/$defs/text",
+              "description": "How the perspective stays honest without creator experiences."
+            }
+          },
+          "required": [
+            "value_added",
+            "beyond_the_source",
+            "authenticity_note"
+          ],
+          "additionalProperties": false
+        },
+        "primary_message": {
+          "$ref": "#/$defs/text"
+        },
+        "supporting_messages": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "audience_takeaway": {
+          "$ref": "#/$defs/text"
+        },
+        "practical_implications": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "desired_response": {
+          "$ref": "#/$defs/text"
+        },
+        "content_structure": {
+          "type": "object",
+          "properties": {
+            "structure": {
+              "$ref": "#/$defs/text",
+              "description": "e.g. business event -> lessons -> recommendations"
+            },
+            "rationale": {
+              "$ref": "#/$defs/text"
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "$ref": "#/$defs/section"
+              }
+            }
+          },
+          "required": [
+            "structure",
+            "rationale",
+            "sections"
+          ],
+          "additionalProperties": false
+        },
+        "hook_strategy": {
+          "type": "object",
+          "properties": {
+            "approach": {
+              "$ref": "#/$defs/text"
+            },
+            "direction": {
+              "$ref": "#/$defs/text",
+              "description": "A direction for Step 07, not publishable copy."
+            },
+            "claim_ids": {
+              "$ref": "#/$defs/claim_ids"
+            },
+            "avoid": {
+              "$ref": "#/$defs/text_list"
+            }
+          },
+          "required": [
+            "approach",
+            "direction",
+            "claim_ids",
+            "avoid"
+          ],
+          "additionalProperties": false
+        },
+        "cta_strategy": {
+          "type": "object",
+          "properties": {
+            "use_cta": {
+              "type": "boolean"
+            },
+            "objective": {
+              "$ref": "#/$defs/nullable_text"
+            },
+            "direction": {
+              "$ref": "#/$defs/nullable_text"
+            },
+            "rationale": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "use_cta",
+            "objective",
+            "direction",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "tone_direction": {
+          "type": "object",
+          "properties": {
+            "tones": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "rationale": {
+              "$ref": "#/$defs/text"
+            },
+            "avoid": {
+              "$ref": "#/$defs/text_list"
+            }
+          },
+          "required": [
+            "tones",
+            "rationale",
+            "avoid"
+          ],
+          "additionalProperties": false
+        },
+        "technical_complexity": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": "string",
+              "enum": [
+                "low",
+                "moderate",
+                "high"
+              ]
+            },
+            "rationale": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "level",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "content_depth": {
+          "type": "object",
+          "description": "Observations for Step 06. No post length or format is chosen here.",
+          "properties": {
+            "key_concepts": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "logical_stages": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "explanation_depth": {
+              "type": "string",
+              "enum": [
+                "brief",
+                "moderate",
+                "detailed"
+              ]
+            },
+            "examples_helpful": {
+              "type": "boolean"
+            },
+            "can_be_concise": {
+              "type": "boolean"
+            },
+            "visual_explanation_helpful": {
+              "type": "boolean"
+            },
+            "notes_for_format_selection": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "key_concepts",
+            "logical_stages",
+            "explanation_depth",
+            "examples_helpful",
+            "can_be_concise",
+            "visual_explanation_helpful",
+            "notes_for_format_selection"
+          ],
+          "additionalProperties": false
+        },
+        "visual_opportunities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "$ref": "#/$defs/text",
+                "description": "e.g. timeline, decision framework, workflow diagram"
+              },
+              "information": {
+                "$ref": "#/$defs/text"
+              },
+              "why_visual": {
+                "$ref": "#/$defs/text"
+              },
+              "claim_ids": {
+                "$ref": "#/$defs/claim_ids"
+              }
+            },
+            "required": [
+              "kind",
+              "information",
+              "why_visual",
+              "claim_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "claim_usage": {
+          "type": "object",
+          "properties": {
+            "additional_claims": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/additional_claim"
+              }
+            },
+            "additional_exclusions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "reason": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "required": [
+                  "text",
+                  "reason"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "evidence_gaps": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "gap": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "resolution": {
+                    "type": "string",
+                    "enum": [
+                      "resolved_with_additional_claim",
+                      "angle_narrowed",
+                      "left_out"
+                    ]
+                  },
+                  "note": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "required": [
+                  "gap",
+                  "resolution",
+                  "note"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "additional_claims",
+            "additional_exclusions",
+            "evidence_gaps"
+          ],
+          "additionalProperties": false
+        },
+        "brand_risks": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": "string",
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "factors": {
+              "$ref": "#/$defs/text_list"
+            },
+            "mitigations": {
+              "$ref": "#/$defs/text_list"
+            }
+          },
+          "required": [
+            "level",
+            "factors",
+            "mitigations"
+          ],
+          "additionalProperties": false
+        },
+        "history_assessment": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "post_id",
+        "event_id",
+        "strategy_status",
+        "blocked_reason"
+      ],
+      "additionalProperties": false
+    },
+    "strategy_decisions": {
+      "type": "object",
+      "description": "Claude's Step 05 input to finalize: one strategy per prepared post.",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "decided_by": {
+          "$ref": "#/$defs/text"
+        },
+        "strategies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/strategy_decision"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "strategies"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_request": {
+      "type": "object",
+      "properties": {
+        "post_id": {
+          "$ref": "#/$defs/post_id"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "post_id",
+        "url",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_requests": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "requests": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence_request"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "requests"
+      ],
+      "additionalProperties": false
+    },
+    "policy_claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "assertion_type": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "step04_handoff",
+            "step05_additional"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partially_supported",
+            "supported_by_quoted_evidence"
+          ]
+        },
+        "qualification": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "attribution": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_key": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "excerpt": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "url",
+              "source_key",
+              "tier",
+              "excerpt"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "independence_note": {
+          "$ref": "#/$defs/nullable_text"
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "assertion_type",
+        "origin",
+        "status",
+        "qualification",
+        "attribution",
+        "evidence",
+        "independence_note"
+      ],
+      "additionalProperties": false
+    },
+    "excluded_claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "step03",
+            "step04",
+            "step05"
+          ]
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "reason",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "claim_policy": {
+      "type": "object",
+      "description": "Built by the script from the Step 04 handoff, Step 03 claim statuses and Claude's validated additional claims. Step 07 may state only approved_claims.",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "post_id": {
+          "$ref": "#/$defs/post_id"
+        },
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "rules": {
+          "$ref": "#/$defs/text_list"
+        },
+        "approved_claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policy_claim"
+          }
+        },
+        "used_claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        },
+        "required_attributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "attribution": {
+                "$ref": "#/$defs/text"
+              },
+              "origin": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "claim_id",
+              "attribution",
+              "origin"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "factual_limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "context_qualifications": {
+          "$ref": "#/$defs/text_list"
+        },
+        "excluded_claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/excluded_claim"
+          }
+        },
+        "evidence_gaps": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "post_id",
+        "event_id",
+        "generated_at",
+        "rules",
+        "approved_claims",
+        "used_claim_ids",
+        "required_attributions",
+        "factual_limitations",
+        "context_qualifications",
+        "excluded_claims",
+        "evidence_gaps"
+      ],
+      "additionalProperties": false
+    },
+    "persistence_ref": {
+      "type": "object",
+      "properties": {
+        "topic_id_source": {
+          "type": "string",
+          "enum": [
+            "persistent_backlog",
+            "derived_run_local"
+          ]
+        },
+        "source_run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "reservation": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "note": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "topic_id_source",
+        "source_run_id",
+        "reservation",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "content_strategy": {
+      "type": "object",
+      "description": "The Step 05 record for one post. For a blocked strategy the editorial fields are null or empty.",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "strategy_id": {
+          "type": "string",
+          "pattern": "^st-[0-9a-f]{12}$"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "topic_id": {
+          "$ref": "#/$defs/topic_id"
+        },
+        "post_id": {
+          "$ref": "#/$defs/post_id"
+        },
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "normalized_topic_title": {
+          "$ref": "#/$defs/text"
+        },
+        "category": {
+          "$ref": "#/$defs/text"
+        },
+        "content_mix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "creator_context": {
+          "type": "object"
+        },
+        "topic_analysis": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "information_selection": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "primary_objective": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/objective"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "secondary_objective": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/objective"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "primary_audience": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/audience"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "secondary_audience": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/audience"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "audience_problem": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "audience_value": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "candidate_angles": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "selected_angle": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "angle_selection_reason": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "originality_strategy": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "primary_message": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "supporting_messages": {
+          "$ref": "#/$defs/text_list"
+        },
+        "audience_takeaway": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "practical_implications": {
+          "$ref": "#/$defs/text_list"
+        },
+        "desired_response": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "content_structure": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "hook_strategy": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "cta_strategy": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "tone_direction": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "technical_complexity": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "content_depth": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "visual_opportunities": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "approved_claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policy_claim"
+          },
+          "description": "The approved claims this strategy uses. claim_policy.json lists every approved claim."
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "required_attributions": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "factual_limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "excluded_claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/excluded_claim"
+          }
+        },
+        "additional_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "brand_risks": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "history_check_status": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "history_assessment": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "freshness_constraints": {
+          "type": "object"
+        },
+        "persistence": {
+          "$ref": "#/$defs/persistence_ref"
+        },
+        "strategy_status": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "blocked"
+          ]
+        },
+        "blocked_reason": {
+          "$ref": "#/$defs/nullable_text"
+        },
+        "files": {
+          "type": "object"
+        },
+        "created_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "strategy_id",
+        "run_id",
+        "topic_id",
+        "post_id",
+        "event_id",
+        "normalized_topic_title",
+        "category",
+        "content_mix",
+        "creator_context",
+        "primary_objective",
+        "secondary_objective",
+        "primary_audience",
+        "secondary_audience",
+        "audience_problem",
+        "audience_value",
+        "candidate_angles",
+        "selected_angle",
+        "angle_selection_reason",
+        "originality_strategy",
+        "primary_message",
+        "supporting_messages",
+        "audience_takeaway",
+        "practical_implications",
+        "desired_response",
+        "content_structure",
+        "hook_strategy",
+        "cta_strategy",
+        "tone_direction",
+        "technical_complexity",
+        "content_depth",
+        "visual_opportunities",
+        "approved_claims",
+        "supporting_evidence",
+        "required_attributions",
+        "factual_limitations",
+        "excluded_claims",
+        "additional_evidence",
+        "brand_risks",
+        "history_check_status",
+        "history_assessment",
+        "freshness_constraints",
+        "persistence",
+        "strategy_status",
+        "blocked_reason",
+        "files",
+        "created_at",
+        "topic_analysis",
+        "information_selection"
+      ],
+      "additionalProperties": false
+    },
+    "strategy_context": {
+      "type": "object",
+      "description": "What Claude reads to decide the strategies (written by prepare).",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "evaluation": {
+          "type": "object"
+        },
+        "creator": {
+          "type": "object"
+        },
+        "content_preferences": {
+          "type": "object"
+        },
+        "history": {
+          "type": "object"
+        },
+        "posts": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "not_processed": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "limits": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "evaluation",
+        "creator",
+        "content_preferences",
+        "history",
+        "posts",
+        "not_processed",
+        "limits"
+      ],
+      "additionalProperties": false
+    },
+    "strategy_report": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "step": {
+          "const": "05"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_work",
+            "no_ready_strategy",
+            "failed"
+          ]
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "finished_at": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "number"
+        },
+        "phases": {
+          "type": "object"
+        },
+        "evaluation": {
+          "type": "object"
+        },
+        "counts": {
+          "type": "object"
+        },
+        "posts": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "not_processed": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "history_check_status": {
+          "type": "string"
+        },
+        "external_api_charges": {
+          "type": "object"
+        },
+        "warnings": {
+          "$ref": "#/$defs/text_list"
+        },
+        "errors": {
+          "$ref": "#/$defs/text_list"
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "step",
+        "outcome",
+        "started_at",
+        "finished_at",
+        "duration_seconds",
+        "phases",
+        "evaluation",
+        "counts",
+        "posts",
+        "not_processed",
+        "history_check_status",
+        "external_api_charges",
+        "warnings",
+        "errors"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

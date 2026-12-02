@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "export.schema.json",
+  "title": "Step 10 Final Export",
+  "description": "Step 10: the exported post (final_post.json) and the media manifest n8n parses (media_manifest.json, and the Publishing Queue media_manifest column).",
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "media_item": {
+      "type": "object",
+      "required": ["order", "media_type", "resource_type", "filename", "public_id", "secure_url", "format", "alt_text", "sha256"],
+      "properties": {
+        "order": {"type": "integer", "minimum": 1},
+        "media_type": {"enum": ["image", "gif", "document", "video"]},
+        "resource_type": {"enum": ["image", "raw", "video"]},
+        "filename": {"type": "string"},
+        "public_id": {"type": "string", "minLength": 1},
+        "secure_url": {"type": "string", "pattern": "^https://"},
+        "format": {"type": "string"},
+        "alt_text": {"type": ["string", "null"]},
+        "bytes": {"type": ["integer", "null"]},
+        "width": {"type": ["integer", "null"]},
+        "height": {"type": ["integer", "null"]},
+        "pages": {"type": ["integer", "null"]},
+        "duration_seconds": {"type": ["number", "null"]},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    },
+    "media_manifest_doc": {
+      "type": "object",
+      "required": ["media"],
+      "properties": {"media": {"type": "array", "items": {"$ref": "#/$defs/media_item"}}}
+    },
+    "final_post": {
+      "type": "object",
+      "required": ["schema_version", "run_id", "post_id", "topic_id", "content_id", "queue_key", "status", "caption",
+                   "hashtags", "publishing_format", "media_count", "media", "source_urls", "qa_status", "qa_score",
+                   "publishing_status", "approval_status", "published", "scheduled"],
+      "properties": {
+        "status": {"enum": ["awaiting_approval", "ready_to_publish", "already_exported"]},
+        "caption": {"type": "string", "minLength": 1},
+        "hashtags": {"type": "array", "items": {"type": "string"}},
+        "media_count": {"type": "integer", "minimum": 0},
+        "media": {"type": "array", "items": {"$ref": "#/$defs/media_item"}},
+        "qa_status": {"enum": ["approved", "approved_with_warnings"]},
+        "publishing_status": {"enum": ["awaiting_approval", "ready_to_publish"]},
+        "published": {"const": false},
+        "scheduled": {"const": false}
+      }
+    }
+  },
+  "$ref": "#/$defs/final_post"
+}

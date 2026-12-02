@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "v15.2.0", "tag_name": "v15.2.0", "html_url": "https://github.com/vercel/next.js/releases/tag/v15.2.0",
+   "published_at": "{{iso:-10}}", "draft": false, "prerelease": false, "body": "## Features\n- Turbopack builds are stable"},
+  {"id": 2, "name": "v15.3.0-canary.1", "tag_name": "v15.3.0-canary.1", "html_url": "https://github.com/vercel/next.js/releases/tag/v15.3.0-canary.1",
+   "published_at": "{{iso:-1}}", "draft": false, "prerelease": true, "body": "canary"},
+  {"id": 3, "name": "draft", "tag_name": "v16", "html_url": "https://github.com/vercel/next.js/releases/tag/v16",
+   "published_at": null, "draft": true, "prerelease": false, "body": ""},
+  {"id": 4, "name": "v14.0.0", "tag_name": "v14.0.0", "html_url": "https://github.com/vercel/next.js/releases/tag/v14.0.0",
+   "published_at": "{{iso:-3000}}", "draft": false, "prerelease": false, "body": "old"}
+]

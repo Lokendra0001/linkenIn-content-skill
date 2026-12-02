@@ -1,0 +1,571 @@
+{
+ "schema_version": "1.0",
+ "run_id": "2026-12-01-050811-938378",
+ "written_by": "claude",
+ "drafts": [
+  {
+   "post_id": "post-001",
+   "format_decision_id": "fd-8f11d69d4588",
+   "publishing_format": "image",
+   "content_status": "ready",
+   "blocked_reason": null,
+   "content_title": "More reviewers, fewer blind spots",
+   "hook": {
+    "text": "At the same price, several smaller AI reviewers can catch more bugs than one reviewer running a stronger model.",
+    "approach": "Counter-intuitive, attributed finding stated plainly",
+    "claim_ids": [
+     "event-005-x1"
+    ]
+   },
+   "caption": "At the same price, several smaller AI reviewers can catch more bugs than one reviewer running a stronger model.\n\nThat is what GitHub shared on 30 November while explaining how it rebuilt Copilot code review's Lite and Balanced tiers and added a new Max tier.\n\nThe idea is worth understanding even if you never touch Copilot, because it applies to any AI step in a delivery pipeline.\n\n1. Redundancy\nGitHub's illustrative example: a reviewer that flags a given bug 60% of the time. Run it twice, independently, and the chance that at least one run catches it rises to 84%. Three runs: 94%. The general form is 1 - (1 - p)^n. Only one reviewer needs to find the bug.\n\n2. Diversity\nRunning the same reviewer again shows diminishing returns after the third run, because each model keeps its own blind spots. Mixing models helps: on GitHub's ReviewBench, combining GPT-6.1 Sol and Claude Opus 5.5 at $3 per pull request raised critical bugs caught from 61.3% to 66.2%.\n\n3. Merging\nMore reviewers also means duplicate findings and more noise. GitHub combines them with voting (fast and cheap, drops findings few reviewers flag) or agentic aggregation (an agent reconciles and double-checks findings, slower and costlier).\n\nThe trade-offs are real: cost grows with every extra run, and reviews can get modestly slower because you wait for the slowest reviewer.\n\nA practical takeaway for teams building with AI: before paying for a bigger model in your review or evaluation step, test two cheaper models running independently, decide how their findings get merged, and measure catch rate and false positives on your own pull requests.\n\nIf your team uses AI code review today, is it one model or several?\n\nSource: GitHub Blog, \"More agents, fewer blind spots: Inside GitHub Copilot code review\"\nhttps://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\n\n#AIEngineering #CodeReview #DeveloperTools",
+   "cta": {
+    "used": true,
+    "text": "If your team uses AI code review today, is it one model or several?",
+    "approach": "A specific practitioner question, no bait"
+   },
+   "hashtags": [
+    "#AIEngineering",
+    "#CodeReview",
+    "#DeveloperTools"
+   ],
+   "source_urls": [
+    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+   ],
+   "source_attributions": [
+    {
+     "claim_id": "event-005-x1",
+     "attribution": "GitHub",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-c1",
+     "attribution": "GitHub (official GitHub Blog, 30 Nov 2026)",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-c3",
+     "attribution": "GitHub (official GitHub Blog)",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-x2",
+     "attribution": "GitHub (illustrative example)",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-c2",
+     "attribution": "GitHub, measured on its ReviewBench benchmark",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-x3",
+     "attribution": "GitHub",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+     "claim_id": "event-005-x4",
+     "attribution": "GitHub",
+     "source_name": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    }
+   ],
+   "claim_content_mapping": [
+    {
+     "segment_id": "cap-01",
+     "location": "caption",
+     "statement": "At the same price, several smaller AI reviewers can catch more bugs than one reviewer running a stronger model.",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x1",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub",
+     "attribution_text": "That is what GitHub shared",
+     "limitation": null
+    },
+    {
+     "segment_id": "cap-02",
+     "location": "caption",
+     "statement": "GitHub shared on 30 November while explaining how it rebuilt Copilot code review's Lite and Balanced tiers and added a new Max tier",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c1",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (official GitHub Blog, 30 Nov 2026)",
+     "attribution_text": "GitHub shared",
+     "limitation": null
+    },
+    {
+     "segment_id": "cap-03",
+     "location": "caption",
+     "statement": "a reviewer that flags a given bug 60% of the time. Run it twice, independently, and the chance that at least one run catches it rises to 84%. Three runs: 94%",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x2",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (illustrative example)",
+     "attribution_text": "GitHub's illustrative example",
+     "limitation": "Illustrative example, not a measured result."
+    },
+    {
+     "segment_id": "cap-04",
+     "location": "caption",
+     "statement": "Running the same reviewer again shows diminishing returns after the third run",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x3",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub",
+     "attribution_text": "GitHub",
+     "limitation": null
+    },
+    {
+     "segment_id": "cap-05",
+     "location": "caption",
+     "statement": "on GitHub's ReviewBench, combining GPT-6.1 Sol and Claude Opus 5.5 at $3 per pull request raised critical bugs caught from 61.3% to 66.2%",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c2",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub, measured on its ReviewBench benchmark",
+     "attribution_text": "on GitHub's ReviewBench",
+     "limitation": "GitHub's own benchmark; not independently reproduced."
+    },
+    {
+     "segment_id": "cap-06",
+     "location": "caption",
+     "statement": "GitHub combines them with voting (fast and cheap, drops findings few reviewers flag) or agentic aggregation (an agent reconciles and double-checks findings, slower and costlier)",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c3",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (official GitHub Blog)",
+     "attribution_text": "GitHub combines them",
+     "limitation": null
+    },
+    {
+     "segment_id": "cap-07",
+     "location": "caption",
+     "statement": "reviews can get modestly slower because you wait for the slowest reviewer",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x4",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub",
+     "attribution_text": "GitHub",
+     "limitation": null
+    },
+    {
+     "segment_id": "img-headline-x1",
+     "location": "asset-01/headline",
+     "statement": "At the same cost, several independent AI reviewers can catch more bugs than one stronger model, per GitHub",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x1",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub",
+     "attribution_text": "GitHub",
+     "limitation": null
+    },
+    {
+     "segment_id": "img-subheading-c1",
+     "location": "asset-01/subheading",
+     "statement": "How GitHub rebuilt Copilot code review",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c1",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (official GitHub Blog, 30 Nov 2026)",
+     "attribution_text": "GitHub",
+     "limitation": null
+    },
+    {
+     "segment_id": "img-flow-merge-c3",
+     "location": "asset-01/flow-merge",
+     "statement": "GitHub merges findings by voting or agentic aggregation",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c3",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (official GitHub Blog)",
+     "attribution_text": "GitHub",
+     "limitation": null
+    },
+    {
+     "segment_id": "img-redundancy-x2",
+     "location": "asset-01/redundancy",
+     "statement": "GitHub's illustrative example: 1 run 60% \u2192 2 runs 84% \u2192 3 runs 94%",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-x2",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (illustrative example)",
+     "attribution_text": "GitHub",
+     "limitation": "Illustrative example, not a measured result."
+    },
+    {
+     "segment_id": "img-diversity-c2",
+     "location": "asset-01/diversity",
+     "statement": "Mixed models at $3 per PR: 61.3% \u2192 66.2% critical bugs caught (GitHub ReviewBench)",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c2",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub, measured on its ReviewBench benchmark",
+     "attribution_text": "GitHub",
+     "limitation": "GitHub's own benchmark; not independently reproduced."
+    },
+    {
+     "segment_id": "img-source-c1",
+     "location": "asset-01/source",
+     "statement": "Source: GitHub Blog, 30 Nov 2026",
+     "statement_type": "company_statement",
+     "claim_id": "event-005-c1",
+     "evidence_ids": [
+      "ev-c7f0fd044801"
+     ],
+     "source_urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+     ],
+     "attribution": "GitHub (official GitHub Blog, 30 Nov 2026)",
+     "attribution_text": "GitHub",
+     "limitation": null
+    }
+   ],
+   "visual_assets": [
+    {
+     "asset_id": "asset-01",
+     "title": "More reviewers, fewer blind spots",
+     "purpose": "Show the multi-reviewer pipeline with GitHub's key numbers",
+     "independent_value": "Readable on its own as a reference diagram",
+     "subjects": [
+      "Independent AI reviewers",
+      "Merge step",
+      "Redundancy and diversity numbers"
+     ],
+     "alt_text": "Diagram: a pull request goes to three independent AI reviewers using two different models; their findings merge by voting or agentic aggregation into one review. Callouts: in GitHub's illustrative example one run catches a bug 60% of the time, two runs 84%, three runs 94%. On GitHub's ReviewBench, mixing models at $3 per pull request raised critical bugs caught from 61.3% to 66.2%. Source: GitHub Blog, 30 Nov 2026.",
+     "text_elements": [
+      {
+       "element_id": "headline",
+       "role": "headline",
+       "text": "At the same cost, several independent AI reviewers can catch more bugs than one stronger model, per GitHub",
+       "claim_ids": [
+        "event-005-x1"
+       ]
+      },
+      {
+       "element_id": "subheading",
+       "role": "subheading",
+       "text": "How GitHub rebuilt Copilot code review",
+       "claim_ids": [
+        "event-005-c1"
+       ]
+      },
+      {
+       "element_id": "flow-pr",
+       "role": "label",
+       "text": "Pull request",
+       "claim_ids": []
+      },
+      {
+       "element_id": "flow-a",
+       "role": "label",
+       "text": "Reviewer A \u00b7 model 1",
+       "claim_ids": []
+      },
+      {
+       "element_id": "flow-b",
+       "role": "label",
+       "text": "Reviewer B \u00b7 model 2",
+       "claim_ids": []
+      },
+      {
+       "element_id": "flow-c",
+       "role": "label",
+       "text": "Reviewer C \u00b7 model 1",
+       "claim_ids": []
+      },
+      {
+       "element_id": "flow-merge",
+       "role": "label",
+       "text": "GitHub merges findings by voting or agentic aggregation",
+       "claim_ids": [
+        "event-005-c3"
+       ]
+      },
+      {
+       "element_id": "flow-out",
+       "role": "label",
+       "text": "One review",
+       "claim_ids": []
+      },
+      {
+       "element_id": "redundancy",
+       "role": "data_label",
+       "text": "GitHub's illustrative example: 1 run 60% \u2192 2 runs 84% \u2192 3 runs 94%",
+       "claim_ids": [
+        "event-005-x2"
+       ]
+      },
+      {
+       "element_id": "redundancy-note",
+       "role": "label",
+       "text": "Chance at least one catches it: 1 \u2212 (1 \u2212 p)^n",
+       "claim_ids": []
+      },
+      {
+       "element_id": "diversity",
+       "role": "data_label",
+       "text": "Mixed models at $3 per PR: 61.3% \u2192 66.2% critical bugs caught (GitHub ReviewBench)",
+       "claim_ids": [
+        "event-005-c2"
+       ]
+      },
+      {
+       "element_id": "source",
+       "role": "attribution",
+       "text": "Source: GitHub Blog, 30 Nov 2026",
+       "claim_ids": [
+        "event-005-c1"
+       ]
+      }
+     ]
+    }
+   ],
+   "carousel": null,
+   "video": null,
+   "resource": null,
+   "creative_briefs": [
+    {
+     "asset_id": "asset-01",
+     "asset_type": "image",
+     "expected_output": {
+      "type": "image",
+      "file_format": "png",
+      "count": 1,
+      "notes": "Portrait image for a LinkedIn feed post"
+     },
+     "purpose": "Explain the multi-reviewer pipeline at a glance",
+     "communication_objective": "A reader sees that several independent reviewers with different models feed one merge step, and that more independent runs and mixed models catch more bugs, per GitHub.",
+     "visual_subject": "A left-to-right review pipeline with three parallel reviewers converging into one review",
+     "information_to_communicate": [
+      "Headline principle",
+      "Pipeline: PR -> 3 reviewers (2 models) -> merge -> one review",
+      "60% -> 84% -> 94% illustrative progression",
+      "61.3% -> 66.2% with mixed models at $3/PR",
+      "Source line"
+     ],
+     "text_locations": [
+      "asset-01/headline",
+      "asset-01/subheading",
+      "asset-01/flow-pr",
+      "asset-01/flow-a",
+      "asset-01/flow-b",
+      "asset-01/flow-c",
+      "asset-01/flow-merge",
+      "asset-01/flow-out",
+      "asset-01/redundancy",
+      "asset-01/redundancy-note",
+      "asset-01/diversity",
+      "asset-01/source"
+     ],
+     "important_labels": [
+      "At the same cost, several independent AI reviewers can catch more bugs than one stronger model, per GitHub",
+      "How GitHub rebuilt Copilot code review",
+      "Pull request",
+      "Reviewer A \u00b7 model 1",
+      "Reviewer B \u00b7 model 2",
+      "Reviewer C \u00b7 model 1",
+      "GitHub merges findings by voting or agentic aggregation",
+      "One review",
+      "GitHub's illustrative example: 1 run 60% \u2192 2 runs 84% \u2192 3 runs 94%",
+      "Chance at least one catches it: 1 \u2212 (1 \u2212 p)^n",
+      "Mixed models at $3 per PR: 61.3% \u2192 66.2% critical bugs caught (GitHub ReviewBench)",
+      "Source: GitHub Blog, 30 Nov 2026"
+     ],
+     "visual_hierarchy": [
+      "Headline",
+      "Pipeline diagram",
+      "Two numeric callouts",
+      "Source line"
+     ],
+     "relationships": [
+      "Reviewers run in parallel and independently",
+      "All findings converge into one merge step",
+      "More runs raise the chance of catching a bug, with diminishing returns"
+     ],
+     "diagrams": [
+      "Process flow with a parallel fan-out and fan-in",
+      "Small three-step bar progression for 60/84/94%",
+      "Before/after pair for 61.3% vs 66.2%"
+     ],
+     "brand_assets": [],
+     "illustrations": [],
+     "authentic_source_assets": [],
+     "visual_references": [],
+     "creative_direction": "Clean, technical and calm; an engineering diagram, not a product ad. The two models should be visually distinguishable by label and shape, not colour alone. Numbers large and exact.",
+     "factual_restrictions": [
+      "Use the exact text of the labels; no other numbers",
+      "Label 60/84/94% as an illustrative example",
+      "No GitHub, Copilot, OpenAI or Anthropic logos or UI",
+      "No tier pricing",
+      "Do not imply AI replaces human review"
+     ],
+     "accessibility": [
+      "High contrast",
+      "Large text legible on a phone",
+      "Meaning not carried by colour alone"
+     ],
+     "generation_constraints": {
+      "route": [
+       "headless_browser_render"
+      ],
+      "synthetic_imagery_allowed": true,
+      "notes": [
+       "Model-drawn diagram of approved text only; no photorealistic or documentary imagery"
+      ]
+     },
+     "image_content_brief": null
+    }
+   ],
+   "required_brand_assets": [],
+   "fallback_requirements": {
+    "format_id": "text_post",
+    "publishing_format": "text",
+    "adaptation": "Publish the caption alone; it already carries every number with attribution.",
+    "reusable_elements": [
+     "Caption",
+     "Hook",
+     "CTA"
+    ],
+    "caption_revalidation_required": true
+   },
+   "content_quality_review": {
+    "checks": {
+     "factual_accuracy": {
+      "passed": true,
+      "note": "All numbers match the GitHub post exactly (60/84/94%, 61.3%/66.2%, $3, third run)."
+     },
+     "claim_attribution": {
+      "passed": true,
+      "note": "Every number is attributed to GitHub; the 60/84/94% example is labelled illustrative and ReviewBench is named."
+     },
+     "originality": {
+      "passed": true,
+      "note": "Reframes a vendor post as a reusable principle with a practical takeaway for any AI pipeline."
+     },
+     "audience_relevance": {
+      "passed": true,
+      "note": "Speaks to CTOs and developers designing AI review, with a takeaway founders can follow."
+     },
+     "professional_tone": {
+      "passed": true,
+      "note": "Clear and calm; no hype, no offer."
+     },
+     "readability": {
+      "passed": true,
+      "note": "Short paragraphs under three numbered headings."
+     },
+     "hook_effectiveness": {
+      "passed": true,
+      "note": "Leads with the counter-intuitive finding."
+     },
+     "message_clarity": {
+      "passed": true,
+      "note": "One message: diversity and redundancy before bigger models."
+     },
+     "content_structure": {
+      "passed": true,
+      "note": "Hook, context, redundancy, diversity, merging, trade-offs, takeaway, question, source."
+     },
+     "caption_visual_consistency": {
+      "passed": true,
+      "note": "Image carries the pipeline and the same two numbers; caption explains them."
+     },
+     "format_compatibility": {
+      "passed": true,
+      "note": "Single image plus caption under 3000 characters."
+     },
+     "unnecessary_repetition": {
+      "passed": true,
+      "note": "Each number appears once in the caption."
+     },
+     "unsupported_claims": {
+      "passed": true,
+      "note": "Unmapped sentences are explanation or recommendation, not new facts."
+     },
+     "generic_ai_patterns": {
+      "passed": true,
+      "note": "No stock phrases, no emojis, no em dashes, one question."
+     },
+     "creative_brief_completeness": {
+      "passed": true,
+      "note": "Brief covers every text location, hierarchy, relationships, diagrams and restrictions."
+     },
+     "brand_safety": {
+      "passed": true,
+      "note": "No logos, no pricing, vendor numbers attributed."
+     }
+    },
+    "revisions_made": [],
+    "residual_issues": [
+     "Benchmark numbers are GitHub's own."
+    ]
+   },
+   "history_assessment": "History is partial: only local runs were inspected; no published history available, so repetition across published posts could not be checked."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+# Content preferences — voice, value standards, content mix and generation policy.
+# Authoritative for: language, tone, writing restrictions, content-type mix,
+# posts generated per run and content quality gates.
+# Publishing capacity lives in publishing-capacity.yaml; formats in format-selection.yaml.
+# Used by: Steps 04, 05, 07, 09
+version: 1
+
+language:
+  primary: en
+  geographic_audience: global
+
+voice:
+  tone: [professional, insightful, conversational, approachable]
+  writing_style: [natural, human-like, informative, easy to understand]
+  perspective: Technology founder and software product builder
+  technical_complexity: adaptive   # matched to the topic and its intended audience
+
+# Every post must deliver at least one of these.
+value_requirements:
+  - Explain important technology developments
+  - Provide practical insights
+  - Highlight business opportunities
+  - Educate the audience
+  - Explain technical concepts
+  - Compare technologies
+  - Discover useful tools
+  - Share actionable recommendations
+
+# Never simply summarize or rewrite a news article.
+# Address these questions whenever applicable (not a fixed post structure).
+analysis_questions:
+  - What happened?
+  - Why does it matter?
+  - What does it mean for developers, founders or businesses?
+  - How can the audience benefit from it?
+
+# Flexible targets across the publishing queue. Weights must total 100.
+content_mix:
+  - id: news_releases
+    name: Latest news and technology releases
+    weight: 45
+  - id: educational_technical
+    name: Educational and technical content
+    weight: 25
+  - id: tools_comparisons
+    name: Tools, comparisons and discoveries
+    weight: 15
+  - id: business_founder_insights
+    name: Business and founder-oriented insights
+    weight: 15
+
+writing_restrictions:
+  avoid:
+    - Generic AI-generated writing
+    - Repetitive opening hooks
+    - Unnecessary emojis
+    - Excessive hashtags
+    - Clickbait
+    - Engagement bait
+    - Misleading statements
+    - Unverified statistics
+    - Artificial controversy
+    - Generic motivational content
+    - Unnecessary promotional language
+    - Repetitive calls to action
+    - Fabricated first-person experiences
+
+# Decided by Claude per topic. No fixed writing template.
+decided_per_post:
+  - Post length
+  - Writing structure
+  - Opening hook
+  - Closing statement
+  - Hashtags
+  - Call to action
+
+generation:
+  max_posts_per_run: 3
+  allow_fewer_posts: true          # when too few valuable topics are found
+  allow_skip_run: true             # generate nothing when no topic qualifies
+
+quality_gates:
+  require_original_insights: true
+  require_source_verification: true
+  require_duplicate_detection: true
+  # false: there is no approval column in the Content tab. Step 09 is the last check and n8n
+  # publishes every exported post. true would export rows as awaiting_approval, which nothing clears.
+  require_human_approval_before_publishing: false
+
+# Step 07 writing policy. Claude writes every word; scripts only check these limits.
+writing:
+  caption:
+    # LinkedIn documents 3,000 characters for post text in the (legacy) UGC Post API. The current
+    # Posts API schema states no maximum for `commentary`; Step 10 must confirm before export.
+    max_chars: 3000
+    max_chars_source: "LinkedIn UGC Post API documentation (legacy): text of a post, max 3000 characters"
+    max_chars_status: documented_legacy_api_unconfirmed_for_posts_api
+    # Text before LinkedIn's "see more" fold is not documented by LinkedIn; it is not enforced.
+  text_post:
+    # A text post is a short news flash (user's decision, 2026-12-02): the whole news in 2-4 lines, nothing else.
+    # Lines are non-empty lines, not counting a hashtag-only line. Media posts keep the full-description caption.
+    min_lines: 2
+    max_lines: 4
+    max_chars: 600
+  hashtags:
+    # No creator-supplied hashtag policy exists. Default: a small optional set, zero allowed.
+    min: 0
+    max: 3
+    source: default   # not creator-supplied; replace when the creator states a policy
+  # Writing-quality guidelines, not a blacklist: a match is reported as a warning for Claude's
+  # review, never as an automatic rejection.
+  generic_phrases:
+    - "in today's rapidly evolving"
+    - "in today's fast-paced"
+    - "the future is here"
+    - "game changer"
+    - "game-changer"
+    - "let's dive in"
+    - "here's the thing"
+    - "what does this mean for us"
+    - "this changes everything"
+    - "the possibilities are endless"
+    - "are you ready for the future"
+    - "it's not just about"
+    - "buckle up"
+    - "unlock the power"
+  engagement_bait:
+    - "agree?"
+    - "thoughts?"
+    - "comment yes"
+    - "like and share"
+    - "follow me for more"
+    - "smash that"
+  style_warnings:
+    max_em_dashes: 2           # in the caption
+    max_question_marks: 3      # rhetorical questions across the caption
+    max_emojis: 2
+  video:
+    max_words_per_second: 3.0  # narration pace sanity check (about 180 words per minute)

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>arXiv Query</title><id>http://arxiv.org/api/x</id><updated>{{iso:0}}</updated>
+  <entry>
+    <id>http://arxiv.org/abs/2611.01234v1</id>
+    <updated>{{iso:-20}}</updated><published>{{iso:-20}}</published>
+    <title>Tool-Using Agents at Scale</title>
+    <summary>We study tool-using LLM agents.</summary>
+    <author><name>A. Researcher</name></author><author><name>B. Scientist</name></author>
+    <link href="http://arxiv.org/abs/2611.01234v1" rel="alternate" type="text/html"/>
+    <category term="cs.AI"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.00001v3</id>
+    <updated>{{iso:-5}}</updated><published>{{iso:-30000}}</published>
+    <title>An Old Paper, Revised</title>
+    <summary>Revised.</summary>
+    <link href="http://arxiv.org/abs/2201.00001v3" rel="alternate" type="text/html"/>
+  </entry>
+</feed>

@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research.schema.json",
+  "title": "Research Results",
+  "description": "Step 02 output (step-02/research_results.json): research candidates discovered from free providers, with provenance, dates and extraction state. Nothing here is verified; verification_status stays 'pending' until Step 03. $defs also define research_plan.json, research_report.json and validation_report.json.",
+  "type": "object",
+  "required": ["schema_version", "run_id", "step", "stage", "generated_at", "timezone", "config_fingerprint",
+               "plan_file", "relevance_review", "candidates", "removed", "event_clusters"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "run_id": {"$ref": "#/$defs/run_id"},
+    "step": {"const": "02"},
+    "stage": {"enum": ["collected", "reviewed"],
+              "description": "collected = deterministic collection done; reviewed = Claude's relevance review applied."},
+    "generated_at": {"$ref": "#/$defs/timestamp"},
+    "timezone": {"type": "string"},
+    "config_fingerprint": {"$ref": "#/$defs/fingerprint"},
+    "plan_file": {"const": "research_plan.json"},
+    "relevance_review": {
+      "type": "object",
+      "required": ["status", "reviewer", "reviewed_at"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["pending", "completed"]},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"$ref": "#/$defs/nullable_timestamp"}
+      }
+    },
+    "candidates": {"type": "array", "items": {"$ref": "#/$defs/candidate"}},
+    "removed": {"type": "array", "items": {"$ref": "#/$defs/removal"}},
+    "event_clusters": {"type": "integer", "minimum": 0,
+                       "description": "Number of groups of independent coverage of the same likely event."}
+  },
+  "$defs": {
+    "run_id": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"},
+    "fingerprint": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"},
+    "nullable_timestamp": {"anyOf": [{"$ref": "#/$defs/timestamp"}, {"type": "null"}]},
+    "nullable_string": {"type": ["string", "null"]},
+    "provider": {"enum": ["google_news", "official_feeds", "hacker_news", "github", "research_publications", "web_search"]},
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_id", "title", "description", "author", "category", "source_name", "source_type",
+                   "discovery_url", "original_url", "canonical_url", "published_at", "event_at", "updated_at",
+                   "first_seen_at", "retrieved_at", "date_sources", "date_confidence", "date_flags",
+                   "discovery_provider", "research_query", "research_query_id", "also_discovered_via",
+                   "event_cluster_id", "engagement_signals", "supporting_information", "freshness_class",
+                   "freshness_window_hours", "freshness_reference", "preliminary_relevance", "relevance_reason",
+                   "extraction_status", "extraction_notes", "verification_status"],
+      "properties": {
+        "candidate_id": {"type": "string", "pattern": "^c-[0-9a-f]{12}(-\\d+)?$"},
+        "title": {"type": "string", "minLength": 1},
+        "description": {"$ref": "#/$defs/nullable_string", "description": "Factual summary or excerpt taken from the source; null if unavailable."},
+        "author": {"$ref": "#/$defs/nullable_string"},
+        "category": {"$ref": "#/$defs/nullable_string", "description": "Content category id from creator-profile.yaml; null until known."},
+        "source_name": {"$ref": "#/$defs/nullable_string"},
+        "source_type": {"enum": ["official", "research", "code_repository", "news_publisher", "aggregator",
+                                 "web_search", "other", "community"]},
+        "discovery_url": {"type": "string", "description": "URL the provider returned (may be a redirect or API URL)."},
+        "original_url": {"$ref": "#/$defs/nullable_string", "description": "Publisher's article URL; null when the provider does not expose it."},
+        "canonical_url": {"$ref": "#/$defs/nullable_string"},
+        "published_at": {"$ref": "#/$defs/nullable_timestamp", "description": "Publication time of the item itself. Never defaulted to the retrieval time."},
+        "event_at": {"$ref": "#/$defs/nullable_timestamp", "description": "When the underlying event happened, only when a source states it (e.g. release time)."},
+        "updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "first_seen_at": {"$ref": "#/$defs/nullable_timestamp", "description": "Earliest provider-reported time the item existed (e.g. Hacker News submission)."},
+        "retrieved_at": {"$ref": "#/$defs/timestamp"},
+        "date_sources": {"type": "object", "additionalProperties": {"$ref": "#/$defs/nullable_string"},
+                         "description": "Provenance of each date field."},
+        "date_confidence": {"enum": ["high", "medium", "low", "unknown"]},
+        "date_flags": {"type": "array", "uniqueItems": true,
+                       "items": {"enum": ["missing_published_at", "event_date_unverified", "original_url_unresolved",
+                                          "undated", "date_conflict", "freshness_from_updated_at",
+                                          "freshness_from_first_seen_at", "possibly_old_event"]}},
+        "discovery_provider": {"$ref": "#/$defs/provider"},
+        "research_query": {"$ref": "#/$defs/nullable_string"},
+        "research_query_id": {"$ref": "#/$defs/nullable_string"},
+        "also_discovered_via": {"type": "array", "items": {"type": "object"}},
+        "event_cluster_id": {"$ref": "#/$defs/nullable_string"},
+        "engagement_signals": {"type": "object", "description": "Preliminary trend signals only (points, comments, stars)."},
+        "supporting_information": {"type": "object"},
+        "freshness_class": {"$ref": "#/$defs/nullable_string"},
+        "freshness_window_hours": {"type": ["number", "null"], "minimum": 0},
+        "freshness_reference": {"enum": ["published_at", "updated_at", "first_seen_at"]},
+        "preliminary_relevance": {"enum": [null, "relevant"], "description": "null until Claude's relevance review."},
+        "relevance_reason": {"$ref": "#/$defs/nullable_string"},
+        "event_date_note": {"$ref": "#/$defs/nullable_string"},
+        "extraction_status": {"enum": ["not_attempted", "success", "partial", "failed", "access_restricted",
+                                       "disallowed_by_robots", "blocked_challenge", "unsupported_content",
+                                       "skipped_redirect_url", "not_needed_api_metadata"]},
+        "extraction_notes": {"$ref": "#/$defs/nullable_string"},
+        "verification_status": {"const": "pending"}
+      }
+    },
+    "removal": {
+      "type": "object",
+      "required": ["candidate_id", "title", "reason"],
+      "properties": {
+        "candidate_id": {"$ref": "#/$defs/nullable_string"},
+        "title": {"$ref": "#/$defs/nullable_string"},
+        "reason": {"enum": ["duplicate", "malformed", "invalid_url", "outdated", "raw_cap", "irrelevant"]},
+        "detail": {"$ref": "#/$defs/nullable_string"},
+        "merged_into": {"type": "string"}
+      }
+    },
+    "query": {
+      "type": "object",
+      "required": ["id", "text", "category", "freshness_class", "window_hours", "providers", "rationale"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,32}$"},
+        "text": {"type": "string", "minLength": 2, "maxLength": 200},
+        "category": {"$ref": "#/$defs/nullable_string"},
+        "freshness_class": {"type": "string"},
+        "window_hours": {"type": "number", "exclusiveMinimum": 0},
+        "providers": {"type": "array", "uniqueItems": true,
+                      "items": {"enum": ["google_news", "hacker_news", "github", "research_publications", "web_search"]}},
+        "provider_text": {"type": "object", "additionalProperties": {"type": "string", "minLength": 2, "maxLength": 200}},
+        "rationale": {"type": "string", "minLength": 3}
+      }
+    },
+    "research_plan": {
+      "type": "object",
+      "required": ["schema_version", "run_id", "planner", "created_at", "local_date", "timezone",
+                   "config_fingerprint", "rationale", "queries"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {"const": "1.0"},
+        "run_id": {"$ref": "#/$defs/run_id"},
+        "planner": {"enum": ["claude", "config_fallback"]},
+        "created_at": {"$ref": "#/$defs/timestamp"},
+        "local_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+        "timezone": {"type": "string"},
+        "config_fingerprint": {"$ref": "#/$defs/fingerprint"},
+        "rationale": {"type": "string", "minLength": 3},
+        "recent_developments_considered": {"type": "array", "items": {"type": "string"}},
+        "queries": {"type": "array", "items": {"$ref": "#/$defs/query"}},
+        "official_feeds": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "enabled": {"type": "boolean"},
+            "organizations": {"type": "array", "items": {"type": "string"}, "description": "Empty = all configured organizations."},
+            "freshness_class": {"type": "string"},
+            "window_hours": {"type": "number", "exclusiveMinimum": 0}
+          }
+        },
+        "hacker_news": {"type": "object", "additionalProperties": false,
+                        "properties": {"top_stories": {"type": "integer", "minimum": 0}}},
+        "github": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "release_repositories": {"type": "array", "items": {"type": "string"}},
+            "freshness_class": {"type": "string"},
+            "release_window_hours": {"type": "number", "exclusiveMinimum": 0},
+            "min_stars": {"type": "integer", "minimum": 0}
+          }
+        },
+        "limits": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0},
+                   "description": "Optional lower limits for this run; may never raise configured limits."},
+        "effective_limits": {"type": "object"},
+        "validation_warnings": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "provider_summary": {
+      "type": "object",
+      "required": ["provider", "status", "skip_reason", "queries_executed", "raw_items", "candidates", "errors", "warnings"],
+      "properties": {
+        "provider": {"$ref": "#/$defs/provider"},
+        "status": {"enum": ["success", "partial", "failed", "skipped"]},
+        "skip_reason": {"$ref": "#/$defs/nullable_string"},
+        "paid": {"type": "boolean"},
+        "queries_executed": {"type": "integer", "minimum": 0},
+        "raw_items": {"type": "integer", "minimum": 0},
+        "candidates": {"type": "integer", "minimum": 0},
+        "errors": {"type": "array"},
+        "warnings": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "outcome": {"enum": ["success", "success_with_warnings", "no_relevant_results", "blocked", "failed"]},
+    "research_report": {
+      "type": "object",
+      "required": ["schema_version", "run_id", "stage", "outcome", "started_at", "finished_at", "timezone",
+                   "planner", "providers_attempted", "providers_succeeded", "providers_failed", "providers_skipped",
+                   "providers", "queries_executed", "counts", "source_diversity", "extraction", "rate_limits",
+                   "requests", "warnings", "errors", "external_research_api_charges"],
+      "properties": {
+        "schema_version": {"const": "1.0"},
+        "run_id": {"$ref": "#/$defs/run_id"},
+        "stage": {"enum": ["collected", "reviewed"]},
+        "outcome": {"$ref": "#/$defs/outcome"},
+        "started_at": {"$ref": "#/$defs/timestamp"},
+        "finished_at": {"$ref": "#/$defs/timestamp"},
+        "started_at_local": {"type": "string"},
+        "timezone": {"type": "string"},
+        "planner": {"enum": ["claude", "config_fallback"]},
+        "providers_attempted": {"type": "array", "items": {"$ref": "#/$defs/provider"}},
+        "providers_succeeded": {"type": "array", "items": {"$ref": "#/$defs/provider"}},
+        "providers_failed": {"type": "array", "items": {"$ref": "#/$defs/provider"}},
+        "providers_skipped": {"type": "array", "items": {"$ref": "#/$defs/provider"}},
+        "providers": {"type": "array", "items": {"$ref": "#/$defs/provider_summary"}},
+        "queries_executed": {"type": "array"},
+        "counts": {
+          "type": "object",
+          "required": ["raw_candidates_discovered", "malformed_removed", "duplicates_removed", "outdated_removed",
+                       "raw_cap_removed", "irrelevant_removed", "final_candidates"],
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        },
+        "source_diversity": {"type": "object"},
+        "extraction": {"type": "object"},
+        "rate_limits": {"type": "array"},
+        "requests": {"type": "object"},
+        "warnings": {"type": "array", "items": {"type": "string"}},
+        "errors": {"type": "array"},
+        "external_research_api_charges": {
+          "type": "object",
+          "required": ["estimated_usd", "paid_providers_used", "note"],
+          "properties": {
+            "estimated_usd": {"type": ["number", "null"], "minimum": 0},
+            "paid_providers_used": {"type": "array", "items": {"type": "string"}},
+            "note": {"type": "string"}
+          }
+        }
+      }
+    },
+    "validation_report": {
+      "type": "object",
+      "required": ["schema_version", "run_id", "stage", "validated_at", "outcome", "passed", "checks"],
+      "properties": {
+        "schema_version": {"const": "1.0"},
+        "run_id": {"$ref": "#/$defs/run_id"},
+        "stage": {"enum": ["collected", "reviewed"]},
+        "validated_at": {"$ref": "#/$defs/timestamp"},
+        "outcome": {"$ref": "#/$defs/outcome"},
+        "passed": {"type": "boolean"},
+        "checks": {
+          "type": "array",
+          "items": {"type": "object", "required": ["name", "passed", "detail"],
+                    "properties": {"name": {"type": "string"}, "passed": {"type": "boolean"},
+                                   "detail": {"type": "string"}}}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "creator-profile.schema.json",
+  "title": "Creator Context",
+  "description": "SCAFFOLDING \u2014 Step 01 output: creator identity, expertise, audience and preferences. Fields beyond identifiers are not yet defined.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string",
+      "description": "Run identifier (YYYY-MM-DD-HHMMSS-<id>)."
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id"
+  ],
+  "additionalProperties": true
+}

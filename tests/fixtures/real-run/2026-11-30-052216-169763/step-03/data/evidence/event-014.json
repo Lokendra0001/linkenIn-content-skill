@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-014",
+  "working_title": "Omata AI's WhatsApp business operating system for Nigerian SMEs",
+  "candidate_ids": [
+    "c-281e75cafb75"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-014-c1",
+      "text": "Nigerian startup Omata AI has built a WhatsApp-native business operating system for SMEs",
+      "claim_type": "product_launch",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-281e75cafb75"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-22d9d5fb0496",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+      "final_url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/?utm_source=rss&utm_medium=rss&utm_campaign=nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes",
+      "canonical_url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+      "source_key": "disruptafrica.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:05Z",
+      "title": "Nigeria’s Omata AI turns WhatsApp into a business operating system for SMEs",
+      "publisher": "Disrupt Africa",
+      "author": "Tom Jackson",
+      "published_at": "2026-11-27T06:00:10Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "article_meta:article:published_time"
+      },
+      "text": "Nigeria’s Omata AI turns WhatsApp into a business operating system for SMEs\nNigerian startup Omata AI has built a WhatsApp-native business operating system that helps small and medium-sized enterprises (SMEs) manage their day-to-day operations through simple conversations.\nNigerian startup Omata AI has built a WhatsApp-native business operating system that helps small and medium-sized enterprises (SMEs) manage their day-to-day operations through simple conversations. The flagship product of Autonomous Data Enterprise, a company founded in 2026 by Stanley Okafor, Omata AI lets merchants record sales, manage inventory, track customer balances and monitor business performance by sending WhatsApp messages. A connected dashboard gives them more oversight. “Our vision is to make business management as easy as sending a WhatsApp message,” Okafor told Disrupt Africa. “For example, a trader can send a message such as, “I sold two bags of rice for NGN50,000”, and Omata AI can interpret the information, prepare a structured transaction and request the merchant’s approval before confirmation.” Okafor said that many small businesses across Africa still rely on notebooks, memory and scattered WhatsApp chats to manage their records. Existing accounting, POS and inventory tools are often too complex or too costly for them. “Rather than asking merchants to adapt to complicated software, we want business software to adapt to the way they already operate,” he said. The startup’s main differentiator is what Okafor calls a “human-approval-first” architecture. Under this design, AI cannot change financial records without the business owner’s sign-off. “Unlike a general-purpose chatbot, a business-management system cannot afford to misinterpret figures or process the same transaction repeatedly,” he said. Omata AI is founder-funded and pre-revenue. It is currently working with 10 merchants in early-stage pilots, and it is entered in the Meta Global AI Developer Hackathon 2026. The startup plans to adopt a subscription model with affordable entry-level plans for individual traders. “We are prioritising product validation, merchant feedback and operational reliability rather than aggressively scaling user numbers,” Okafor said. The startup is focused on Nigeria for now but plans a gradual expansion into other African markets where WhatsApp is widely used for business.",
+      "text_sha256": "sha256:c8ced050f182cf7af7d6d5e38d7f89b3ffbbb14cd2fd50d4b9f0825d6f1372e3",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "“Our vision is to make business management as easy as sending a WhatsApp message,” Okafor told Disrupt Africa."
+      ],
+      "candidate_ids": [
+        "c-281e75cafb75"
+      ]
+    }
+  ],
+  "request_results": [],
+  "possible_shared_origins": []
+}

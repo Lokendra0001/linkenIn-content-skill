@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "stage": "finalized",
+  "validated_at": "2026-11-30T06:13:48Z",
+  "outcome": "failed",
+  "passed": false,
+  "checks": [
+    {
+      "name": "step02_inputs_unchanged",
+      "passed": true,
+      "detail": "Step 02 files match their prepare-time hashes"
+    },
+    {
+      "name": "decisions_schema",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "events_decided",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "claims_decided",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "evidence_traceable",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "excerpts_match_evidence",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "sources_assessed",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "dates_not_fabricated",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "independence_recorded",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "primary_source_valid",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "contradictions_recorded",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "corrections_documented",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "release_status_accurate",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "research_findings_not_presented_as_fact",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "status_consistent_with_evidence",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:verification_results.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:verified_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:rejected_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:event_clusters.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:source_assessments.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:extracted_claims.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "unique_event_ids",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "all_candidates_dispositioned",
+      "passed": true,
+      "detail": "39 of 39 candidates"
+    },
+    {
+      "name": "cluster_provenance_preserved",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "verified_topics_eligible_only",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "no_unauthorized_paid_providers",
+      "passed": true,
+      "detail": "only free, enabled providers were used"
+    },
+    {
+      "name": "missing_evidence_identified",
+      "passed": false,
+      "detail": "event-003: not eligible but no limitations recorded; event-004: not eligible but no limitations recorded; event-007: not eligible but no limitations recorded; event-016: not eligible but no limitations recorded; event-017: not eligible but no limitations recorded"
+    },
+    {
+      "name": "schema:verification_report.json",
+      "passed": true,
+      "detail": "ok"
+    }
+  ]
+}

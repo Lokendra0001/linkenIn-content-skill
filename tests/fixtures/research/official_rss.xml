@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Example Co Blog</title><link>https://example.com/blog</link>
+<item>
+  <title>Introducing Example Agents 2.0</title>
+  <link>https://example.com/blog/agents-2?utm_source=rss&amp;utm_medium=feed</link>
+  <pubDate>{{rfc:-6}}</pubDate>
+  <author>team@example.com (Example Team)</author>
+  <description>&lt;p&gt;Example Agents 2.0 adds &lt;b&gt;tool calling&lt;/b&gt; and MCP support.&lt;/p&gt;</description>
+</item>
+<item>
+  <title>Our 2024 year in review</title>
+  <link>https://example.com/blog/2024-review</link>
+  <pubDate>{{rfc:-2000}}</pubDate>
+</item>
+<item>
+  <title>A post from the future</title>
+  <link>https://example.com/blog/future</link>
+  <pubDate>{{rfc:+500}}</pubDate>
+</item>
+</channel></rss>

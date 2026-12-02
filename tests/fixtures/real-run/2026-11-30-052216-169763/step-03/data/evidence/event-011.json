@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-011",
+  "working_title": "Congress to question Nvidia's Jensen Huang over China-linked espionage allegations",
+  "candidate_ids": [
+    "c-6e9f9fc38d1e"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-011-c1",
+      "text": "Jensen Huang is scheduled to be questioned by US congressional committees this week over his ties to a suspected Chinese spy",
+      "claim_type": "scheduled_event",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-6e9f9fc38d1e"
+    },
+    {
+      "claim_id": "event-011-c2",
+      "text": "US officials suspect Alice Huang of spying for China",
+      "claim_type": "legal_investigation",
+      "assertion_type": "allegation",
+      "central": false,
+      "from_candidate_id": "c-6e9f9fc38d1e"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-1ae712a5c75f",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+      },
+      "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+      "final_url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+      "canonical_url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+      "source_key": "nbcnews.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips",
+      "publisher": "NBC News",
+      "author": "Alexandra Marquez",
+      "published_at": "2026-11-29T20:56:15Z",
+      "updated_at": "2026-11-30T04:12:03Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips\nRep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.\nRep. Ro Khanna, D-Calif., said Sunday that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week. In an interview with NBC News’ “Meet the Press,” Khanna referenced the scandal that led to Huang’s ouster earlier this month before he was reinstated as CEO last week. “The affair has gotten — alleged affair — has gotten all the attention,” Khanna said, referring to Huang’s extramarital relationship with a suspected Chinese spy who worked at Megaspeed, a cloud-computing firm based in Singapore that allegedly helped China gain access to Nvidia’s chips. But the focus, Khanna said, should be on “China stealing our most advanced chips.” “If they’re stealing them, that allows them to win or catch up in the AI race,” Khanna said. “And that’s an issue whether you’re a Republican, independent or Democrat.” Huang was removed from his post as Nvidia’s chief earlier this month after his affair with Alice Huang, the suspected Chinese spy, became public. He told Nvidia employees in a memo that he was “unfaithful” to his wife and in a later post on X said that he had made “serious mistakes” in his personal life. He was reinstated to his post last week after President Donald Trump urged Nvidia’s board to bring Huang back. Trump on Sunday stood behind Huang once again, saying the CEO was necessary for the innovation of AI chips. “Jensen has new chips coming out that I don’t believe anybody else could even produce,” Trump said, adding that the U.S. should “protect” their development. “Without Jensen, I don’t think you’re coming out. You know, we’re 10 years ahead of anybody because of that chip, and now he has two more coming out, so you know he’s the greatest ever in that business, and we want to, we want to protect our geniuses,” Trump added. The House Foreign Affairs Committee will interview Huang on Dec. 1, and the Senate Banking Committee will receive testimony from Huang on Dec. 3. “The issue is not Jensen’s personal conduct. The issue is, Did China steal our most advanced chips?” Khanna said, adding later that he planned to press Huang on what he knew even though he said he has a good relationship with the tech CEO and has praised him in the past. The congressman said he planned to press Huang on how much he knew about the Chinese government’s involvement with Alice Huang’s husband, Kang Wei. “What did he know about Kang Wei? Did he know that Kang Wei was building, at the Chinese government’s request, data centers for China? Did he know that our most advanced chips are in those data centers, and did he know that they were going through Singapore, through Alice Huang?” Khanna asked. Sen. Chris van Hollen, D-Md., who sits on the Senate Banking Committee, told CBS News’ “Face the Nation” on Sunday that, “Congress is going to have to shine a very bright light on this.” He said a mix of issues involving Huang’s ties to the White House should make members of Congress ask whether this is “a case where corruption is undermining our national security.” He pointed to Nvidia’s $25 million contribution to the president’s White House ballroom renovation project. NBC News previously reported that Huang also advises Trump on AI issues. FOR SUBSCRIBERSIran reels from ‘silent war’ as Trump’s blockade hits hard FOR SUBSCRIBERS100 years of a holiday spectacle as American as pumpkin pie FOR SUBSCRIBERSIran reels from ‘silent war’ as Trump’s blockade hits hard FOR SUBSCRIBERS100 years of a holiday spectacle as American as pumpkin pie “You’ve got Jensen Huang and Nvidia, who have contributed $25 million to the Trump gold ballroom. You’ve got other contributions made to campaigns, and he’s been running, essentially our AI policy, and now you have him at the same time, essentially with this apparent spy, and who’s smuggling chips to China,” van Hollen said. The Maryland senator called on the Justice Department to investigate Huang, but Congress should also “shine a very bright light” on the issue. Rep. Michael McCaul, R-Texas, who used to lead the House Foreign Affairs Committee, on Sunday told ABC’s “This Week” that he disagreed with the president’s decision to push for Huang’s reinstatement and called the move “a national security risk.” “I would not have done that,” McCaul said. He added, “The board decided to remove him from the CEO position. I know the president intervened, which is unprecedented, to put him back in that position. I think the president was concerned primarily about the economy, the stock market, the CEO Jensen Huang being a leader in advanced AI chips. So I understand maybe why he did that, but I think what he did was a national security risk.” Appearing later on “Meet the Press,” former U.S. Ambassador to the United Nations Nikki Haley called for a more thorough investigation into whether Jensen Huang’s relationship with Alice Huang compromised national security. “I think that the investigation needs to happen, and I don’t think that’s happened yet,” Haley said. She listed her own questions that she hoped a federal investigation could answer, including, “How was it that billions of dollars of chips, advanced chips, got to China? They got to China through one country, one customer: Megaspeed, Alice Huang’s company. How did they get to her?” Haley also noted that the stock market — and Nvidia’s share price — fell sharply after Jensen Huang’s exit, saying it shouldn’t have been a factor in his reinstatement. “There are too many questions that need to be answered, and what we can’t do is allow the corporate profits to dictate what we think American national security should be,” the former ambassador said. She also criticized the president’s role in getting Huang reinstated as CEO. “I don’t think an American president should ever tell a private company who should lead that company, or ever go and tell a private company that they are immune in the name of getting the economy going or corporate profits,” Haley said. “It was wrong. We don’t need to get into the business of that. I already thought this is wrong that the government is investing in private-sector businesses. That’s not what taxpayers want.” CORRECTION (Nov. 29, 2026, 2:39 p.m. ET): A previous version of this article mischaracterized statements from Jensen Huang. Huang told employees in a memo that he’d been “unfaithful” to his wife and later wrote that he had made “serious mistakes” in his personal life, but did not say he’d had relationships with multiple employees.",
+      "text_sha256": "sha256:c581f42e70c1622d8ac9f3d80741d95697760b6282fcf1fefd9d742baf706ce0",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "In an interview with NBC News’ “Meet the Press,” Khanna referenced the scandal that led to Huang’s ouster earlier this month before he was reinstated as CEO last week.",
+        "He told Nvidia employees in a memo that he was “unfaithful” to his wife and in a later post on X said that he had made “serious mistakes” in his personal life.",
+        "Chris van Hollen, D-Md., who sits on the Senate Banking Committee, told CBS News’ “Face the Nation” on Sunday that, “Congress is going to have to shine a very bright light on this.” He said a mix of issues involving Huang’s ties to the White House s…",
+        "Michael McCaul, R-Texas, who used to lead the House Foreign Affairs Committee, on Sunday told ABC’s “This Week” that he disagreed with the president’s decision to push for Huang’s reinstatement and called the move “a national security risk.” “I woul…",
+        "Huang told employees in a memo that he’d been “unfaithful” to his wife and later wrote that he had made “serious mistakes” in his personal life, but did not say he’d had relationships with multiple employees."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-3d180b6431d2",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+      },
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+      "final_url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+      "canonical_url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+      "source_key": "washingtonpost.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt; paywalled",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
+      "publisher": "The Washington Post",
+      "author": "Theodoric Meyer",
+      "published_at": "2026-11-30T00:00:42Z",
+      "updated_at": "2026-11-30T00:00:42Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.\nThe newly reinstated Nvidia CEO is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday.\nJensen Huang goes before Congress this week. Here’s what lawmakers want to know. Jensen Huang, CEO of Nvidia, during a television interview in London on Oct. 14. (Jose Sarmento Matos/Bloomberg/Getty Images) 2 min Loading... Jensen Huang, the newly reinstated president and chief executive of Nvidia, is headed to Capitol Hill this week — and members of Congress have a lot of questions. Huang resigned as CEO on Nov. 12 after revelations that he had an affair with Alice Huang, a Chinese business executive suspected by U.S. officials of being a spy. Eleven days later, Nvidia’s board reversed course, hiring him back at President Donald Trump’s urging. He is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday before the Senate Banking Committee. “The first question that needs to be answered is: Did he hold a security clearance?” Rep. Brian Fitzpatrick (R-Pennsylvania), a former FBI agent who sits on the House Intelligence Committee, said Sunday on CBS News’s “Face the Nation.” “Did he ever? Did he have it and it lapsed? Did he have it and it was current? Because with that comes responsibilities.” Rep. Ro Khanna (California), the top Democrat on the House select committee on China, said he wants to know whether Alice Huang sent advanced Nvidia computer chips to China in potential violation of export controls. “The alleged affair has gotten all the attention,” Khanna said Sunday on NBC’s “Meet the Press.” “The [question] is: Is China stealing our most advanced chips?” Rep. Jim Himes (Connecticut), the top Democrat on the House Intelligence Committee, said he was more interested in talking to Commerce Secretary Howard Lutnick — whose agency oversees export controls — and Alice Huang than in talking to Jensen Huang. “Alice Huang is really the key person here,” Himes told CNN’s “State of the Union.” ”I don’t know that we’re going to get a chance to talk to her. My suspicion is she’s not coming back to the States anytime soon.” Correction A previous version of this article said Huang was reinstated 12 days after he resigned. It was 11 days. Correction A headline with a previous version of this article misspelled the last name of Jensen Huang. Influencers push Van Hollen in video that spotlights fights over DOGE, detentions Sen. Chris Van Hollen (D-Maryland) during a Nov. 19 news conference at the Capitol. (Tierney L. Cross/For The Washington Post) 1 min Loading... A group of influencers is planning to share a video Sunday night promoting Sen. Chris Van Hollen (D-Maryland) for majority leader over Sen. Chuck Schumer (D-New York), the latest push by online creators to pressure Senate Democrats into supporting Van Hollen ahead of the Tuesday vote. The video features more than two dozen influencers, including actor Mark Ruffalo, who has spoken publicly against both Schumer and House Democratic leader Hakeem Jeffries (New York) to his more than 21 million followers on Instagram in recent weeks. The video collaboration, which will publish on Instagram, Facebook, TikTok and Substack, was organized by the creator “Friends of USAID.” In the video, creators praise Van Hollen’s record — including how the Maryland Democrat spoke out against the U.S. DOGE Service and flew to El Salvador in support of Kilmar Ábrego Garcia — and ask that people call their senators and urge them to vote Tuesday for Van Hollen, whom they promote as the candidate for change. Van Hollen is fighting to topple Schumer in the first contested election for Senate Democratic leader in more than three decades. Seventeen senators support Schumer, seven support Van Hollen and two have opposed Schumer without specifying whom they will support, while 29 remain publicly uncommitted. The Tuesday vote will take place by secret ballot. - C Christy Bieber·1h Should you close a credit card you no longer use? (iStock) 1 min Loading... If you’ve stopped using a credit card, closing it may seem like a no-brainer. It’s not. Closing a card can actually hurt your credit score and should be considered carefully. Credit utilization ratio is a key factor affecting your credit score, and a lower ratio is preferred. In fact, most experts recommend keeping your utilization below 30 percent of your available credit. Closing an unused card affects your utilization ratio because the available credit on that card disappears. If you have two cards with $5,000 credit lines and a $3,000 total balance, your utilization ratio is 30 percent because you have $10,000 in available credit. Closing one card raises your ratio to 60 percent because you cut available credit in half. Average age of accounts and payment history also impact your score. Closing old accounts means eventually losing their payment history and shortening your credit history. Unless you have a good reason to close an old card, like not trusting yourself to be responsible with credit or a high annual fee, keep the card open. Use it occasionally so the card issuer doesn’t shut it down, and benefit from the credit-building support it provides. White House reporter covering President Donald Trump and his political movement Vance flies to Palm Beach for round of golf with Trump Air Force Two and Air Force One on the tarmac after Vice President JD Vance flew into Donald J. Trump International Airport in West Palm Beach to play a round of golf with the president on Sunday. (Kevin Lamarque/Reuters) 1 min Loading... Vice President JD Vance made an unannounced trip to Florida, where he golfed with President Donald Trump on Sunday at the president’s private course in West Palm Beach. “The President and Vice President played a round of golf together this morning,” the White House said in a statement. The White House and the vice president’s office did not respond to a request for comment about what prompted the rare visit by Vance to Trump’s private golf club. The last time Vance visited Trump at the club was Jan. 2, ahead of a U.S. military strike that night in Venezuela, leading to the capture of Venezuelan President Nicolás Maduro. It’s unclear when Vance arrived in West Palm Beach. He flew on Wednesday to Ohio, where he planned to spend a few days visiting family over the Thanksgiving holiday, Vance said at the time. The vice president’s motorcade could be seen arriving at Trump International Golf Club around 8:45 a.m. Sunday, roughly 25 minutes after Trump got to the course. Vance’s motorcade left just behind Trump’s at 12:15 p.m. Vance was then spotted by a television camera boarding Air Force Two in golfing clothes just after 1 p.m. Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ President Donald Trump speaks with troops from Mar-a-Lago on Thanksgiving. (Julia Demaree Nikhinson/AP) 2 min Loading... Fox News host Shannon Bream used the term “artificial intelligence” during her show Sunday after President Donald Trump criticized Bream and Fox News for not referring to the technology as “super intelligence.” Trump said in a Saturday post on Truth Social that Fox News goes out of its way to use the term “artificial intelligence.” Trump ordered federal agencies earlier this year to use “super intelligence” and “SI” instead of “artificial intelligence” and “AI.” “Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, ‘Artificial,’ over and over again,” Trump wrote in another post Saturday. “Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence.” Trump said Saturday that Securities and Exchange Commission Chair Paul Atkins would soon make the term mandatory. It’s unclear for whom — the SEC has yet to announce any formal changes. On Sunday, Fox News devoted the entire hour “Fox News Sunday With Shannon Bream” to a special segment on the state of artificial intelligence. Bream did not refer to it as super intelligence, though she did briefly acknowledge Trump’s name for the technology. “Whether you want to call it AI, super intelligence, whatever it is — the questions are still the same,” Bream said. Fox News did not immediately return a request for comment. Brit Hume, chief political analyst for Fox News, said in a Sunday post on X that no government agency can make the name mandatory. “Can someone please explain to this man that this is America, where he is free to call it Super Intelligence if he likes and the rest of us are free to continue calling it Artificial intelligence if we like,” Hume wrote. U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says National Economic Council Director Kevin Hassett appeared on CNN’s “State of the Union” on Sunday. (Annabelle Gordon/For The Washington Post) 2 min Loading... Access to advanced artificial intelligence chips must be “tightened up” if it is found that China accessed them, Kevin Hassett, a top White House economic adviser, said Sunday. Revelations this month that Nvidia CEO Jensen Huang had an affair with Alice Huang, a former Megaspeed executive whom U.S. officials suspect of working for Chinese intelligence, heightened scrutiny of AI chip exports to China. Chinese companies have remotely accessed Nvidia chips through overseas data centers. The chips are for sale in China despite a U.S. ban, The Washington Post reported. Asked on CNN’s “State of the Union” about the administration’s support for Jensen Huang, Hassett, the National Economic Council director, said that if some of the latest chips have ended up in “bad hands,” including indirectly through data centers, it “absolutely has to be tightened up, if that’s true.” Inquiries over semiconductor chips are ongoing — the Justice and Commerce departments are investigating Megaspeed for potentially violating export controls. Huang is scheduled to testify before Congress this week, on Tuesday and Thursday. The Trump administration published a rule Nov. 16 that aims to curb the ability of Chinese companies to access advanced chips remotely. “We can still win the race because now we recognize that there is something that could have been done better,” Hassett said. “And we’re going to make sure that we do it better henceforth.” GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement Rep. Michael McCaul (R-Texas) at the Capitol on Nov. 18. 2 min Loading... Rep. Michael McCaul (R-Texas) said Sunday it was not appropriate for President Donald Trump to intervene by urging Nvidia to reinstate Jensen Huang as its chief executive after it was revealed that Huang had an affair with a suspected Chinese spy. McCaul, a former chairman of the House Foreign Affairs Committee, said he believed Trump pushed Nvidia’s board of directors to rehire Huang in an effort to help the stock market. “It’s unprecedented,” McCaul told ABC News’s Martha Raddatz on “This Week.” “I think maybe after the election the president heard this message that the economy is the issue — and let’s be honest, the AI industry drives the economy. And so I think that was his motivation.” Huang is set to testify Thursday before the Senate Banking Committee. He has never testified publicly before a congressional committee, and he has hired top law firms to help him prepare. He is also scheduled to appear Tuesday for a closed-door interview with multiple House panels. Huang resigned as CEO after admitting to an affair, though he did not refer directly to Alice Huang, who is suspected of links to Chinese intelligence. Alice Huang is also a former executive at Megaspeed, an Nvidia customer that is under federal investigation for potentially violating export controls. McCaul, who did not run for reelection and is set to leave Congress in January, said it was incumbent on lawmakers to investigate what happened. ",
+      "text_sha256": "sha256:53f4abea9c35dba98c5a1fb1a2645f8b750e68a25d9c430f6573fc96efdf9084",
+      "text_truncated": true,
+      "structured": {
+        "paywalled": true
+      },
+      "attribution_snippets": [
+        "“Alice Huang is really the key person here,” Himes told CNN’s “State of the Union.” ”I don’t know that we’re going to get a chance to talk to her.",
+        "“The President and Vice President played a round of golf together this morning,” the White House said in a statement.",
+        "“It’s unprecedented,” McCaul told ABC News’s Martha Raddatz on “This Week.” “I think maybe after the election the president heard this message that the economy is the issue — and let’s be honest, the AI industry drives the economy."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-a5c00926b091",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny"
+      },
+      "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny",
+      "final_url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny",
+      "canonical_url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny",
+      "source_key": "semafor.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:03Z",
+      "title": "Huang to testify before Congress amid mounting scrutiny",
+      "publisher": null,
+      "author": "Brendan Ruberry",
+      "published_at": "2026-11-29T22:42:32Z",
+      "updated_at": "2026-11-29T22:42:32Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Huang to testify before Congress amid mounting scrutiny\nNvidia’s powerful, export-controlled Blackwell chips were traced to a data center in Shanghai, Bloomberg reported, intensifying scrutiny of the US chipmaker ahead of CEO Jensen Huang’s testimony to Congress this week.\nNvidia’s powerful, export-controlled Blackwell chips were traced to a data center in Shanghai, Bloomberg reported, intensifying scrutiny of the US chipmaker ahead of CEO Jensen Huang’s testimony to Congress this week. The Blackwells — until recently the chipmaker’s most powerful processors, which have always been illegal to export to China — were linked to Nvidia customer Megaspeed, whose executive Alice Huang is accused of passing information to China’s spy agency during her affair with Huang. Playing out across weeks of turmoil in tech stocks, the unfolding scandal and questions around the White House’s enforcement of export restrictions have become prime fodder for bipartisan congressional investigations. One Washington-based advocate noted: “I expect members of Congress to take the gloves off.”",
+      "text_sha256": "sha256:68cc5bafeeaa949545c1883d8fe1f2f64eee916e7c9c577afe17f30178f6baf0",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-cf646d9ad40b",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress"
+      },
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+      "final_url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+      "canonical_url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+      "source_key": "spectrumlocalnews.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy",
+      "publisher": "Spectrum News",
+      "author": "Kate Nuechterlein",
+      "published_at": "2026-11-28T21:07:00Z",
+      "updated_at": "2026-11-28T21:07:00Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy\nHuang will appear before a Senate committee on Thursday and is expected to take part in private interviews with members of the House.\nNvidia CEO Jensen Huang will testify in the nation's capital in a few days as lawmakers demand answers about his abrupt return to Nvidia and his affair with an alleged Chinese spy. He will appear before a Senate committee on Thursday and is expected to take part in private interviews with members of the House. Democrats and Republicans alike have pledged to investigate Huang and his affair with a woman suspected of being a Chinese spy, starting with a Senate Banking Committee hearing Thursday morning. \"I think you'll see a pretty much untethered, rigorous... cross-examination of witnesses over the course of the next couple of weeks,\" Sen. Kevin Cramer, R-N.D., said. Meanwhile, four House Democrats are calling on President Donald Trump, who pushed Nvidia's board to reinstate Huang, to answer a series of questions about the scandal. \"Regardless of whether your memory is faulty or simply selective, the risks to the country remain,\" they wrote in a joint statement. Trump has continued to back the CEO, repeating that he poses no security risk. \"He's going to do a better job in the second time than even in the first, if that's possible,\" Trump said. \"Based on information and belief. I think he's absolutely fine.\" Huang and Nvidia's general counsel are also slated to take part in closed-door interviews with three House committees next week. Matt Pearl, who served on the National Security Council, said lawmakers will ask about the details of Huang's affair, including whether any sensitive information was shared and if Nvidia allowed its AI chips to be diverted to China. \"Chip diversion would benefit the Chinese economy, but it could go directly to the Chinese military… potentially it could really allow them to close that gap and use that technology in order to make their military more effective,\" said Pearl, of the Center for Strategic and International Studies. Some lawmakers are also calling on Commerce Secretary Howard Lutnick to testify, accusing him of failing to prevent China from accessing the advanced chips. Spectrum News reached out to the Department of Commerce for a response but has not heard back.",
+      "text_sha256": "sha256:093974d53daadf03fb7c92b25b637c20728ab95e4cf64f4ebfaf9bd0af57b045",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny"
+      },
+      "evidence_ids": [
+        "ev-a5c00926b091"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress"
+      },
+      "evidence_ids": [
+        "ev-cf646d9ad40b"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+      },
+      "evidence_ids": [
+        "ev-1ae712a5c75f"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+      },
+      "evidence_ids": [
+        "ev-3d180b6431d2"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

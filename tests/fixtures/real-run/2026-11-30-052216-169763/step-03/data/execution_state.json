@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "step02_results_sha256": "sha256:b3f292b39cef60431d8e4620c7ffa1dbdd59d461ab892c1b26422580f3aeb4bb",
+  "step02_files": {
+    "step-02/raw_results/github.json": "sha256:8bc8c95be27e6ab3246a6bc3dda4a742384726777c98c64d95f73ea112ab4d2a",
+    "step-02/raw_results/google_news.json": "sha256:232303204795bf247f8682c64cb31ca90e2a5180bf85060fbdff29a857522762",
+    "step-02/raw_results/hacker_news.json": "sha256:d7cab78b11c766175f4efac2e3877a6190c6da980df8b5e66af61751f943eb50",
+    "step-02/raw_results/official_feeds.json": "sha256:9f9561c48cc89539f0b841ebab55713801e6f810a6605d485b4c46b63589cd9b",
+    "step-02/raw_results/research_publications.json": "sha256:a0969b8091c07783afc2e53d7e82cf93550aadfba193016503419d91cb9c9246",
+    "step-02/raw_results/web_search.json": "sha256:d38c8add612834742c1616f8f19dab3fac389b60463b3bd29804d79abbb8b7ba",
+    "step-02/research_plan.json": "sha256:5cd78c2e6100de4f54c2d437b874f86939c061a5a24bd954d96d711c742bfaf3",
+    "step-02/research_report.json": "sha256:68160fbc2caad46e6018e3443e1978b3280132855ac6b3c8675ebb6618f5ba98",
+    "step-02/research_results.json": "sha256:b3f292b39cef60431d8e4620c7ffa1dbdd59d461ab892c1b26422580f3aeb4bb",
+    "step-02/validation_report.json": "sha256:8e8fa9aa153be2ef5ff9b5f07833da89ac4c5259aad06e9df64a0860c477fe2c"
+  },
+  "step02_config_fingerprint": "sha256:8906a19b4c68e0181a40af39db8168d1506eb177b10d4e03561f0bda4af98888",
+  "phases": {
+    "prepare": {
+      "started_at": "2026-11-30T06:01:43Z",
+      "finished_at": "2026-11-30T06:03:01Z",
+      "duration_seconds": 77.7,
+      "http": {
+        "requests_total": 153,
+        "requests_by_provider": {
+          "url_resolution": 114,
+          "github": 4,
+          "hacker_news": 12,
+          "research_publications": 2,
+          "evidence_pages": 21
+        },
+        "cache_hits": 7,
+        "rate_limits": []
+      },
+      "errors": [],
+      "blocked": false
+    },
+    "collect": {
+      "started_at": "2026-11-30T06:07:49Z",
+      "finished_at": "2026-11-30T06:08:06Z",
+      "duration_seconds": 16.9,
+      "http": {
+        "requests_total": 96,
+        "requests_by_provider": {
+          "url_resolution": 41,
+          "evidence_pages": 45,
+          "hacker_news": 5,
+          "google_news": 1,
+          "github": 4
+        },
+        "cache_hits": 0,
+        "rate_limits": []
+      },
+      "errors": [],
+      "blocked": false
+    },
+    "finalize": {
+      "started_at": "2026-11-30T06:15:24Z",
+      "finished_at": "2026-11-30T06:15:26Z",
+      "duration_seconds": 1.9,
+      "http": {},
+      "errors": []
+    }
+  },
+  "effective_limits": {
+    "max_evidence_requests_per_event": 6,
+    "max_evidence_requests_total": 150,
+    "max_url_hints": 40,
+    "max_requests_per_run": 450
+  },
+  "plan_warnings": []
+}

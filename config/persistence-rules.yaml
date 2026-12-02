@@ -1,0 +1,103 @@
+# Persistence — where operational state lives between daily runs and how the topic backlog
+# is maintained. Authoritative for: storage provider, worksheet names, backlog retention,
+# reverification periods, reservations and the production safety policy.
+# Freshness windows themselves stay in research-sources.yaml (freshness:); this file only
+# adds when a still-fresh stored topic must be re-verified.
+# Used by: Steps 02-04 (and later 10-11). Secrets come from environment variables only.
+version: 1
+
+creator_id: parth-patil          # stable key for this creator's rows; not a secret
+
+provider:
+  # Where the full operational state lives (the five worksheets below): local JSON files in
+  # local_dir. People and n8n use only the Google Sheets Content tab (content_sheet:), which is
+  # synced from and back into this state. PERSISTENCE_PROVIDER (env) or --persistence (CLI) can
+  # still select google_sheets for all five worksheets. There is no automatic fallback.
+  default: local
+  local_dir: .persistence        # relative to the skill root; git-ignored
+
+# The one tab in the Google spreadsheet: Topic | News Date | Found On | Post Created On | Updated On |
+# Update Reason | Score | Uploaded | Source | Type | Post Title | Post URL | Post Description (the full post
+# text, any type) | Published Date (+ hidden ID).
+# n8n publishes the first row not yet uploaded that has a post, then sets Uploaded = Yes and Published Date.
+# See scripts/persistence/content_sheet.py.
+content_sheet:
+  enabled: true
+  worksheet: Content
+  # Optional columns n8n may add to the right of ID with actual LinkedIn numbers. They are read into
+  # Published History; nothing is estimated when they are absent or empty.
+  metrics_columns: { Impressions: impressions, Reactions: reactions, Comments: comments, Reposts: reposts }
+
+# How past performance is used (Steps 04-07): an additional signal, never a replacement for quality.
+performance:
+  min_posts_per_group: 5         # a format or category needs this many measured posts before it is compared
+
+google_sheets:
+  spreadsheet_name: LinkedIn Content Automation
+  spreadsheet_id_env: GOOGLE_SHEETS_SPREADSHEET_ID
+  credentials_env: GOOGLE_APPLICATION_CREDENTIALS    # path to a service-account JSON key
+  timeout_env: GOOGLE_SHEETS_TIMEOUT_SECONDS
+  default_timeout_seconds: 20
+  max_attempts: 4                # bounded retries for 429 / 5xx / timeouts
+  backoff_base_seconds: 1.0      # exponential: 1, 2, 4 ... (Retry-After is honoured)
+  backoff_max_seconds: 30
+  max_cell_chars: 45000          # Google's limit is 50,000; large evidence stays in run files
+
+# Worksheet titles (columns are defined in schemas/persistence.schema.json).
+worksheets:
+  topic_backlog: Topic Backlog
+  publishing_queue: Publishing Queue
+  published_history: Published History
+  execution_logs: Execution Logs
+  archive: Rejected and Archived
+
+# Detailed evidence stays in run directories; sheets store references relative to this root
+# ("<run_id>/step-03/verified_topics.json#event-012"). On a different machine, point the root
+# at a shared, synced copy of runs/ (any store that implements EvidenceStore.read_json).
+evidence_storage:
+  provider: local_runs
+  root: runs                     # relative to the skill root unless absolute
+
+backlog:
+  active_target_min: 30          # informational target for the active backlog size
+  max_active_topics: 100         # above this, the lowest-scoring available/reserve topics are archived
+  max_pool_backlog_topics: 40    # backlog topics offered to Claude per run (highest latest_score first)
+  # Step 04 dispositions -> lifecycle state of the stored topic.
+  # reserve topics that meet minimum_selection_score are 'available'; lower ones are 'reserve'.
+  archive_dispositions:
+    rejected_low_score:          { reconsideration_allowed: false }
+    rejected_insufficient_value: { reconsideration_allowed: false }
+    rejected_brand_risk:         { reconsideration_allowed: false }   # never reconsidered automatically
+    rejected_stale:              { reconsideration_allowed: false }
+    rejected_duplicate:          { reconsideration_allowed: false }
+  significant_score_change: 10   # |new - previous| at or above this needs score_change_reason
+
+# A stored topic that is still fresh but whose verification is older than this must be
+# re-verified (Step 03) before automatic selection. Keys are freshness classes.
+reverification_after_days:
+  breaking_news: 1
+  recent_news: 3
+  trending_technology: 7
+  educational: 30
+  evergreen: 90
+
+reservations:
+  ttl_hours: 6                   # a selected topic not generated within this is reconciled at the next run
+
+# What a new, higher-scoring topic may displace (Section 19 policy).
+replacement_policy:
+  selected_not_generated: reconsider   # re-enters the pool and competes again
+  generated_not_approved: preserve     # preserve | reconsider
+  awaiting_approval: preserve          # human review state is kept
+  scheduled: preserve                  # approved and scheduled content is never displaced automatically
+  allow_time_sensitive_override: false # a major time-sensitive story may displace a scheduled post only if true
+
+slots:
+  # Evergreen posts may be prepared ahead for empty future days only when enabled.
+  prepare_evergreen_in_advance: false
+  max_advance_evergreen_posts: 1
+
+safety:
+  # Production must load persistent history before reserving topics. 'block' stops the run;
+  # there is no degraded mode that reserves topics without history.
+  on_history_unavailable: block

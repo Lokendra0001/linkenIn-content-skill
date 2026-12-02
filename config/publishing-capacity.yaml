@@ -1,0 +1,24 @@
+# Publishing capacity — shared settings the skill uses to size its work.
+# The skill never schedules or publishes. n8n reads the Google Sheets queue, picks the
+# actual publishing time, applies daily limits, publishes, retries and records history.
+# These values only tell Steps 04–06 how much content to prepare and how soon it is needed.
+# Used by: Steps 01–07 (timezone), 04 (capacity windows), 05–06 (posts per day).
+version: 1
+
+timezone: Asia/Kolkata
+
+frequency:
+  default_posts_per_day: 1
+  max_posts_per_day: 2
+  # One run makes this many publishing days of NEW posts (default_posts_per_day each), i.e. 3 new posts every
+  # run, whatever is already waiting. The skill is run by hand every 3 days and n8n publishes one a day, so the
+  # queue stays level. New posts are expected after the waiting ones (freshness is judged at that day).
+  days_per_run: 3
+  max_advance_days: 7          # how far ahead prepared content is expected to be used
+
+# Estimates of when n8n usually publishes (local times in `timezone`, 24-hour HH:MM;
+# start inclusive, end exclusive). Used only to judge freshness and capacity, never to
+# assign a publishing time.
+# The n8n publisher runs once a day at 08:00 (Asia/Kolkata), so there is one window.
+publishing_windows:
+  - { id: primary,     start: "07:00", end: "09:00", preferred_time: "08:00" }

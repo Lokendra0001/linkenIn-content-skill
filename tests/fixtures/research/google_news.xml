@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+<title>"AI agents" - Google News</title>
+<item>
+  <title>OpenAI launches new agent SDK for developers - TechCrunch</title>
+  <link>https://news.google.com/rss/articles/CBMiAAA?oc=5</link>
+  <guid isPermaLink="false">CBMiAAA</guid>
+  <pubDate>{{rfc:-3}}</pubDate>
+  <description>&lt;a href="https://news.google.com/rss/articles/CBMiAAA?oc=5"&gt;OpenAI launches new agent SDK for developers&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;TechCrunch&lt;/font&gt;</description>
+  <source url="https://techcrunch.com">TechCrunch</source>
+</item>
+<item>
+  <title>OpenAI launches agent SDK for developers and enterprises - The Verge</title>
+  <link>https://news.google.com/rss/articles/CBMiBBB?oc=5</link>
+  <pubDate>{{rfc:-5}}</pubDate>
+  <source url="https://www.theverge.com">The Verge</source>
+</item>
+<item>
+  <title>A look back at agent frameworks from last year - Example Daily</title>
+  <link>https://news.google.com/rss/articles/CBMiCCC?oc=5</link>
+  <pubDate>{{rfc:-400}}</pubDate>
+  <source url="https://exampledaily.com">Example Daily</source>
+</item>
+<item>
+  <title>Undated agent tooling roundup - Example Daily</title>
+  <link>https://news.google.com/rss/articles/CBMiDDD?oc=5</link>
+  <source url="https://exampledaily.com">Example Daily</source>
+</item>
+<item>
+  <title></title>
+  <link>https://news.google.com/rss/articles/CBMiEEE?oc=5</link>
+  <pubDate>{{rfc:-1}}</pubDate>
+</item>
+</channel></rss>

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "step": "03",
+  "outcome": "failed",
+  "input_file": "step-02/research_results.json",
+  "phases": {
+    "prepare": {
+      "started_at": "2026-11-30T06:01:43Z",
+      "finished_at": "2026-11-30T06:03:01Z",
+      "duration_seconds": 77.7,
+      "http": {
+        "requests_total": 153,
+        "requests_by_provider": {
+          "url_resolution": 114,
+          "github": 4,
+          "hacker_news": 12,
+          "research_publications": 2,
+          "evidence_pages": 21
+        },
+        "cache_hits": 7,
+        "rate_limits": []
+      },
+      "errors": [],
+      "blocked": false
+    },
+    "collect": {
+      "started_at": "2026-11-30T06:07:49Z",
+      "finished_at": "2026-11-30T06:08:06Z",
+      "duration_seconds": 16.9,
+      "http": {
+        "requests_total": 96,
+        "requests_by_provider": {
+          "url_resolution": 41,
+          "evidence_pages": 45,
+          "hacker_news": 5,
+          "google_news": 1,
+          "github": 4
+        },
+        "cache_hits": 0,
+        "rate_limits": []
+      },
+      "errors": [],
+      "blocked": false
+    },
+    "finalize": {
+      "started_at": "2026-11-30T06:13:45Z",
+      "finished_at": "2026-11-30T06:13:47Z",
+      "duration_seconds": 1.9,
+      "http": {},
+      "errors": []
+    }
+  },
+  "started_at": "2026-11-30T06:01:43Z",
+  "finished_at": "2026-11-30T06:13:47Z",
+  "duration_seconds": 724.8,
+  "counts": {
+    "input_candidates": 39,
+    "original_urls_available_initially": 18,
+    "additional_urls_resolved": 9,
+    "resolved_unconfirmed_domain": 0,
+    "unresolved_urls": 12,
+    "evidence_documents": 80,
+    "sources_inspected": 76,
+    "evidence_documents_unavailable": 4,
+    "distinct_source_sites": 56,
+    "primary_sources_discovered": 16,
+    "independent_supporting_sources": 46,
+    "independent_credible_supporting_sources": 44,
+    "duplicate_candidates_grouped": 4,
+    "unique_event_clusters": 35,
+    "eligible_topics": 23,
+    "rejected_or_unresolved_topics": 12
+  },
+  "claims": {
+    "supported": 41,
+    "partially_supported": 3,
+    "contradicted": 0,
+    "unverified": 5,
+    "total": 49
+  },
+  "events_by_status": {
+    "verified": 20,
+    "verified_with_corrections": 3,
+    "partially_verified": 0,
+    "unverified": 3,
+    "contradicted": 0,
+    "outdated": 9
+  },
+  "url_resolution": {
+    "by_method": {
+      "publisher_feed": 5,
+      "publisher_news_sitemap": 3,
+      "publisher_site_search": 1
+    }
+  },
+  "requests": {
+    "total": 249,
+    "by_provider": {
+      "url_resolution": 155,
+      "github": 8,
+      "hacker_news": 17,
+      "research_publications": 2,
+      "evidence_pages": 66,
+      "google_news": 1
+    },
+    "cache_hits": 7
+  },
+  "provider_failures": [],
+  "rate_limits": [],
+  "external_verification_api_charges": {
+    "estimated_usd": 0.0,
+    "paid_providers_used": [],
+    "note": "Only free providers and direct page fetches were used; Claude execution and infrastructure costs are not included."
+  },
+  "config_fingerprint": {
+    "step02": "sha256:8906a19b4c68e0181a40af39db8168d1506eb177b10d4e03561f0bda4af98888",
+    "current": "sha256:07ffc77dbe5b3d9d461ecd7982b6a23f7db2c74820d31546b8a9cc2614716b00",
+    "changed_since_step02": true
+  },
+  "warnings": [
+    "configuration changed since Step 02 ran (config_fingerprint differs)",
+    "12 publisher URLs remain unresolved",
+    "4 evidence documents could not be retrieved (restricted, robots, failed)"
+  ],
+  "errors": []
+}

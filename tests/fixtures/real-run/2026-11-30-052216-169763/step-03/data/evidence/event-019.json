@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-019",
+  "working_title": "n8n guide: fault tolerance for reliable AI workflows",
+  "candidate_ids": [
+    "c-71aaba6a84d7"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-019-c1",
+      "text": "n8n published a guide on using fault tolerance to make AI workflows reliable",
+      "claim_type": "other",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-71aaba6a84d7"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-051e907018e6",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://blog.n8n.io/fault-tolerance/",
+        "purpose": "candidate source"
+      },
+      "url": "https://blog.n8n.io/fault-tolerance/",
+      "final_url": "https://blog.n8n.io/fault-tolerance/",
+      "canonical_url": "https://blog.n8n.io/fault-tolerance/",
+      "source_key": "blog.n8n.io",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:50Z",
+      "title": "Fault Tolerance: Promote Reliable AI Workflows",
+      "publisher": "n8n Blog",
+      "author": "Yulia Dmitrievna",
+      "published_at": "2026-11-27T16:39:41Z",
+      "updated_at": "2026-11-27T16:39:41Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Fault Tolerance: Promote Reliable AI Workflows\nFault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded.\nFault tolerance keeps a system operating correctly when a component fails. But what if the component reports success? An AI agent might close a ticket after making the wrong change, leaving the next step to carry on as though everything went to plan. In this guide, we’ll explore how to build recovery into AI workflows and catch failures that don’t announce themselves. Understanding fault tolerance and its architecture Fault tolerance is a system’s ability to keep operating correctly when one or more components fail. A fault tolerance architecture brings together spare resources, failure detection, and recovery mechanisms so a failed component doesn’t bring down the service. Fault-tolerant systems typically rely on four elements: - Redundancy: Extra components provide an alternative when a primary component fails. - Replication: Copies of data or state let another component take over with the information it needs. - Monitoring and health checks: Checks detect failures and help determine when a component should stop receiving work. - Failover: Work shifts to a healthy component when the primary becomes unavailable. Fault tolerance vs. redundancy Redundancy means having spare components, while fault tolerance means the system can keep operating correctly when a component fails. A spare server contributes to server fault tolerance only if the system detects the failure, redirects work, and gives the replacement access to the state it needs. Fault tolerance vs. high availability High availability aims to minimize downtime, potentially allowing a brief interruption while a service restarts or fails over. The goal of fault tolerance is to keep the service operating through the failure. Both depend on addressing shared points of failure: Two servers won’t protect against a database outage if both rely on the same database. Techniques and patterns for fault tolerance A failed request doesn’t always need another attempt. Sometimes the safer response is to pause calls to a struggling service or recover from saved progress. The following examples of fault tolerance show how different patterns address different failures. Choose them per operation, based on what can go wrong and what recovery requires. Bounded retries and exponential backoff Retries give a temporary failure, like a rate limit or network interruption, a chance to clear. Exponential backoff increases the delay between attempts, while jitter adds randomness so clients don’t all retry together. Cap both attempts and total waiting time. For actions that change data, use idempotency keys where supported to prevent a retry from repeating an action that already succeeded. Circuit breakers A circuit breaker temporarily stops calls to a dependency after repeated failures. That gives the service time to recover and prevents requests from piling up behind it. After a waiting period, the breaker allows limited test requests before restoring normal traffic. While it’s open, the workflow needs an explicit response, like queuing work or routing to a fallback. Checkpointing Checkpointing saves progress at defined points so a workflow can resume without starting over. A checkpoint should record enough state to identify completed work and the next safe step. For example, saving which records were processed can prevent a failed batch from repeating every operation. The checkpoint needs to survive the failure it’s meant to protect against. Consensus algorithms Consensus algorithms like Raft help distributed components agree on shared state even when some nodes fail. They support tasks like electing a leader or agreeing on the order of updates. They generally operate within infrastructure such as distributed databases. Consensus depends on enough nodes remaining available to form a quorum; it doesn’t mean multiple AI models agreeing makes an answer correct. Bulkheads and isolation Bulkheads divide resources so one overloaded component can’t exhaust capacity for everything else. Separate worker pools or concurrency limits can keep a slow API from holding up unrelated workflows. The boundaries need to match the failure risk: Separate queues offer limited protection if their workers still compete for the same exhausted memory or database connections. Fault tolerance in AI agent workflows Retries, checkpoints, and isolation still apply to AI agent workflows but won’t catch every failure. An API timeout raises an error; a model that returns the wrong customer ID may complete successfully. The next step can then act on that mistake without triggering any recovery logic. Fault tolerance for agents needs to account for both. Alongside recovering from interrupted work, the workflow needs checks that catch incorrect results before they spread. What causes AI agent workflows to fail? Failures can originate across four layers, each requiring different controls: - LLMs: A model can invent facts, misinterpret instructions, or choose the wrong tool. Retrying may produce another plausible mistake, so a successful response still needs validation. - Tools and APIs: A tool call can partially succeed — updating a record before timing out, for example. Retrying without checking the outcome runs the risk of repeating the action. - State: Stale records or cluttered conversation history may lead the agent to act on outdated information. Context rot makes relevant details harder to track, while checkpoints can preserve earlier mistakes unless the saved state is validated. - Security: Malicious instructions in retrieved content can steer an agent toward unauthorized actions. Healthy infrastructure won’t detect that misuse; the workflow needs permission boundaries and approval checks around sensitive operations. Designing for fault-tolerant AI agent workflows Before deploying AI agents, decide what each operation is allowed to do and how you’ll verify that it worked. Recovery gets harder when you can’t tell which actions finished or whether the result is safe to pass downstream. The following design choices help make AI agents more reliable and give recovery logic clear boundaries: - Keep execution bounded: Use a defined sequence of steps or a loop with explicit stopping conditions. Limit tool calls, runtime, and spending so an agent can’t keep pursuing a failing approach indefinitely. - Give tools precise contracts: Define each tool’s name, purpose, required inputs, and expected outputs. Fix sensitive parameters outside the model’s control, and grant only the permissions the task requires. - Validate before proceeding: Check output structure and business rules before another step acts on the result. Valid JSON doesn’t prove that a customer ID exists or that a refund amount is allowed. - Record progress and protect against duplicates: Save validated state at recovery boundaries, including action IDs and confirmed outcomes. Use idempotency keys where supported, and reconcile uncertain outcomes before repeating writes. - Test recovery and escalation paths: Simulate timeouts, malformed responses, and partial successes. Check that fallback models meet the same acceptance criteria, and define where human oversight is required. Monitor incorrect outcomes alongside execution errors so silent failures feed back into testing. Fault tolerance in n8n Tools can improve fault tolerance. They should let you define recovery behavior and inspect what happened when a run went wrong. In n8n, an AI-native, source available workflow automation platform, you can configure recovery alongside the workflow logic it protects: - Retry temporary failures: Configure Retry On Fail at the node level. For full control over retry timing and exponential delays, build a utility retry loop using Edit Fields (Set), If, and Wait nodes. - Route or stop failed work: Use separate Error Trigger workflows to respond to failed executions. The Stop and Error node deliberately fails a run when your validation checks reject a result. - Switch models when a call fails: On supported versions of the AI Agent node, attach a fallback model and validate its output against the same acceptance criteria. - Bring in a human: Add human-in-the-loop review before selected tool calls execute, or configure a human fallback when the workflow needs help completing a request. - Customize recovery: Use JavaScript or Python in a Code node to add recovery logic, including checks against previously completed actions. - Investigate what happened: Inspect node inputs and outputs and rerun past executions for debugging (varies by plan). You can use change history to inspect or restore earlier workflow versions — versions from the last 24 hours are available for all users, while users on self-hosted Enterprise and Enterprise Cloud have longer version history. You can also trace executions with OpenTelemetry. Detailed agent and tool-call spans apply to the newer Agents feature; this feature is available to all self-hosted users. Make recovery part of the workflow with n8n Fault tolerance comes down to deciding what retries, what takes another path, and what stops for a human. For AI agents, those decisions also need to account for incorrect results that arrive without an error. In n8n, recovery logic sits alongside the steps it protects, so your team can inspect how a workflow handles failure and adjust it as requirements change. Try n8n Cloud today or self-host the Community Edition to start building your first fault-tolerant workflow.",
+      "text_sha256": "sha256:5bb1abd0931c80c2e43c3736a8ad6e695ea662cda1ceaa85d4fa621ce3a05d2d",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-71aaba6a84d7"
+      ]
+    }
+  ],
+  "request_results": [],
+  "possible_shared_origins": []
+}

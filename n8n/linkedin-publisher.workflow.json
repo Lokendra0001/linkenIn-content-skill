@@ -1,0 +1,1126 @@
+{
+  "name": "LinkedIn Publisher",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "13698001-ed3b-4683-a20f-d835ffc4cdce",
+      "name": "Every day at 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "documentId": {
+          "__rl": true,
+          "value": "1JV1L2KvC4fz_L_TP5f7-kJnoFrwNUUe2My2zWMlMOCA",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Content",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "id": "6cf5d286-af2a-4266-aa3a-ed6674ba1bb1",
+      "name": "Read content rows",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        220,
+        300
+      ],
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "jsCode": "// Contract (references/persistent-storage.md): take the first row from the top where\n// Uploaded is not Yes and Post URL or Post Description is filled. One post per run.\nconst yes = (v) => String(v ?? '').trim().toLowerCase() === 'yes';\nconst str = (v) => String(v ?? '').trim();\n\nconst ready = $input.all().map((i) => i.json).filter(\n  (r) => !yes(r['Uploaded']) && (str(r['Post URL']) || str(r['Post Description'])),\n);\nif (ready.length === 0) return [];\n\nconst r = ready[0];\nconst type = str(r['Type']);\nconst urls = str(r['Post URL']).split(/\\s*\\n\\s*/).filter(Boolean);\nconst t = type.toLowerCase();\nlet kind = 'unsupported';\nif (t === 'text') kind = 'text';\nelse if ((t === 'image' || t === 'infographic') && urls.length === 1) kind = 'image';\nelse if (t === 'pdf carousel' && urls.length === 1) kind = 'document';\nelse if (t === 'video' && urls.length === 1) kind = 'video';\n\nconst text = str(r['Post Description']);  // the full post text for every type\nif (kind !== 'unsupported' && !text) kind = 'unsupported';\n\nreturn [{\n  json: {\n    id: str(r['ID']),\n    topic: str(r['Topic']),\n    type,\n    kind,\n    title: str(r['Post Title']) || str(r['Topic']),\n    text,\n    // LinkedIn's Posts API needs these characters escaped in the post text.\n    commentary: text.replace(/[\\(*\\)\\[\\]\\{\\}<>@|~_\\\\]/g, (c) => '\\\\' + c),\n    url: urls[0] ?? '',\n    urls,\n  },\n}];\n"
+      },
+      "id": "feaf5421-b69c-4806-aba2-fee2c649a429",
+      "name": "Pick next post",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.linkedin.com/v2/userinfo",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "options": {}
+      },
+      "id": "f65280b5-3eff-416d-b4d0-da38d7d36491",
+      "name": "Get LinkedIn profile",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "9817c659-0171-4fdb-a191-2a28cbaff4a2",
+                    "leftValue": "={{ $('Pick next post').first().json.kind }}",
+                    "rightValue": "text",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "text"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "a5b28602-6999-4fe7-9f72-78c05d246c4a",
+                    "leftValue": "={{ $('Pick next post').first().json.kind }}",
+                    "rightValue": "image",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "image"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "4ece3acc-adde-43a4-b224-93791f1ee916",
+                    "leftValue": "={{ $('Pick next post').first().json.kind }}",
+                    "rightValue": "document",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "document"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "b7c1e0d2-5a6f-4c3e-9d1a-0f2e3d4c5b6a",
+                    "leftValue": "={{ $('Pick next post').first().json.kind }}",
+                    "rightValue": "video",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "video"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra"
+        }
+      },
+      "id": "783ba9f8-41bf-43fb-81ae-30220fd03269",
+      "name": "Route by post type",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        880,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "person": "={{ $('Get LinkedIn profile').first().json.sub }}",
+        "text": "={{ $('Pick next post').first().json.text }}",
+        "shareMediaCategory": "NONE",
+        "additionalFields": {}
+      },
+      "id": "6cdbaafa-b638-47d6-b555-3f291608657c",
+      "name": "Post text",
+      "type": "n8n-nodes-base.linkedIn",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Pick next post').first().json.url }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "id": "33d72c47-ba53-4813-9aff-e2ad010aaeb3",
+      "name": "Download image",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "person": "={{ $('Get LinkedIn profile').first().json.sub }}",
+        "text": "={{ $('Pick next post').first().json.text }}",
+        "shareMediaCategory": "IMAGE",
+        "binaryPropertyName": "data",
+        "additionalFields": {}
+      },
+      "id": "8cf0827a-4feb-499a-8285-96111a1521f8",
+      "name": "Post image",
+      "type": "n8n-nodes-base.linkedIn",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.linkedin.com/rest/documents?action=initializeUpload",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ initializeUploadRequest: { owner: 'urn:li:person:' + $('Get LinkedIn profile').first().json.sub } }) }}",
+        "options": {}
+      },
+      "id": "a4601a9d-5d96-4e58-ad00-63a05e1c9466",
+      "name": "Start PDF upload",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Pick next post').first().json.url }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "id": "354755bd-c794-4911-a8d8-459075a9872c",
+      "name": "Download PDF",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ $('Start PDF upload').first().json.value.uploadUrl }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "binaryData",
+        "inputDataFieldName": "data",
+        "options": {}
+      },
+      "id": "f4319ca0-5f51-4054-aa03-3680f215b3af",
+      "name": "Upload PDF to LinkedIn",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.linkedin.com/rest/posts",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ author: 'urn:li:person:' + $('Get LinkedIn profile').first().json.sub, commentary: $('Pick next post').first().json.commentary, visibility: 'PUBLIC', distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] }, content: { media: { title: $('Pick next post').first().json.title, id: $('Start PDF upload').first().json.value.document } }, lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false }) }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true
+            }
+          }
+        }
+      },
+      "id": "196d4549-e8aa-4302-941f-fc1b96e4d77b",
+      "name": "Post PDF carousel",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ 'Not published: \"' + $('Pick next post').first().json.topic + '\" has Type \"' + $('Pick next post').first().json.type + '\" (or an empty caption / more than one media URL). This workflow publishes Text, Image, Infographic, PDF carousel and Video. Uploaded was left unchanged.' }}"
+      },
+      "id": "891c0986-d731-4499-809f-fe80ba47d4ea",
+      "name": "Type not supported yet",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        1080
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1JV1L2KvC4fz_L_TP5f7-kJnoFrwNUUe2My2zWMlMOCA",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Content",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ID": "={{ $('Pick next post').first().json.id }}",
+            "Uploaded": "Yes",
+            "Published Date": "={{ $now.toISO({ suppressMilliseconds: true }) }}"
+          },
+          "matchingColumns": [
+            "ID"
+          ],
+          "schema": [
+            {
+              "id": "ID",
+              "displayName": "ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Uploaded",
+              "displayName": "Uploaded",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Published Date",
+              "displayName": "Published Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      },
+      "id": "b353abe5-99ef-4cb9-8edd-b53c161d6244",
+      "name": "Mark Uploaded = Yes",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2000,
+        240
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "width": 620,
+        "height": 400,
+        "content": "## LinkedIn publisher\nPublishes one post a day at 08:00 IST from the **Content** tab of the *LinkedIn Content Automation* sheet.\n\n**Rule:** the first row from the top where Uploaded is not Yes and Post URL or Post Description is filled. After LinkedIn accepts the post, Uploaded is set to Yes and Published Date is filled (matched on the hidden ID column). There is no approval step: every row with a post gets published.\n\n**Before publishing this workflow**\n1. *Read content rows* and *Mark Uploaded = Yes*: Google Service Account credential (the same key the skill uses).\n2. *Get LinkedIn profile* and every LinkedIn node: LinkedIn OAuth2 credential (needs the HTTPS domain for the redirect URL).\n3. Run once by hand with one test row.\n\n**Types:** Text, Image, Infographic, PDF carousel, Video (uploaded in parts, posted once LinkedIn has processed it). Multi-image and Article link stop with an error and are not marked uploaded."
+      },
+      "id": "da27d4cd-aae4-4cd7-a465-acfe3e754426",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Pick next post').first().json.url }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "id": "f4113609-e20c-5b3a-a9f3-4e054ab5b39a",
+      "name": "Download video",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// LinkedIn needs the exact file size before it hands out upload URLs.\nconst buf = await this.helpers.getBinaryDataBuffer(0, 'data');\nreturn [{ json: { size: buf.length }, binary: $input.first().binary }];"
+      },
+      "id": "1fd197ee-5509-54a6-8af8-b7ee0d6a73d7",
+      "name": "Measure video",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.linkedin.com/rest/videos?action=initializeUpload",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ initializeUploadRequest: { owner: 'urn:li:person:' + $('Get LinkedIn profile').first().json.sub, fileSizeBytes: $json.size, uploadCaptions: false, uploadThumbnail: false } }) }}",
+        "options": {}
+      },
+      "id": "c4b83db1-0f16-5f68-8914-d559ceb1f54e",
+      "name": "Start video upload",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "d34409c2-45cd-5b64-8230-49035e5f9ab1",
+      "name": "Video and upload URLs",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        1760,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// LinkedIn splits uploads into parts (about 4 MB each) and gives one URL per byte range.\nconst buf = await this.helpers.getBinaryDataBuffer(0, 'data');\nconst parts = $('Start video upload').first().json.value.uploadInstructions;\nconst out = [];\nfor (const [i, p] of parts.entries()) {\n  const chunk = buf.subarray(p.firstByte, p.lastByte + 1);\n  out.push({\n    json: { part: i + 1, uploadUrl: p.uploadUrl },\n    binary: { data: await this.helpers.prepareBinaryData(chunk, `part-${i + 1}.bin`, 'application/octet-stream') },\n  });\n}\nreturn out;"
+      },
+      "id": "398ac9ef-e8bd-580d-b65f-0c52ed8c2835",
+      "name": "Split video into parts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1980,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ $json.uploadUrl }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true
+            }
+          }
+        },
+        "sendBody": true,
+        "contentType": "binaryData",
+        "inputDataFieldName": "data"
+      },
+      "id": "92735fdf-d4ac-5830-a6f4-d8d7f3b31362",
+      "name": "Upload video parts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.linkedin.com/rest/videos?action=finalizeUpload",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ finalizeUploadRequest: { video: $('Start video upload').first().json.value.video, uploadToken: $('Start video upload').first().json.value.uploadToken, uploadedPartIds: $('Upload video parts').all().map((i) => i.json.headers.etag) } }) }}",
+        "options": {}
+      },
+      "id": "64f07e44-fac1-5366-b8c3-73420e444263",
+      "name": "Finalize video upload",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2420,
+        660
+      ],
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "resume": "timeInterval",
+        "amount": 30,
+        "unit": "seconds"
+      },
+      "id": "f2d2b3b9-68ff-5942-b0a2-8fc1f5f68c97",
+      "name": "Wait for LinkedIn",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2640,
+        660
+      ],
+      "webhookId": "a7ec85b7-99b3-5c09-a23f-902679dfec21"
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ 'https://api.linkedin.com/rest/videos/' + encodeURIComponent($('Start video upload').first().json.value.video) }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "1811fae3-4d89-5613-800f-079ab3919e15",
+      "name": "Check video status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2860,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1d2e3f4-0a1b-4c2d-8e3f-5a6b7c8d9e01",
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "AVAILABLE",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "ready"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1d2e3f4-0a1b-4c2d-8e3f-5a6b7c8d9e02",
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "PROCESSING_FAILED",
+                    "operator": {
+                      "type": "string",
+                      "operation": "notEquals"
+                    }
+                  },
+                  {
+                    "id": "c1d2e3f4-0a1b-4c2d-8e3f-5a6b7c8d9e03",
+                    "leftValue": "={{ $runIndex }}",
+                    "rightValue": 20,
+                    "operator": {
+                      "type": "number",
+                      "operation": "lt"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "processing"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra"
+        }
+      },
+      "id": "49875305-ba2b-564f-9f46-9743bc66d337",
+      "name": "Video ready?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        3080,
+        660
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.linkedin.com/rest/posts",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "linkedInOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "LinkedIn-Version",
+              "value": "202604"
+            },
+            {
+              "name": "X-Restli-Protocol-Version",
+              "value": "2.0.0"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ author: 'urn:li:person:' + $('Get LinkedIn profile').first().json.sub, commentary: $('Pick next post').first().json.commentary, visibility: 'PUBLIC', distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] }, content: { media: { title: $('Pick next post').first().json.title, id: $('Start video upload').first().json.value.video } }, lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false }) }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true
+            }
+          }
+        }
+      },
+      "id": "30343791-7975-5127-8da2-e78b87595d3f",
+      "name": "Post video",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3300,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ 'Not published: LinkedIn did not finish processing the video for \"' + $('Pick next post').first().json.topic + '\" (status ' + $json.status + ' after about 10 minutes). Uploaded was left unchanged.' }}"
+      },
+      "id": "c8ecb9c8-670d-5fef-961f-c786d2c946ec",
+      "name": "Video not processed",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        3300,
+        800
+      ]
+    }
+  ],
+  "connections": {
+    "Every day at 08:00": {
+      "main": [
+        [
+          {
+            "node": "Read content rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pick next post": {
+      "main": [
+        [
+          {
+            "node": "Get LinkedIn profile",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get LinkedIn profile": {
+      "main": [
+        [
+          {
+            "node": "Route by post type",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route by post type": {
+      "main": [
+        [
+          {
+            "node": "Post text",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Download image",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Start PDF upload",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Download video",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Type not supported yet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download image": {
+      "main": [
+        [
+          {
+            "node": "Post image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start PDF upload": {
+      "main": [
+        [
+          {
+            "node": "Download PDF",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download PDF": {
+      "main": [
+        [
+          {
+            "node": "Upload PDF to LinkedIn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload PDF to LinkedIn": {
+      "main": [
+        [
+          {
+            "node": "Post PDF carousel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post text": {
+      "main": [
+        [
+          {
+            "node": "Mark Uploaded = Yes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post image": {
+      "main": [
+        [
+          {
+            "node": "Mark Uploaded = Yes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post PDF carousel": {
+      "main": [
+        [
+          {
+            "node": "Mark Uploaded = Yes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read content rows": {
+      "main": [
+        [
+          {
+            "node": "Pick next post",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download video": {
+      "main": [
+        [
+          {
+            "node": "Measure video",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Measure video": {
+      "main": [
+        [
+          {
+            "node": "Video and upload URLs",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Start video upload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start video upload": {
+      "main": [
+        [
+          {
+            "node": "Video and upload URLs",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Video and upload URLs": {
+      "main": [
+        [
+          {
+            "node": "Split video into parts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split video into parts": {
+      "main": [
+        [
+          {
+            "node": "Upload video parts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload video parts": {
+      "main": [
+        [
+          {
+            "node": "Finalize video upload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finalize video upload": {
+      "main": [
+        [
+          {
+            "node": "Wait for LinkedIn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for LinkedIn": {
+      "main": [
+        [
+          {
+            "node": "Check video status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check video status": {
+      "main": [
+        [
+          {
+            "node": "Video ready?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Video ready?": {
+      "main": [
+        [
+          {
+            "node": "Post video",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait for LinkedIn",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Video not processed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post video": {
+      "main": [
+        [
+          {
+            "node": "Mark Uploaded = Yes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "pinData": {}
+}

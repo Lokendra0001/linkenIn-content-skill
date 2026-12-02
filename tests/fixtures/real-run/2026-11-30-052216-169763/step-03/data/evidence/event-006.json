@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-006",
+  "working_title": "Google Antigravity free tier cut to one model",
+  "candidate_ids": [
+    "c-6f97050d8025"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-006-c1",
+      "text": "Google Antigravity's free tier now offers one model instead of five",
+      "claim_type": "pricing_change",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-6f97050d8025"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-78776328edce",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/"
+      },
+      "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+      "final_url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+      "canonical_url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/",
+      "source_key": "mixed-news.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Antigravity will drop the Claude 4.6 models on November 2, leaving trial users one model",
+      "publisher": "MIXED News",
+      "author": "Shane S. Ellison",
+      "published_at": "2026-10-21T00:08:09Z",
+      "updated_at": "2026-10-21T08:57:58Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Antigravity will drop the Claude 4.6 models on November 2, leaving trial users one model\nGoogle's Antigravity docs say Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b leave on November 2, and give Gemini 4 Argon only to a paid AI Pro plan.\nAntigravity will drop the Claude 4.6 models on November 2, leaving trial users one model Google's coding tool Antigravity will remove Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b on November 2, according to its model documentation. For anyone on a free Google AI Pro trial, that leaves very little. The newer models, Gemini 4 Argon, Claude Sonnet 5.5 and Claude Opus 5.5, are only available on paid Pro subscriptions, not trials. Of the ten models listed, four are open to free or trial users, and three of those are the ones being removed. After November 2 a trial user is left with Gemini 3.8 Flash. The announcement didn't mention trials When Google brought Gemini 4 Argon to Antigravity on October 13, it said the model was rolling out to Google AI Pro and Ultra subscribers, with nothing about trials. The documentation is stricter and sends trial users to an upgrade form. The plans page doesn't mention trials either. The page's plan selector draws the same line. It separates paid Pro from trial Pro, and it shows the two Claude 4.6 models for trial users but not for paid Pro, something the main table does not spell out. Three more Gemini models, 3.7 Flash, 3.6 Flash and 3.1 Pro, are listed for Gemini Enterprise only. Gemini 3.8 Flash is the one model offered on every plan. Argon's price changes too Argon's introductory API price ends on November 30, after which Google charges $4 per million input tokens and $20 per million output tokens. Antigravity's pages give no subscription prices. Argon runs in the Antigravity app, the command-line tool and the IDE extensions, but not in the Antigravity IDE itself. Google has not announced the model changes, so the list could still shift before November 2.",
+      "text_sha256": "sha256:f74f76d0c3bd25d8d91ad9687978f5ad4217754de1b9814ba6edb0f4b0f057e2",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Antigravity will drop the Claude 4.6 models on November 2, leaving trial users one model Google's coding tool Antigravity will remove Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b on November 2, according to its model documentation."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-c5490d6bf441",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/"
+      },
+      "url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/",
+      "final_url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/",
+      "canonical_url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/",
+      "source_key": "nokiapoweruser.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:02Z",
+      "title": "Google Restructures AI Tiering: Antigravity Gains Claude 5.5, Gemini Free Tier Limits to Flash-Lite",
+      "publisher": "NPowerUser",
+      "author": "Nisha",
+      "published_at": "2026-10-03T11:14:04Z",
+      "updated_at": "2026-10-04T02:34:04Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Google Restructures AI Tiering: Antigravity Gains Claude 5.5, Gemini Free Tier Limits to Flash-Lite\nGoogle is revamping its AI tiers. Antigravity gets Claude Opus 5.5 and Sonnet 5.5 for Pro/Ultra, while free Gemini users face new model limits starting October 9. - Read in Google AI News on NPowerUser\nGoogle is rolling out a massive shift in how it packages and gates artificial intelligence models across its ecosystem. From developer environments to the consumer Gemini application, the era of widespread, un-gated access to top-tier reasoning models is rapidly closing. Between major model additions inside Google Antigravity and an upcoming restriction on free models in the standalone Gemini app, here is a complete breakdown of what is changing, who gets access, and what is scheduled for removal. Antigravity Adds Claude 5.5: Tier Breakdown & Exclusions Google’s developer-focused platform, Antigravity, is integrating Anthropic’s flagship models—Claude Opus 5.5 and Claude Sonnet 5.5. However, Google is placing tight restrictions on who can actually deploy them. Who Gets Access to Opus 5.5 & Sonnet 5.5? - Google AI Pro and Ultra Subscribers: Full access unlocked. - Promo and Trial Pro Users: No access. If you got your Pro tier through a promotion, discount, or free trial, you will not be granted access to the upgraded 5.5-era Claude models. - Free, AI Plus, and Enterprise Plans: Excluded completely. - Student Plans: Currently unconfirmed. It remains unclear whether university-tied tiering will be lumped into standard Pro access or excluded like trial tiers. Legacy Model Removal Date: November 2, 2026 Alongside the arrival of the 5.5 models, Google has outlined a cleanup phase for older models. Currently, Claude Opus 4.6 and Claude Sonnet 4.6 remain active for Free, AI Plus, and standard Pro accounts, though Ultra and Enterprise tiers lose them. However, this is temporary: Opus 4.6, Sonnet 4.6, and GPT-OSS-120B will be permanently deprecated on November 2, 2026. For developers who rely on native Google infrastructure, native Gemini models remain unaffected. Gemini 3.8, 3.7, 3.6 Flash, and Gemini 3.1 Pro will stay universally accessible across every plan tier without removal dates attached. October 9 Gemini App Shake-Up: Free Tier Limited to Flash-Lite Changes are also coming to the consumer-facing Gemini app. Starting October 9, 2026, Google is enforcing stricter tier walls. Users who rely on the free tier will see their model options significantly scaled back. | Subscription Tier | Available Gemini Models (Starting Oct 9) | |---|---| | No Plan (Free Users) | Flash-Lite only | | Google AI Plus | Flash-Lite and Flash | | Google AI Pro & Ultra | Flash-Lite, Flash, Pro, and Deep Think (Extended Reasoning) | By pushing full Flash and Pro behind subscription tiers, Google is aligning its app strategy with the high compute demands required to serve multi-modal models at scale. Looking Ahead: Gemini 4 and “Gemini 4 Argon” These structural shifts set the stage for Google’s next-generation architecture. While unconfirmed by official documentation, industry signals suggest that upcoming Gemini 4 family models will inherit this strict new access structure from day one. Much of the current speculation revolves around Gemini 4 Argon—a specialized model currently undergoing limited early testing with deep reasoning capabilities. - Pro and Ultra Priority: Gemini 4 Argon is heavily anticipated to be restricted to Pro and Ultra subscribers upon broad release. - Classification Rumors: Community sentiment remains divided on whether Argon is a heavy reasoning Pro-class model or an optimized Flash-tier variant. If Argon turns out to be a Flash variant, Google AI Plus users could potentially gain entry, but if it requires heavy parallel compute, expect it to remain strictly behind the $20+ tier. Whether you are building complex agentic pipelines inside Antigravity or prompting daily inside the Gemini mobile app, the takeaway is clear: free compute tiers are shrinking, and Google is reserving its primary model upgrades for full-paying subscribers. For complete details and ongoing updates on Google’s model releases, explore NokiaPowerUser’s Google AI news coverage.",
+      "text_sha256": "sha256:de21b2b3e309c337b3a81ce2c0acb7f1ec4d3f25a03090cfcc881ce5a212661f",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-c9e1f2ada39b",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.antigravity.google/blog/changes-to-antigravity-plans"
+      },
+      "url": "https://www.antigravity.google/blog/changes-to-antigravity-plans",
+      "final_url": "https://antigravity.google/blog/changes-to-antigravity-plans",
+      "canonical_url": "https://antigravity.google/blog/changes-to-antigravity-plans/",
+      "source_key": "antigravity.google",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:06Z",
+      "title": "Changes to Antigravity plans",
+      "publisher": "Google Antigravity",
+      "author": "The Antigravity Team",
+      "published_at": "2026-05-19T17:37:00Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "article_json_ld"
+      },
+      "text": "Changes to Antigravity plans\nWe are making a number of changes to Google Antigravity plans so that you have more options and can get more from your subscription.\nExplore our next generation products Built for developers and teams in the agent-first era Everything you need to stay up-to-date and get help Changes to Antigravity plans We are making a number of changes to Google Antigravity plans so that you have more options and can get more from your subscription. Antigravity in Enterprise Google Antigravity is now available to Google Cloud customers through Gemini Enterprise Agent Platform. Read the full Google Antigravity in Gemini Enterprise announcement. The rest of the announcements apply solely to individual tiers through Google AI plans. New Google AI Ultra tier Previously, Antigravity users had two Google AI subscription options: the $20/month Google AI Pro plan, which provides an entry-level quota for experimentation, and the $250/month Google AI Ultra plan, which offers the highest quota to use Antigravity as a daily driver. As our community of builders has grown, we saw an opportunity to better support developers who are actively scaling up their projects. We are now introducing a new $100/month Google AI Ultra plan for users with lighter, regular development needs, and reducing the price of our top-tier AI Ultra plan from $250 to $200 per month. Shared quota across Gemini models Until now, users had separate rate limits for Gemini Flash and Gemini Pro models. Now, we are combining these into a single rate limit, drawn down according to API pricing, allowing you to get more of whichever model you prefer. For example, if Gemini Flash is 8x cheaper than Gemini Pro according to API pricing, you can use X tokens on Gemini Pro, 8X tokens on Gemini Flash (assuming the same ratio of input, output, and cache read tokens), or any linear combination in between. Previously, independent rate limits enforced a specific linear combination, but now all usage draws from one shared pool. Because of capacity limitations for non-Gemini models, they remain on a separate fixed rate limit. Standardized multipliers across tiers The $100/month Ultra plan has a rate limit of 5X worth of tokens compared to the $20/month Pro plan, and the $200/month Ultra plan has a rate limit of 20X worth of tokens compared to the $20/month Pro plan. This ratio also applies during promotional periods when we have access to excess capacity. AI credits Google is simplifying subscriptions by removing AI credits from the base Google AI plans. Accordingly, we have adjusted the base plan entitlements upward for Gemini models on Antigravity. AI credits are now used solely as an overage mechanism. For a limited time, we’re offering new and existing Google AI Ultra subscribers USD $100 in bonus AI credits for Antigravity that apply if you reach your plan’s quota limit—claim the offer in your Antigravity App. The offer expires May 25, 2026. Terms apply. Concluding thoughts Making Google Antigravity more accessible and affordable is just as important to us as the product advancements. While we would love to offer more generous quotas, the unprecedented demand for Antigravity and Gemini means we must balance our enthusiasm with real-world compute constraints. Ultimately, we hope these announcements give you the flexibility and clarity you need to focus more on what matters—experiencing liftoff.",
+      "text_sha256": "sha256:e13ccc17d1f10cc7334513580f66bc50c4e0881208035b153e8e037f081af2c6",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Now, we are combining these into a single rate limit, drawn down according to API pricing, allowing you to get more of whichever model you prefer.",
+        "For example, if Gemini Flash is 8x cheaper than Gemini Pro according to API pricing, you can use X tokens on Gemini Pro, 8X tokens on Gemini Flash (assuming the same ratio of input, output, and cache read tokens), or any linear combination in betwee…"
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.antigravity.google/blog/changes-to-antigravity-plans"
+      },
+      "evidence_ids": [
+        "ev-c9e1f2ada39b"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/"
+      },
+      "evidence_ids": [
+        "ev-78776328edce"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/"
+      },
+      "evidence_ids": [
+        "ev-c5490d6bf441"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

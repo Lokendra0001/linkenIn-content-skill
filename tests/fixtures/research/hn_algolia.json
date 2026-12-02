@@ -1,0 +1,7 @@
+{"hits": [
+  {"objectID": "50001", "title": "Example Agents 2.0 released", "url": "https://example.com/blog/agents-2?utm_source=hn",
+   "created_at": "{{iso:-4}}", "created_at_i": {{epoch:-4}}, "points": 312, "num_comments": 140, "author": "alice"},
+  {"objectID": "50002", "title": "Ask HN: How are you deploying AI agents?", "url": null,
+   "created_at_i": {{epoch:-8}}, "points": 90, "num_comments": 77, "author": "bob", "story_text": "Curious what stacks people use."},
+  {"objectID": "50003", "title": null, "url": "https://example.net/x", "created_at_i": {{epoch:-2}}, "points": 1, "num_comments": 0}
+], "nbHits": 3}

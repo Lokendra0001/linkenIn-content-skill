@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-028",
+  "working_title": "Cloudflare Radar post-quantum encryption adoption data",
+  "candidate_ids": [
+    "c-cbeee488bb4e"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-028-c1",
+      "text": "Cloudflare Radar publishes data on the post-quantum encrypted share of HTTPS request traffic",
+      "claim_type": "other",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-cbeee488bb4e"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-7711951f3fa4",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "purpose": "candidate source"
+      },
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "final_url": "https://radar.cloudflare.com/post-quantum",
+      "canonical_url": "https://radar.cloudflare.com/post-quantum",
+      "source_key": "radar.cloudflare.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:51Z",
+      "title": "Post-Quantum Encryption Worldwide | Cloudflare Radar",
+      "publisher": null,
+      "author": null,
+      "published_at": "2026-01-01T00:00:00Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "trafilatura_heuristic"
+      },
+      "text": "Post-Quantum Encryption Worldwide | Cloudflare Radar\nGlobal Post-Quantum Encryption trends and insights.\nPost-quantum encryption adoption worldwide Post-quantum encrypted share of HTTPS request traffic Learn more... (opens in new tab) Share of scanned customer origin servers supporting post-quantum key exchange algorithms Learn more... (opens in new tab) Check your browser for post-quantum encryption support Check if a host supports post-quantum TLS key exchange Posts tagged with \"Post-Quantum\" from the Cloudflare blog",
+      "text_sha256": "sha256:b3f0f80fdfb70e4100df5a122b6ca5c590dcc8b0862c6f1770437f1accf1d061",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-cbeee488bb4e"
+      ]
+    }
+  ],
+  "request_results": [],
+  "possible_shared_origins": []
+}

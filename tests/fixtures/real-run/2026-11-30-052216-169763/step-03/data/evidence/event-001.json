@@ -1,0 +1,446 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-001",
+  "working_title": "Google DeepMind chief credits recursive self-improvement for Gemini gains (FT interview)",
+  "candidate_ids": [
+    "c-41c3bf0584f4",
+    "c-f6ece461d8d1",
+    "c-bcd21b08b504",
+    "c-44658ce82e92",
+    "c-9a450f542f11"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-001-c1",
+      "text": "Google DeepMind's Koray Kavukcuoglu told the Financial Times that the lab's recent leap in AI capabilities came from recursive self-improvement",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-41c3bf0584f4"
+    },
+    {
+      "claim_id": "event-001-c2",
+      "text": "Kavukcuoglu said self-improvement helped Google release new Gemini versions faster",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": false,
+      "from_candidate_id": "c-41c3bf0584f4"
+    },
+    {
+      "claim_id": "event-001-c3",
+      "text": "Recent AI performance gains were achieved by AI itself",
+      "claim_type": "other",
+      "assertion_type": "reported_statement",
+      "central": false,
+      "from_candidate_id": "c-41c3bf0584f4"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-0763852e07aa",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/"
+      },
+      "url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/",
+      "final_url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/",
+      "canonical_url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/",
+      "source_key": "szinas.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:06Z",
+      "title": "Google DeepMind chief says self-improving AI drove Gemini leap",
+      "publisher": "S Ziņas",
+      "author": "Mārtiņš Lasmanis",
+      "published_at": "2026-11-29T06:39:25Z",
+      "updated_at": "2026-11-29T06:39:25Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Google DeepMind chief says self-improving AI drove Gemini leap\nDeepMind head Koray Kavukcuoglu credits recursive self-improvement for four new Gemini models but says Google will keep human oversight.\nGoogle DeepMind chief says self-improving AI drove Gemini leap Koray Kavukcuoglu, head of Google DeepMind, told the Financial Times that the rapid progress of the latest Gemini models came from recursive self-improvement, in which AI systems help upgrade themselves. He said Google would not fully give up human oversight. Mārtiņš Lasmanis· Editor-in-chief Prepared by the S Ziņas newsroom· Koray Kavukcuoglu, head of Google’s artificial intelligence lab DeepMind, said the lab’s recent jump in capability and the faster pace of Gemini releases come from advances in recursive self-improvement, an approach in which AI systems help upgrade themselves. He made the remarks in an interview with the Financial Times published on Sunday, 29 November, MLQ.ai reported. He stressed that Google would never completely give up human oversight of that process. According to the Financial Times, the company is wary of losing control of a rogue superintelligence. Four models in a few months Google has released four new versions of its flagship Gemini model in recent months: Argon, Carbon, Hydrogen and Neon, tuned either for speed or for deeper research. Kavukcuoglu singled out Neon, the mid-tier model released this month, which he said hits a “sweet spot” between price and performance. It costs developers $3 per million input tokens. Kavukcuoglu said Neon had set new daily usage records in Google’s Antigravity coding product and in the Gemini app since its release, but he declined to give user numbers. “It’s too early to say, but the initial indications are very strong,” he said. Kavukcuoglu took over DeepMind from its co-founder Demis Hassabis in August. The interview comes as investors weigh Alphabet’s spending: the Financial Times reported that half a trillion dollars was wiped off the company’s market value in a single day last month after investors balked at plans to spend $205 billion on AI this year. “I’m 100 per cent certain that we’ll be defining the frontier,” Kavukcuoglu said. What it means for users in Latvia The Gemini app is available in Latvia, including in Latvian, according to a Google help page. For employers the most practical signal is price: cheaper, more capable models make AI tools more affordable for everyday work such as coding and handling text. Still, “self-improvement” does not mean AI is already developing without people. On the company’s podcast, reported by The Decoder this week, Kavukcuoglu said AI agents control part of the computing power themselves and run experiments for the next Gemini models, but the lab is still far from full recursive self-improvement (The Decoder). He also pointed to limits: today’s AI can depict physical processes such as fluid flows and collisions with visual accuracy, but does not understand them precisely. Earlier we reported that Elon Musk said humanity is already in the singularity. Read also Comments No comments yet. Be the first!",
+      "text_sha256": "sha256:e2992d351895a3bb790726204a8f4e0eeb3253229f2b450567b5c0ccde897b35",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Google DeepMind chief says self-improving AI drove Gemini leap Koray Kavukcuoglu, head of Google DeepMind, told the Financial Times that the rapid progress of the latest Gemini models came from recursive self-improvement, in which AI systems help up…",
+        "He made the remarks in an interview with the Financial Times published on Sunday, 29 November, MLQ.ai reported.",
+        "According to the Financial Times, the company is wary of losing control of a rogue superintelligence.",
+        "What it means for users in Latvia The Gemini app is available in Latvia, including in Latvian, according to a Google help page.",
+        "On the company’s podcast, reported by The Decoder this week, Kavukcuoglu said AI agents control part of the computing power themselves and run experiments for the next Gemini models, but the lab is still far from full recursive self-improvement (The…"
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-0f94b3b4b5d9",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "final_url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "canonical_url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "source_key": "dawan.africa",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:02Z",
+      "title": "DeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress",
+      "publisher": "Dawan Africa",
+      "author": "Pascal Ndegwa",
+      "published_at": "2026-11-29T16:28:26Z",
+      "updated_at": "2026-11-29T16:28:26Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "DeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress\nGoogle's AI chief says recursive self-improvement is driving faster Gemini releases and stronger performance.\nLoading article content... United Kingdom, November 29, 2026 - The disclosure came from DeepMind chief Koray Kavukcuoglu, who said the approach has contributed both to stronger performance across Gemini models and to Google's ability to release new versions more quickly. Speaking in an interview with the Financial Times, Kavukcuoglu said advances made over recent months were the result of investments and technical decisions taken earlier this year, helping strengthen Google's position in the increasingly competitive artificial intelligence race. His comments come as Google accelerates the rollout of Gemini 4. Since October, the company has introduced four new models, including Argon, Carbon, Hydrogen and the recently launched Neon model. While Kavukcuoglu did not disclose user numbers for Neon, he indicated that early adoption has exceeded expectations. The DeepMind chief expressed confidence that Google will continue to remain at the forefront of AI development, while stressing that human oversight will remain an essential part of the company's AI strategy. According to Kavukcuoglu, Google's advantage lies partly in its control of the entire AI ecosystem, from proprietary TPU chips and data centres to foundation models and consumer-facing products. The company's expanding AI footprint has also drawn attention from developers, particularly following the debate around Google's new Workspace AI rules, which raised concerns about how AI agents will operate within Google's productivity tools. Recursive self-improvement has become one of the most closely watched concepts in artificial intelligence. Supporters argue that allowing AI systems to assist in research and development can significantly accelerate innovation. Critics, however, warn that rapidly improving AI systems could outpace existing oversight mechanisms if safeguards fail to evolve at the same pace. More from Kenya The debate is unfolding as technology giants race to build increasingly powerful AI models. Google's progress places it in direct competition with OpenAI and Anthropic, intensifying a global contest to define the future of artificial intelligence. The impact extends far beyond Silicon Valley. Gemini powers services used daily by millions of people through Android, Google Search and Workspace, making each advancement increasingly relevant to businesses, developers and governments worldwide. Across Africa, policymakers and technology leaders are also investing heavily in AI infrastructure as the continent pursues Africa's growing AI ambitions while balancing innovation with security and governance concerns. As AI capabilities advance at unprecedented speed, questions remain about how much of Gemini's recent progress can be attributed directly to AI-assisted research, the computational resources involved and the safeguards governing these self-improvement systems. Google has not disclosed the extent of AI involvement in developing its latest models, nor has it detailed the oversight frameworks guiding DeepMind's self-improvement research. Those questions are likely to remain central to the global AI conversation as competition among leading laboratories continues to intensify.",
+      "text_sha256": "sha256:3e7dec06226a450208f031c750a8ba16b157794d4d18fd61a0d4954158c89f09",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Speaking in an interview with the Financial Times, Kavukcuoglu said advances made over recent months were the result of investments and technical decisions taken earlier this year, helping strengthen Google's position in the increasingly competitive…",
+        "According to Kavukcuoglu, Google's advantage lies partly in its control of the entire AI ecosystem, from proprietary TPU chips and data centres to foundation models and consumer-facing products."
+      ],
+      "candidate_ids": [
+        "c-44658ce82e92"
+      ]
+    },
+    {
+      "evidence_id": "ev-2280e763c7e4",
+      "kind": "hacker_news_search",
+      "request": {
+        "kind": "hacker_news",
+        "query": "DeepMind self-improvement Kavukcuoglu"
+      },
+      "url": "https://hn.algolia.com/api/v1/search?query=DeepMind+self-improvement+Kavukcuoglu&tags=story&hitsPerPage=10",
+      "final_url": "https://hn.algolia.com/api/v1/search?query=DeepMind+self-improvement+Kavukcuoglu&tags=story&hitsPerPage=10",
+      "canonical_url": null,
+      "source_key": "news.ycombinator.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:53Z",
+      "title": "Hacker News search: DeepMind self-improvement Kavukcuoglu",
+      "publisher": "Hacker News",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Hacker News search: DeepMind self-improvement Kavukcuoglu",
+      "text_sha256": "sha256:2c9d363153f629a2f8d0783b8a24891d50768317c3f3f23175779fdca8e46004",
+      "text_truncated": false,
+      "structured": {
+        "hits": []
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-58a52f0b8c81",
+      "kind": "google_news_search",
+      "request": {
+        "kind": "google_news",
+        "query": "Kavukcuoglu self-improvement Gemini",
+        "window_hours": 96
+      },
+      "url": "https://news.google.com/rss/search?q=Kavukcuoglu+self-improvement+Gemini+when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "final_url": "https://news.google.com/rss/search?q=Kavukcuoglu+self-improvement+Gemini+when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "canonical_url": null,
+      "source_key": "news.google.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:53Z",
+      "title": "Google News search: Kavukcuoglu self-improvement Gemini",
+      "publisher": "Google News",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Google News search: Kavukcuoglu self-improvement Gemini\nGoogle DeepMind says AI is speeding up Gemini but hasn't shown how much | Startup Fortune | published 2026-11-30T01:49:33Z\nDeepMind Credits Self-Improving AI for 4 Gemini Releases | shattered.io | published 2026-11-29T16:39:35Z\nDeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains | Digg | published 2026-11-29T12:52:35Z\nDeepMind lets AI agents control computing resources for Gemini experiments | Superpower Daily | published 2026-11-29T17:13:03Z\nDeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress | Dawan Africa | published 2026-11-29T16:40:20Z\nGoogle DeepMind chief says recent leap in AI capabilities is from self-improvement | Financial Times | published 2026-11-29T05:02:38Z\nIs Gemini improving itself? DeepMind only partly confirms it | Pasquale Pillitteri | published 2026-11-29T17:12:50Z\nKavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026) | explainx.ai | published 2026-11-29T00:00:00Z\nDeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run | MLQ.ai | published 2026-11-29T05:26:23Z\nDeepMind chief credits Gemini gains to self-improvement, pledges human oversight | Digg | published 2026-11-29T12:49:31Z\nTech Insight: Gemini's recent performance leap driven by AI self-improvement | 디지털투데이 | published 2026-11-29T12:04:14Z\nGoogle AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals | Livemint | published 2026-11-30T04:38:54Z\nDeepMind’s Kavukcuoglu: Self-Improving AI Drove Gemini 4 | FourWeekMBA | published 2026-11-29T07:56:11Z\nGoogle DeepMind chief credits AI betterment for faster Gemini releases | The News International | published 2026-11-29T16:22:00Z",
+      "text_sha256": "sha256:fe7ab17906fb15ac7621b853a3335f0bf0118113d699b763aa272d0a3c22e97e",
+      "text_truncated": false,
+      "structured": {
+        "items": [
+          {
+            "title": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much",
+            "publisher": "Startup Fortune",
+            "publisher_url": "https://startupfortune.com",
+            "published_at": "2026-11-30T01:49:33Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5"
+          },
+          {
+            "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+            "publisher": "shattered.io",
+            "publisher_url": "https://shattered.io",
+            "published_at": "2026-11-29T16:39:35Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5"
+          },
+          {
+            "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains",
+            "publisher": "Digg",
+            "publisher_url": "https://digg.com",
+            "published_at": "2026-11-29T12:52:35Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5"
+          },
+          {
+            "title": "DeepMind lets AI agents control computing resources for Gemini experiments",
+            "publisher": "Superpower Daily",
+            "publisher_url": "https://superpowerdaily.com",
+            "published_at": "2026-11-29T17:13:03Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2luaEVQajA1X2J5YmkyV3FWeWhQY29EMzFPbDE5d01WbklKcWFoLTdQS1pnMFJjOGNWbmlHNmVyRjRfV3UwNVVScEVuckFIRmZjbHJvXzNFbjFWdWhrZm9YTlFfVlRUV3VQZUNURmdEV25lVGF2cjlQX1lmRzkyd3JDOVhMeEQ2Q0hTbk42M2tQU0R2T1dpeHgySmFKd2EwcnhsNUJIVE5JMlYt?oc=5"
+          },
+          {
+            "title": "DeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress",
+            "publisher": "Dawan Africa",
+            "publisher_url": "https://www.dawan.africa",
+            "published_at": "2026-11-29T16:40:20Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0N6X01WckdRQVk2eERicFAyR3hYVk9PUENsMERRRjhGbDBSelVEVnhLRjEwNUtqYWhEWWMzdUd6clpILWVzbVJVbGQteUFEQ09uaXhDMFZHOWh2TXFPcnFaOEV3NkhjME41alAwcHhCdXV4MnJxX2ZyU0NWbTlvM0JIM1g0UTJpNkdXbnN6VUxmZ1NRcVNqWlFSdmkyYUdkUzVsX0N2Yw?oc=5"
+          },
+          {
+            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+            "publisher": "Financial Times",
+            "publisher_url": "https://www.ft.com",
+            "published_at": "2026-11-29T05:02:38Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5"
+          },
+          {
+            "title": "Is Gemini improving itself? DeepMind only partly confirms it",
+            "publisher": "Pasquale Pillitteri",
+            "publisher_url": "https://pasqualepillitteri.it",
+            "published_at": "2026-11-29T17:12:50Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWldXVHkxalh6YXJtZHc5bTJIOUVQeEZ6aFBMcFMyeDh1T19JUGNWdDdyWEc2UThmWW9PQS1sRi1wTFZYQmY3ckt0RXNkbmFEcGE5VVJuT1hKbjQ2emdTby12ZHE1enRfUG93eVgtSlBqY1pUcGtON21nVGNWUTF1cGtvbzlfUQ?oc=5"
+          },
+          {
+            "title": "Kavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026)",
+            "publisher": "explainx.ai",
+            "publisher_url": "https://explainx.ai",
+            "published_at": "2026-11-29T00:00:00Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0pQa2E1R0Fydnh1blNVaEF5SHdXZkYtZFRPUFVuQUtERWYxWXlTOWloUnVXZ3gtZnVXaU5KQWVuQi1rb1d0TTNna1ZDdWZGQmYyTS1sdHVDWnBnYy1LajBVb0FIUDkwVjRDbUxDYm5ZWjRrbllUUFZwTEZXb29mVUd2dVY3NUJORDYxUVlzeldHODlG?oc=5"
+          },
+          {
+            "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run",
+            "publisher": "MLQ.ai",
+            "publisher_url": "https://mlq.ai",
+            "published_at": "2026-11-29T05:26:23Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE04X0hsNUYzQkVFdTNTWHo3dmJJZy0tV0hSZFpiV1hjdTU4WTRZYnMwbzg2cjJPTlN4QVF6MEdXal8yd1JrUnhjSG1VZlhjd29vYnlhUThhdlFXRVpLSWNOYjVMVDhEQzdLQzhLZVlwbEh2ZW9yUDBvdUtOU2YwR3FCYzZPWWc3bmhlQmt3X3NENkdmZVE?oc=5"
+          },
+          {
+            "title": "DeepMind chief credits Gemini gains to self-improvement, pledges human oversight",
+            "publisher": "Digg",
+            "publisher_url": "https://digg.com",
+            "published_at": "2026-11-29T12:49:31Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YOHNPUmtVaTBqT1ktMS01QTBBYThLNnMzTU5ub0RxX2dPcmNWbDFPMm1XaGo0R1RUWElzakRyTTFhNVpq?oc=5"
+          },
+          {
+            "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+            "publisher": "디지털투데이",
+            "publisher_url": "https://www.digitaltoday.co.kr",
+            "published_at": "2026-11-29T12:04:14Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3cxRW85VDlxdi1DZnJYNHFHa1Mtd2xwSjZFUy12M0ZqelhncEQzOEpqT3k2NmlZcjBURDBsbl9wQ1lqVzNuaUJicFJqOGpQaHlBcTljbGF1b2llRU9UUDcwSjJ4dmJ2QlpvS1YtQ0JFTUNqOXR0RUVEQVpfeTRsSTN3ZHJfVnd1QnQ2LVBmLXNETnUxeHlHdDRFbC15a01Zd1dqRHRPTUhQLU5tcHdKbDJLNThqLUIzVHg2Ng?oc=5"
+          },
+          {
+            "title": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals",
+            "publisher": "Livemint",
+            "publisher_url": "https://www.livemint.com",
+            "published_at": "2026-11-30T04:38:54Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWNaOHR3TENCMHprVTBDZWhab3h2WEhpMzBHSEl0QzZaSkhKeHlPeGRUY0hCUE1WYkRZcDhIb0RjVUl4a2JfSjd3SEtYVDhyb1lQejRUcm9TR1hkSDFIbkpxSXk4dU5ZX3RrVmh4MnlWVXNORmFoRzk3T1ZRbTRWWTFuUGc0cU9IZkxJM2Y5YTlaOVd6Slp1cERSRHQ4U0VZd09vbC1BM2Q2U1BlRDZOYkpsbnZMcUt3N2Vkck5LR0M0T1hHakRhUUZqcWg4bTBFVjVxTENzWjUzcVnSAeABQVVfeXFMTU81d0x1ZnZWRW1EaEs2WTBOTTg0NjV5ZFc3YkkxeC1LSHU0TVJfOVptSVhLbEpRRnRkUkFGYUlZR1ZKNUVYWnVjdFhDZno5MjMxV0VfYlhkUnMxR1dKUWFLUkdnczB4VU9HYlY5UFFZcW1DZEF5RE83aV9maEZhZzVIQkxfMUd6bTlXcnNDSUFpamR3SE5MZjVwNkJZN0J1VS01c0xvX0hEQW90TVZxSjhVOVprNDZPeUd6cWpXLWZIcDNCSTNXYldUWmhwMEpLd0ZBNUNnNFdpNVZWUkRYcTc?oc=5"
+          },
+          {
+            "title": "DeepMind’s Kavukcuoglu: Self-Improving AI Drove Gemini 4",
+            "publisher": "FourWeekMBA",
+            "publisher_url": "https://fourweekmba.com",
+            "published_at": "2026-11-29T07:56:11Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcU00NkV5MTRQUzdnaHJWbWd2TnFDZm1OZVhKcHlNUG9wQ0Q1clh6cWJXRURmSk1XNzZKWW1aZGpQVU5LT0pRQUFqVUtOZm96Tlg3Q1BmMXBXOFQ4WFVtQ0loWXBTME5EQk1tajlHZzFUdXFlOGxWYzYxSm96Z0tRb05sZ3RoOEk1cmc?oc=5"
+          },
+          {
+            "title": "Google DeepMind chief credits AI betterment for faster Gemini releases",
+            "publisher": "The News International",
+            "publisher_url": "https://www.thenews.com.pk",
+            "published_at": "2026-11-29T16:22:00Z",
+            "google_news_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9rbTV3c2RTellHZTZfRVNQS3lRbmNXeVNUZ1ZIWkhsOE1peGhya1NhMnlNNW43MnBHcWxQVWs0ek0xZm02eDAyNF9nZ1VZeWo0SjFuU2otUlRwX1plRkdxazMwcC01R0xINVlsT3ltVk03MnpaMEdqVHdrM0FiVXFpQ1BqVmVXcDA4Q3dsdkZUUHlRRzdTSEdiNEpGMUV2SjBGYWhYNkJiWkhBWW0yNmk2SjdsNnM5bVHSAbYBQVVfeXFMTmxJMmkwN0hLWXdxWGEwVWpza1hqWDRVZm5UVEFmVXE2dlZhdXpnOVZPZGpBU0J1Yk5iM19nSDJ2OW1yM3hkc0NiMjBBY3RyVXB5S2kwYXdKeEdIN1Z2UUJmWHVCZUNuNGFLejdvQ2Y4UmZtZVlzVTdkeUFSbUlCN3N0cHpLVVR6TVZjeDlReDZISktwRlVaMU05MlFDcVdwOGtnUzJGU0FXY2VSYzFxT1lxUEQzbUE?oc=5"
+          }
+        ]
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-59c3bce3fe4e",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "purpose": "candidate source"
+      },
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "final_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "canonical_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "source_key": "ft.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt; paywalled",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:50Z",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "publisher": "Financial Times",
+      "author": null,
+      "published_at": "2026-11-29T05:00:11Z",
+      "updated_at": "2026-11-30T03:30:36Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement\nKavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI\nGoogle DeepMind chief says recent leap in AI capabilities is from self-improvement Subscribe to unlock this article Try unlimited access Only Rs100 for 4 weeks Then Rs4499 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial. Explore more offers. Standard Digital Rs2999 per month Essential digital access to quality FT journalism on any device. Pay a year upfront and save 20%. Premium Digital Complete coverage Rs4499 per month Complete digital access to quality FT journalism with expert analysis from industry leaders. Pay a year upfront and save 20%. FT Digital Edition Rs899 per month Our digitised version of the FT newspaper, for easy reading on any device. Check whether you already have free access via your university or organisation. Terms & Conditions apply Explore our full range of subscriptions. For individuals Discover all the plans currently available in your country For multiple readers Digital access for organisations. Includes exclusive features and content.",
+      "text_sha256": "sha256:945cfb211509a41677eaf3406a4b8d863f5a7c8a3436e3364b6aa333ef9e31f8",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": true
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-41c3bf0584f4"
+      ]
+    },
+    {
+      "evidence_id": "ev-5d2b1247b2c9",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "final_url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "canonical_url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "source_key": "shattered.io",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:07Z",
+      "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+      "publisher": "Shattered",
+      "author": "Dr. Heinrich Vogel",
+      "published_at": "2026-11-29T16:35:57Z",
+      "updated_at": "2026-11-29T16:36:22Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "DeepMind Credits Self-Improving AI for 4 Gemini Releases\nKoray Kavukcuoglu says recursive self-improvement is speeding Gemini releases at Google DeepMind. Four versions shipped, but full autonomy is far off.\nGoogle DeepMind’s new head says the lab’s AI systems now help build the next generation of Gemini. Koray Kavukcuoglu attributed the lab’s recent capability gains and its faster Gemini release cadence to recursive self-improvement, a process in which AI systems help upgrade themselves, according to reports from MLQ.ai, FourWeekMBA and Inkorr. The story is circulating on November 29, 2026, and it raises more questions than the reporting answers. The numbers on the table are modest but telling. Google released four new versions of its frontier Gemini large language model in recent months, and Kavukcuoglu linked that pace to AI agents that run experiments for the next Gemini model. If you track how these releases stack up against rivals, our ranking of 15 frontier AI models shows how tight the race has become. Still, the reporting draws a clear line. DeepMind remains “far from” full recursive self-improvement, per the coverage. Nobody has confirmed which Gemini versions are involved, how much compute the agents control, or what share of the gains traces back to agent-run work. This analysis separates what the record supports from what readers might assume. Don't miss new tech stories on Google Add Shattered once in the Google app and our stories show up in your news suggestions. What Kavukcuoglu Actually Said About Self-Improving AI The core statement came from a podcast appearance on 19 November. Kavukcuoglu said AI agents run experiments for the next Gemini model and control part of DeepMind’s compute. That is a narrow, operational claim. It describes agents doing real work inside the research pipeline, and it says they hold some authority over the hardware that research consumes. He then tied that work to a bigger idea. Kavukcuoglu credited recursive self-improvement for DeepMind’s recent capability improvement and its quicker Gemini model-release cadence. In plain terms, AI systems help upgrade themselves, and the lab sees the payoff in shorter gaps between model versions. Two details deserve care. First, “help upgrade themselves” is not the same as “upgrade themselves without people.” The reporting says nothing that supports full autonomy. Second, the phrase “experiments for the next Gemini model” can cover many activities. In machine learning labs, experiments usually include trying training recipes, testing data mixes and comparing model variants. DeepMind has not detailed which of those the agents handle, so treat any specific list as an educated guess rather than a confirmed fact. The distinction matters because the phrase “self-improving AI” carries decades of baggage. Readers hear it and picture a runaway system. What Kavukcuoglu described sounds closer to a workflow in which software agents take over chunks of researcher labor. That is a meaningful shift in how a frontier lab operates, but it is not a leap to machine independence. Confirmed Facts Versus Open Questions Stories about AI progress travel fast and lose precision on the way. The table below sorts the claims in this story by how well the available reporting supports them. Use it as a checklist before repeating any of this on social media or in a pitch deck. | Claim | Status | What the reporting says | |---|---|---| | Kavukcuoglu credits recursive self-improvement for capability gains | Confirmed | He tied recent improvement and faster Gemini releases to it | | Google shipped four new frontier Gemini versions in recent months | Confirmed | Reported as four new versions of the frontier Gemini LLM | | AI agents run experiments for the next Gemini model | Confirmed | Stated on a podcast on 19 November | | Agents control part of DeepMind’s compute | Confirmed | Same podcast statement | | DeepMind is far from full recursive self-improvement | Confirmed | Stated as a limitation in the reporting | | Exact Gemini versions involved | Unconfirmed | No version names tied to agent-run work | | Amount of compute agents control | Unconfirmed | No figure disclosed | | Share of Gemini gains from agent-run work | Unconfirmed | No attribution percentage given | | Fully autonomous self-improving AI achieved | Unconfirmed | Reporting points the other way | The pattern is clear. Every confirmed item is qualitative or a simple count, and every missing item is a number. DeepMind told the public what is happening, not how much. That gap will frame the debate for months, because analysts cannot size the effect without a compute figure or a gains attribution. Why the Gemini Release Cadence Matters Four new versions of a frontier model in a few months is a fast clip. Release cadence now works as a competitive signal in its own right. Developers choose platforms partly on how often the vendor ships improvements, and enterprise buyers worry about locking into a model that falls behind within a quarter. Kavukcuoglu’s framing suggests Google wants buyers to read the cadence as evidence of a compounding advantage. If agents shorten the experiment loop, each version arrives sooner, and the next loop starts with a stronger toolset. That is the logic behind the phrase recursive self-improvement. It is also a marketing story, and readers should weigh it that way until Google publishes measurable proof. For practitioners, the cadence has a practical cost. Teams that build on Gemini must retest prompts, evaluations and guardrails more often. We compared the coding-agent offerings from the big three vendors in our Claude vs Gemini vs ChatGPT coding agent breakdown, and the lesson there applies here too. Pricing and quality can shift between versions, so pin the version you test against. The honest caveat is causation. Google has not said how much of the faster cadence comes from agents versus bigger teams, better chips or simply a more mature pipeline. Kavukcuoglu credits self-improvement, and the reporting repeats that credit, but outside observers cannot yet verify the split. From Hassabis to Kavukcuoglu: The August Leadership Change The story lands against a backdrop of leadership change. In an August reshuffle, Kavukcuoglu replaced Demis Hassabis as head of Google DeepMind. Hassabis did not leave the orbit. He became chair of DeepMind and chief scientist of Alphabet, and he kept leading Isomorphic Labs. | Person | Role after the August reshuffle | Focus | |---|---|---| | Koray Kavukcuoglu | Head of Google DeepMind | Frontier AI, Gemini releases, AGI race | | Demis Hassabis | Chair of DeepMind | Strategic oversight of the lab | | Demis Hassabis | Chief scientist of Alphabet | Company-wide science direction | | Demis Hassabis | Leader of Isomorphic Labs | Continues in this role | The structure splits a job that once sat in one set of hands. Hassabis now spans the scientific and strategic layers, while Kavukcuoglu runs the day-to-day push on frontier models. That division helps explain why the self-improvement message comes from Kavukcuoglu. He owns the release schedule, so he owns the story about why it speeds up. No reporting we reviewed gives a reason for the reshuffle beyond the new role assignments, so we will not guess at one. What we can say is that the first major public claim from the new head concerns automation of AI research itself. That choice signals what he wants the market to notice. “Priority Zero” and the “North Star”: Google’s Stated Strategy Kavukcuoglu used two phrases that frame Google’s ambitions. He described leading the AI frontier as “priority zero,” which places it above every other goal on the list. He also said reaching artificial general intelligence first remains Google’s “north star.” Those lines carry more weight than usual executive talk. “Priority zero” implies that nothing outranks frontier leadership, including product polish and cost control. The “north star” language ties the near-term Gemini cadence to a long-term objective. Seen together, they explain why DeepMind would hand part of its compute to agents. Anything that shortens the path to the next frontier model fits the stated mission. The word “first” in the AGI comment deserves attention. It frames the effort as a race rather than a research program, and races reward speed over caution. Critics will note that this framing pairs awkwardly with giving software agents more authority over experiments. Supporters will answer that human researchers still set the direction, which the “far from” limitation in the reporting supports. Neither phrase comes with a timeline, a definition of AGI or a metric. Google has not said how it would recognize arrival. That leaves the strategy easy to quote and hard to test. How AI Agents Fit Into DeepMind’s Research Loop Based only on the confirmed statement, agents do two things. They run experiments for the next Gemini model, and they control part of DeepMind’s compute. Everything beyond that is inference, so the subsections below flag what is known and what is not. Running experiments for the next model Experiment work is where automation pays off fastest in machine learning. A research team can only run so many trials at once, and each trial needs setup, monitoring and review. Agents that handle that overhead let the same people explore more ideas per week. DeepMind has not said which experiment types the agents run, which models they touch or how humans review the results. Controlling part of the compute Compute control is the more striking claim. Training capacity is the scarcest resource at a frontier lab, and deciding who gets it is a core management function. Handing a slice to agents means software now makes allocation choices that people once made. The size of that slice is unconfirmed, and it is the single number outsiders most want. Where human oversight sits The reporting does not describe oversight mechanics. Since DeepMind sits far from full recursive self-improvement, people still appear to set goals and judge outcomes. How tightly they supervise the agents is a question for the next interview, not a fact in the current record. Recursive Self-Improvement Versus Full Autonomy Headlines tend to collapse a wide spectrum into one scary label. The table below lays out the stages, and it marks where the public record places DeepMind. The stage definitions are our own analytical framing, not an industry standard. | Stage | What AI does | Human role | Where DeepMind sits | |---|---|---|---| | 1. Assistive tools | Suggests code and analysis | Humans decide and execute | Surpassed | | 2. Task agents | Runs defined experiments | Humans set goals and review | Reported current state | | 3. Resource-aware agents | Allocates part of the compute | Humans set budgets and limits | Reported current state | | 4. Research-directing agents | Chooses what to study next | Humans audit results | No confirmation | | 5. Full recursive self-improvement | Upgrades itself end to end | Minimal or none | Far from, per reporting | The reported facts place DeepMind in stages two and three. Agents run experiments and hold part of the compute. Nothing in the record shows stage four, where agents pick the research agenda, and the reporting explicitly puts stage five out of reach for now. This framing helps cut through hype in both directions. Skeptics who dismiss the claim as marketing overlook that agents controlling compute is a concrete operational change. Enthusiasts who read it as the start of an intelligence explosion overlook the lab’s own admission of distance from the full version. The accurate reading sits in the middle. Historical Context: From AlphaGo to Agent-Run Experiments The idea of machines improving machines is old. Mathematician I. J. Good floated the notion of an “intelligence explosion” in the 1960s, and it has shaped AI safety debate ever since. For most of the decades that followed, it stayed a thought experime",
+      "text_sha256": "sha256:e10477b8ef404f5b98036ec25d135773ca1d0380d041db1283406a78d3d343df",
+      "text_truncated": true,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Koray Kavukcuoglu attributed the lab’s recent capability gains and its faster Gemini release cadence to recursive self-improvement, a process in which AI systems help upgrade themselves, according to reports from MLQ.ai, FourWeekMBA and Inkorr.",
+        "DeepMind told the public what is happening, not how much."
+      ],
+      "candidate_ids": [
+        "c-bcd21b08b504"
+      ]
+    },
+    {
+      "evidence_id": "ev-abe2fab1f439",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/"
+      },
+      "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+      "final_url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+      "canonical_url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+      "source_key": "news.sulat.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:02Z",
+      "title": "DeepMind’s chief credits self-improvement for Gemini’s leap",
+      "publisher": "Sulat AI & Tech News",
+      "author": "JP Caparas",
+      "published_at": "2026-11-29T08:45:23Z",
+      "updated_at": "2026-11-29T08:45:23Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "DeepMind’s chief credits self-improvement for Gemini’s leap\nKoray Kavukcuoglu told the FT that recursive self-improvement drove DeepMind’s recent leap and faster Gemini releases. What it means, and what Google hasn’t shown.\nKoray Kavukcuoglu, who runs Google DeepMind, has told the Financial Times that the lab’s recent jump in capability and its faster pace of model releases come from advances in recursive self-improvement, a technique that lets AI systems upgrade themselves. He also said Google would never completely give up human oversight. The interview was published on Sunday 29 November. The FT article is paywalled, so I worked from its published summary, MLQ.ai’s account of the interview, Google’s own posts and the podcast where Kavukcuoglu discussed the same idea ten days earlier. Where a quote comes from MLQ’s account rather than the FT page, I say so. What he told the FT The FT’s summary has Kavukcuoglu pointing to a faster “cadence” of releases and to recursive self-improvement as the reason, while stressing that Google is wary of losing control of a rogue superintelligence. Of Google’s prospects, he said: “We have the strongest investment to support [AI], to commercialise it, and to benefit from it . . . I’m 100 per cent certain that we’ll be defining the frontier.” MLQ.ai’s account adds more of what he said. He called being at the frontier “priority zero” and artificial general intelligence the lab’s “north star”, even though there is “no concrete definition of what that is or what it should be”. He said he is most encouraged by Gemini 4 Neon, which he described as a “sweet spot” between price and performance, and that Neon has set daily usage records in Antigravity and the Gemini app. He declined to give user numbers. He also played down the idea of a sudden turnaround. “Six, seven months ago we saw the investments that we needed to do, made the right bets . . . and each one of them slowly paid off,” he said, as MLQ quotes him. What self-improvement means here The phrase can sound like a model rewriting itself, and Kavukcuoglu’s earlier remarks are more modest than that. On Google DeepMind’s podcast on 19 November, he said AI agents now run experiments for the next Gemini model and control part of the lab’s compute to do it, but that the lab is still far from full recursive self-improvement, according to The Decoder’s summary of the episode. He also said DeepMind doesn’t reward the agents’ internal thought streams during training, so their intentions stay readable by people before they act. Read together, the two interviews describe the same thing at different volumes. The podcast says agents do part of the research and the lab is far from a full loop. The FT interview credits self-improvement for the lab’s recent gains, and the podcast is the best public description of what that means in practice. The oversight line Google backs the oversight promise with one specific training choice. It leaves agents’ chains of thought unrewarded, which is the reason Google gives for saying people can still check what an agent intends. Google’s Neon launch post adds that a monitor watching chain of thought and actions raised fewer alerts on Neon than on Carbon in internal coding use. Both claims are Google’s own. The release run behind the claim The capability leap he’s explaining is four Gemini 4 models in about five weeks, which Google’s own posts and my earlier reports date as follows. | Model | Date | Role, per Google | |---|---|---| | Gemini 4 Argon | 13 October | First Gemini 4 model, reached developers | | Gemini 4 Carbon | 10 November (US time) | Strongest model, for the hardest long-horizon work | | Gemini 4 Hydrogen | 12 November | Fast everyday coding and agent work | | Gemini 4 Neon | 18 November | Mid-sized, balancing depth and cost | Neon is the one he singled out. Google prices it at US$3 per million input tokens and US$15 per million output tokens with a 1 million-token context window. Its launch post cites a score of 61 on the Artificial Analysis Intelligence Index for third place overall, second on the Vals Index, and first on the Artificial Analysis Coding Agent Index at 58.6. Those are Google’s citations of other people’s leaderboards, and I haven’t re-run any of them. Pace is what changed most. Melvin Johnson, who leads Gemini post-training, told AI Engineer CODE that Google went 236 days without a frontier-class model and then shipped two in 28 days, which I checked in a separate report. His explanation was harder training tasks, hidden tests and honest reporting. Kavukcuoglu’s FT answer adds agent-run research to that list. Why Google wants this story told The interview comes a month after Alphabet’s worst trading day. On 29 October the shares fell nearly 13%, wiping about US$500 billion off its market value, after the company reported negative free cash flow of US$9.07 billion for the quarter, which was worse than analysts expected, and kept full-year capital spending guidance at US$195 billion to US$205 billion, according to CNBC and the Wall Street Journal. The FT says investors balked at the AI spending plans. Against that, a chief who says the models are now helping build their successors is making a case that spending buys speed. The same chief declined to give a user or market-share figure for Neon. The people behind the shift Kavukcuoglu has run DeepMind since 5 August, when Sundar Pichai made him senior vice president of Google DeepMind, reporting to Pichai. Demis Hassabis became chair of DeepMind and chief scientist of Alphabet, and kept leading Isomorphic Labs. Jeff Dean, after 27 years at Google, left to launch an independent public benefit corporation with Sanjay Ghemawat, with Google as a founding investor. The FT reports that other long-serving researchers, including Noam Shazeer and Oriol Vinyals, left after the reshuffle. Kavukcuoglu told the paper, per MLQ, that “the operation that we have has not been impacted”, that Hassabis’s priorities have moved away from frontier language-model research, and that Sergey Brin is “day-to-day working side-by-side with all the researchers”. He kept his chief AI architect role, which the FT says lets him settle disputes over scarce TPU chips between the chip, cloud and product teams. He’s answering loud doubt. The research firm SemiAnalysis published “Gemini is Cooked but GCP is Cooking” in August. By November, Gemini researchers had printed the article and pinned it to their desks, as I reported in the Johnson piece. How the rest of the field talks about it Other people are measuring and arguing over the same idea. Abundant’s FrontierRSI benchmark has Claude Opus 5.5 leading at AI self-improvement tasks at 34.3%, a co-author of AI 2027 has backed a ban on recursive self-improvement, and a DeepMind Institute essay argues that capping training compute won’t halt progress beyond AGI. What’s unusual about Kavukcuoglu’s claim is where it comes from: the head of a frontier lab crediting the technique for real gains in shipped models, rather than a forecaster or a benchmark. What Google hasn’t shown Google hasn’t published how much of the Gemini 4 gains came from agent-run experiments, how much compute the agents control, or which of the four models they shaped. Kavukcuoglu said himself on the podcast that no single benchmark captures how close the lab is to AGI. The claim that self-improvement caused the leap is his, and Google hasn’t published anything that lets anyone test it. Sources - Google DeepMind chief says recent leap in AI capabilities is from self-improvement, Financial Times, 29 November 2026 - DeepMind’s Kavukcuoglu credits self-improving AI for Google’s Gemini run, MLQ.ai, 29 November 2026 - AI agents now control part of DeepMind’s compute for Gemini experiments, The Decoder, 25 November 2026 - Gemini and the path to AGI with Koray Kavukcuoglu, Google DeepMind: The Podcast, 19 November 2026 - Introducing Gemini 4 Neon, Google, 18 November 2026 - The next chapter of our AI momentum, Sundar Pichai and Demis Hassabis, Google, 5 August 2026 - Alphabet tanks nearly 13% for worst day ever, CNBC, 29 October 2026 - Alphabet Sheds Half a Trillion in Market Value in Stock’s Worst Day Ever, Wall Street Journal, 29 October 2026",
+      "text_sha256": "sha256:c520fffdbf67993c20f5d041886e6f352ce5293e986095dda413682c2dab6bc8",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "DeepMind’s chief credits self-improvement for Gemini’s leap Koray Kavukcuoglu told the FT that recursive self-improvement drove DeepMind’s recent leap and faster Gemini releases.",
+        "Koray Kavukcuoglu, who runs Google DeepMind, has told the Financial Times that the lab’s recent jump in capability and its faster pace of model releases come from advances in recursive self-improvement, a technique that lets AI systems upgrade thems…",
+        "What he told the FT The FT’s summary has Kavukcuoglu pointing to a faster “cadence” of releases and to recursive self-improvement as the reason, while stressing that Google is wary of losing control of a rogue superintelligence.",
+        "On Google DeepMind’s podcast on 19 November, he said AI agents now run experiments for the next Gemini model and control part of the lab’s compute to do it, but that the lab is still far from full recursive self-improvement, according to The Decoder…",
+        "Melvin Johnson, who leads Gemini post-training, told AI Engineer CODE that Google went 236 days without a frontier-class model and then shipped two in 28 days, which I checked in a separate report."
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/"
+      },
+      "evidence_ids": [
+        "ev-abe2fab1f439"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/"
+      },
+      "evidence_ids": [
+        "ev-0763852e07aa"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "google_news",
+        "query": "Kavukcuoglu self-improvement Gemini",
+        "window_hours": 96
+      },
+      "evidence_ids": [
+        "ev-58a52f0b8c81"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "hacker_news",
+        "query": "DeepMind self-improvement Kavukcuoglu"
+      },
+      "evidence_ids": [
+        "ev-2280e763c7e4"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

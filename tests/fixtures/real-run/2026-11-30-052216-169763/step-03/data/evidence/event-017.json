@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-017",
+  "working_title": "Ghost launches Core, a screenless AI computer",
+  "candidate_ids": [
+    "c-d8b48ab56a7a"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-017-c1",
+      "text": "Ghost launched Core, a $3,499 AI computer without a screen",
+      "claim_type": "product_launch",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-d8b48ab56a7a"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-0740e94eddfe",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/"
+      },
+      "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+      "final_url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+      "canonical_url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/",
+      "source_key": "techcrunch.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:58Z",
+      "title": "At 19, founder raises $11M for Ghost, maker of a $3,499 computer for personal AI",
+      "publisher": "TechCrunch",
+      "author": "Dominic-Madori Davis",
+      "published_at": "2026-10-05T18:07:07Z",
+      "updated_at": "2026-10-05T18:48:56Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "At 19, founder raises $11M for Ghost, maker of a $3,499 computer for personal AI\nGhost's first product is Core, a personal computer designed specifically for AI agents that can take actions on a person's behalf.\nFor much of his life, Zain Javaid, 19, wanted to be a quant who uses math and data to guide his investment decisions. And for a while, he was one. But he got bored. Then, in 2022, ChatGPT was released, and he told TechCrunch, “I felt fundamentally excited in a way that I never had been before.” He became interested in personal AI, and that interest led him to start Ghost, which announced Monday that it has emerged from stealth after a year of building, along with an $11 million seed round led by Andreessen Horowitz. Other investors in the round include Abstract, Audacious Ventures, SV Angel, and Nova. His founding team includes Nicholas Chua, 19, Yifei Chen, 24, and Gautam Sharda, 23. Ghost’s first product is Core, a personal computer designed specifically for AI agents that can take actions on a person’s behalf. According to Javaid, the idea is to centralize a person’s data, from what’s on their desktop to apps to smart home devices, into one piece of hardware designed to continuously run AI agents that can act as an assistant, perform tasks, and understand a person’s life. “You can run models on existing hardware, but it’s a terrible experience on many levels,” said Javaid, who is also Core’s CEO. Core includes an Nvidia RTX Pro 4000 SFF Blackwell GPU (a type of chip commonly used to run AI models), said Javaid, adding that the GPU is bundled into the device’s price, so customers don’t need to buy one separately. He said it also has its own software layer, browser, and filing system and can continuously process information and tasks without constant prompting. Core costs $3,499. Preorders for the first batch open Monday, and shipping is scheduled for the last week of October. Javaid described Core as a “brain in a box” without a screen, which users access through a phone or app. Voice mode is also available, but users must speak into the Core app rather than the box itself. Core comes with three models preinstalled: Qwen-3.8-Next, Qwen-3.8-27B, and Gemma-4-31B. Javaid said users can also install other models from Hugging Face, where developers share AI models, or load their own trained models. Asked how Core differs from a Mac Mini, Apple’s small desktop computer that some people set up to run AI tools, Javaid said Core’s hardware and software were built specifically for running AI agents, with models already installed, while the Mac Mini is a general-purpose computer that can be configured for AI. “As new models or improvements to existing models come out, we can push out over-the-air updates, similar to how Tesla works,” Javaid said of Core, adding that if a new generation of models comes out, the company asks users whether they want to switch. “Users can also turn on auto-updates so they’re always running the latest generation of a given model.” The team currently builds the units at its San Francisco facility. Javaid said the goal is to sell a fully functioning computer that doesn’t require complex setup or configuration. He said the models and personal memory run locally, and that all personal information is encrypted so that no cloud provider or third party, including Ghost, can meaningfully access it. He also said users can control how much autonomy they give their Core agents, and that the device is programmed to keep working if Ghost shuts down. “All of the source code, logic, and model weights live on the device, not the services,” he said. “We build this device to not be dependent on having an outside entity maintaining the service.” He said the team is also building a firewall to limit how the agent can use its credentials, such as logins and passwords. The firewall “monitors every outgoing network request on the computer and if it sees the agent performing a sanctioned action or exfiltrating data it shouldn’t, it rejects the request and flags it for user review.” “The user owns all of it,” he said of the device, memory, and data. “Once you buy the hardware, everything is stored, run, and processed on the device.” He said he is not too worried about the competition, including from established tech companies. “People sometimes give incumbents credit for having already built the product because they have the ingredients,” he said. He credited Apple with good hardware and disruption, but said much of what Core is aiming to tackle is software: “The model reasons over your life, how it remembers, how it takes action, how it knows when to reach out,” he continued. Javaid offered an example of how Core is meant to work: “Core proactively sends you a notification that you might be getting sick because it sees your resting heart rate is elevated, sees from computer history that you were up late working on a project, and has seasonal context that it is flu season in San Francisco.” The company’s main focus is building a product people love, he said. “If we can’t do that, Apple isn’t the reason we failed,” he said. Above, Core’s founding team (L-R): Gautam Sharda, 23; Yifei Chen, 24; Zain Javaid, 19; and Nicholas Chua, 19.",
+      "text_sha256": "sha256:aa3d6c227f9c39149f54ccf2ff8e064c52c86e0b64cd6ffc48cfebc326a84647",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Then, in 2022, ChatGPT was released, and he told TechCrunch, “I felt fundamentally excited in a way that I never had been before.” He became interested in personal AI, and that interest led him to start Ghost, which announced Monday that it has emer…",
+        "According to Javaid, the idea is to centralize a person’s data, from what’s on their desktop to apps to smart home devices, into one piece of hardware designed to continuously run AI agents that can act as an assistant, perform tasks, and understand…"
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-095723399f50",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005"
+      },
+      "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+      "final_url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+      "canonical_url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005",
+      "source_key": "ibtimes.co.uk",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:06Z",
+      "title": "19-Year-Old Raises $11M to Launch Core, a $3,499 Screen-Less AI Computer Built to Run Continuously",
+      "publisher": "International Business Times UK",
+      "author": "Jericho Paradeza",
+      "published_at": "2026-10-06T14:10:54Z",
+      "updated_at": "2026-10-06T14:10:54Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "19-Year-Old Raises $11M to Launch Core, a $3,499 Screen-Less AI Computer Built to Run Continuously\nGhost founder Zain Javaid has raised $11 million to launch Core, a $3,499 screenless computer designed to run AI agents locally and continuously in the background.\n19-Year-Old Raises $11M to Launch Core, a $3,499 Screen-Less AI Computer Built to Run Continuously Ghost's device uses local AI models and a phone app to process personal data, files and connected devices without requiring a built-in display A 19-year-old entrepreneur has raised $11 million as his startup, Ghost, launches Core, a $3,499 screenless computer designed to run AI agents continuously in the background and work with a user's data without constant prompting. Instead of a built-in display, Core is controlled through a phone or app while its AI agents continue working in the background. Zain Javaid, founder and CEO of San Francisco-based startup Ghost, is pitching Core as a dedicated 'brain in a box' for personal AI rather than a conventional computer with AI software added to it. The seed round was led by Andreessen Horowitz, with Abstract, Audacious Ventures, SV Angel and Nova also participating. Pre-orders opened Monday, 5 October, with the first batch scheduled to ship in the last week of October. Ghost has not announced a UK price in the information cited by TechCrunch. A Computer Built for AI Agents That Never Stop Core is designed to bring a user's files, applications and connected devices into one system where AI agents can process information, understand context and perform tasks on the user's behalf. The computer includes an NVIDIA RTX PRO 4000 Blackwell SFF Edition GPU, which is included in the $3,499 price. Ghost's software layer, browser, and filing system are designed to allow AI agents to work across a user's files, applications, and connected devices. The idea is that Core can continue working when the user is not actively interacting with it. Javaid gave TechCrunch an example in which Core could notify a user that they might be getting sick after detecting an elevated resting heart rate, late-night computer activity and seasonal context such as flu season in San Francisco. The example describes a proposed use case rather than an established medical diagnostic capability. TechCrunch identified three pre-installed AI models in its report: Qwen 3.8-Next, Qwen 3.8-27B and Gemma 4-31B. Ghost's product page also lists Muse-Glimmer-30B among the models available with Core. Users can also install models from Hugging Face or load models they have trained themselves. No Screen, But Access to Your Personal Data Users interact with Core through the Core app on their phone, while the computer itself operates in the background. Privacy is a key part of Ghost's pitch. The company says its models and personal memory run locally and that personal information is encrypted. Javaid also told TechCrunch that cloud providers, third parties and Ghost itself cannot meaningfully access the data. The startup is also developing a firewall to monitor outgoing network requests made by its AI agents. Javaid said the planned system would reject requests it identifies as unauthorised or involving data exfiltration and flag them for user review. Ghost Says Core Is Designed To Work Without Its Services The company says Core is designed to remain functional even if Ghost eventually shuts down. Javaid told TechCrunch that the source code, logic and model weights are stored on the device rather than being dependent on Ghost's services. Ghost also plans to distribute model improvements through over-the-air updates. Users can choose whether to adopt new model generations or enable automatic updates. Javaid said the $3,499 price reflects Core's hardware and software, which were built specifically to run AI agents, distinguishing it from general-purpose computers that can be configured to run AI tools. © Copyright IBTimes 2026. All rights reserved.",
+      "text_sha256": "sha256:714be2a4dd26fa27874e5993aa87215e133346b6a3b0a977c306a5fb61b3996d",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Javaid also told TechCrunch that cloud providers, third parties and Ghost itself cannot meaningfully access the data.",
+        "Javaid told TechCrunch that the source code, logic and model weights are stored on the device rather than being dependent on Ghost's services."
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/"
+      },
+      "evidence_ids": [
+        "ev-0740e94eddfe"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005"
+      },
+      "evidence_ids": [
+        "ev-095723399f50"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

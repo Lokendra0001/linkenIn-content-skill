@@ -1,0 +1,696 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assets.schema.json",
+  "title": "Step 08 asset manifest",
+  "description": "Root: posts/<post_id>/asset_manifest.json. $defs: generation_plan (Claude), asset_generation_context, generation_report, asset_record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "generated_at",
+    "post_id",
+    "event_id",
+    "topic_id",
+    "strategy_id",
+    "format_decision_id",
+    "content_id",
+    "publishing_format",
+    "production_status",
+    "blocked_reason",
+    "publishing_ready",
+    "counts",
+    "assets",
+    "final_files"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "post_id": {
+      "type": "string"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "topic_id": {
+      "type": "string"
+    },
+    "strategy_id": {
+      "type": "string"
+    },
+    "format_decision_id": {
+      "type": "string"
+    },
+    "content_id": {
+      "type": "string"
+    },
+    "publishing_format": {
+      "type": "string"
+    },
+    "production_status": {
+      "enum": [
+        "produced",
+        "blocked"
+      ]
+    },
+    "blocked_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publishing_ready": {
+      "const": false
+    },
+    "counts": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset_record"
+      }
+    },
+    "final_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "production_status": {
+            "const": "produced"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "final_files": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "asset_record": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "asset_id",
+        "post_id",
+        "topic_id",
+        "content_id",
+        "asset_type",
+        "asset_role",
+        "generation_approach",
+        "provider",
+        "model",
+        "prompt_reference",
+        "source_url",
+        "file_path",
+        "mime_type",
+        "width",
+        "height",
+        "page_count",
+        "duration_seconds",
+        "file_size_bytes",
+        "sha256",
+        "generation_attempts",
+        "generation_status",
+        "validation_status",
+        "usage_information",
+        "license_information",
+        "created_at"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string"
+        },
+        "post_id": {
+          "type": "string"
+        },
+        "topic_id": {
+          "type": "string"
+        },
+        "content_id": {
+          "type": "string"
+        },
+        "asset_type": {
+          "type": "string"
+        },
+        "asset_role": {
+          "enum": [
+            "final_publishing_asset",
+            "rendered_asset",
+            "intermediate_ai_asset",
+            "preview",
+            "draft_candidate"
+          ]
+        },
+        "generation_approach": {
+          "enum": [
+            "ai_generated",
+            "motion_graphics"
+          ]
+        },
+        "provider": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prompt_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "file_path": {
+          "type": "string"
+        },
+        "mime_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "page_count": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "file_size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "generation_attempts": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "generation_status": {
+          "type": "string"
+        },
+        "validation_status": {
+          "type": "string"
+        },
+        "usage_information": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "license_information": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "asset_role": {
+                "const": "intermediate_ai_asset"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "provider": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "prompt_reference": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "generation_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "run_id",
+        "written_by",
+        "posts"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "written_by": {
+          "type": "string"
+        },
+        "posts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "post_id",
+              "content_id",
+              "approach_summary",
+              "assets"
+            ],
+            "properties": {
+              "post_id": {
+                "type": "string"
+              },
+              "content_id": {
+                "type": "string"
+              },
+              "approach_summary": {
+                "type": "string"
+              },
+              "assets": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "asset_id",
+                    "approach",
+                    "approach_reason",
+                    "images",
+                    "render"
+                  ],
+                  "properties": {
+                    "asset_id": {
+                      "type": "string"
+                    },
+                    "approach": {
+                      "enum": [
+                        "ai_generated",
+                        "motion_graphics"
+                      ],
+                      "description": "ai_generated: every pixel of an image or PDF page comes from the image model (Codex). motion_graphics: a video Claude composes in HyperFrames (HTML/GSAP/three.js) from type, shapes, charts, approved logos and optional Codex-generated layers"
+                    },
+                    "approach_reason": {
+                      "type": "string",
+                      "minLength": 20
+                    },
+                    "render": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "kind",
+                        "file_format"
+                      ],
+                      "properties": {
+                        "kind": {
+                          "enum": [
+                            "image",
+                            "document",
+                            "video"
+                          ]
+                        },
+                        "file_format": {
+                          "enum": [
+                            "png",
+                            "jpeg",
+                            "pdf",
+                            "mp4"
+                          ]
+                        },
+                        "pages": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "description": "document: number of pages, one generated image each"
+                        },
+                        "engine": {
+                          "const": "hyperframes",
+                          "description": "video: rendered by the HyperFrames CLI"
+                        },
+                        "composition": {
+                          "type": "string",
+                          "pattern": "^compositions/[a-z0-9][a-z0-9-]*$",
+                          "description": "video: the composition folder inside the post folder; its index.html is the root"
+                        },
+                        "size": {
+                          "type": "string",
+                          "pattern": "^[0-9]{3,4}x[0-9]{3,4}$",
+                          "description": "video: output WxH, one of the configured LinkedIn sizes (1080x1350 first)"
+                        },
+                        "music": {
+                          "oneOf": [
+                            {
+                              "type": "null"
+                            },
+                            {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "mood",
+                                "bpm"
+                              ],
+                              "properties": {
+                                "mood": {
+                                  "type": "string"
+                                },
+                                "bpm": {
+                                  "type": "integer",
+                                  "minimum": 60,
+                                  "maximum": 150
+                                }
+                              }
+                            }
+                          ],
+                          "description": "video: a local synthesized music bed, staged as assets/audio/music.wav; null for silence"
+                        },
+                        "logos": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9][a-z0-9-]{0,40}$"
+                          },
+                          "description": "video: approved brand logos staged as assets/logos/<brand_id>.png for the composition to animate"
+                        }
+                      }
+                    },
+                    "variant_of": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "set for an extra asset the user asked for: another rendering of this Step 07 required asset's content"
+                    },
+                    "variant_reason": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "user_allows_synthetic_imagery": {
+                      "type": "boolean",
+                      "description": "the user explicitly allowed AI imagery for this variant although Step 06 did not"
+                    },
+                    "images": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "image_id",
+                          "scene_id",
+                          "purpose",
+                          "prompt",
+                          "aspect_ratio"
+                        ],
+                        "properties": {
+                          "image_id": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9][a-z0-9_-]*$"
+                          },
+                          "scene_id": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "the Step 07 scene this image belongs to (page/scene work); a video layer may name its scene or null"
+                          },
+                          "purpose": {
+                            "type": "string"
+                          },
+                          "prompt": {
+                            "type": "string",
+                            "minLength": 200,
+                            "description": "detailed, topic-specific prompt pasted into ChatGPT: format, audience, every fact with its exact wording, sources; ChatGPT decides the design"
+                          },
+                          "tool": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "where the user generates it; default imports.default_tool"
+                          },
+                          "aspect_ratio": {
+                            "type": "string",
+                            "pattern": "^[1-9][0-9]?:[1-9][0-9]?$",
+                            "description": "for example 4:5, 1:1, 16:9"
+                          },
+                          "logos": {
+                            "type": "array",
+                            "description": "authentic brand logos (from `logos`) for this image. overlay: the exact file is composited onto the generated image at a corner (keep that area clear in the prompt and ask for no drawn logos); reference: the file is given to the image model to integrate, and Step 09 checks it against the original",
+                            "items": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "brand_id",
+                                "mode"
+                              ],
+                              "properties": {
+                                "brand_id": {
+                                  "type": "string",
+                                  "pattern": "^[a-z0-9][a-z0-9-]{0,40}$"
+                                },
+                                "mode": {
+                                  "enum": [
+                                    "overlay",
+                                    "reference"
+                                  ]
+                                },
+                                "position": {
+                                  "enum": [
+                                    "top_left",
+                                    "top_right",
+                                    "bottom_left",
+                                    "bottom_right"
+                                  ]
+                                },
+                                "size": {
+                                  "type": "number",
+                                  "description": "logo width as a fraction of the image width"
+                                },
+                                "chip": {
+                                  "type": "boolean",
+                                  "description": "a soft white plate behind the logo; forced when the logo has an opaque background"
+                                }
+                              }
+                            }
+                          },
+                          "direction": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "infographic candidates: the visual direction this candidate explores (each different)"
+                          }
+                        }
+                      },
+                      "description": "the generated images: one per image asset or document page; optional layers for a video composition"
+                    },
+                    "infographic": {
+                      "type": "boolean",
+                      "description": "true for an infographic: images are >= candidates.min_per_infographic alternative designs; Claude scores them with `select` and the best becomes the asset, the rest drafts"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "generation_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "run_id",
+        "step",
+        "outcome",
+        "started_at",
+        "finished_at",
+        "duration_seconds",
+        "duration_note",
+        "phases",
+        "counts",
+        "posts",
+        "no_media_required",
+        "not_processed",
+        "external_api_charges",
+        "warnings",
+        "errors"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "step": {
+          "const": "08"
+        },
+        "outcome": {
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_work",
+            "no_media_required",
+            "no_media_produced",
+            "failed"
+          ]
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "finished_at": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "number"
+        },
+        "duration_note": {
+          "type": "string"
+        },
+        "phases": {
+          "type": "object"
+        },
+        "counts": {
+          "type": "object"
+        },
+        "posts": {
+          "type": "array"
+        },
+        "no_media_required": {
+          "type": "array"
+        },
+        "not_processed": {
+          "type": "array"
+        },
+        "external_api_charges": {
+          "type": "object"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "asset_generation_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "capabilities",
+        "limits",
+        "approaches",
+        "conventions",
+        "posts",
+        "no_media_required",
+        "not_processed"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "capabilities": {
+          "type": "object"
+        },
+        "limits": {
+          "type": "object"
+        },
+        "approaches": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "conventions": {
+          "type": "object"
+        },
+        "posts": {
+          "type": "array"
+        },
+        "no_media_required": {
+          "type": "array"
+        },
+        "not_processed": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

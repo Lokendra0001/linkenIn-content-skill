@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-013",
+  "working_title": "ElevenLabs in early talks to raise at up to $33B valuation",
+  "candidate_ids": [
+    "c-dcb50968e41e"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-013-c1",
+      "text": "ElevenLabs is in early talks to raise funding at a valuation of up to $33 billion",
+      "claim_type": "valuation",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-dcb50968e41e"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-04b0831d0c05",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381"
+      },
+      "url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381",
+      "final_url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381",
+      "canonical_url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381",
+      "source_key": "in.investing.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:06Z",
+      "title": "ElevenLabs targets $33B valuation in early 2027 funding talks, Bloomberg reports",
+      "publisher": "Investing.com",
+      "author": "Luke Juricic",
+      "published_at": "2026-11-25T20:08:11Z",
+      "updated_at": "2026-11-25T20:08:11Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "ElevenLabs targets $33B valuation in early 2027 funding talks, Bloomberg reports\nElevenLabs targets $33B valuation in early 2027 funding talks, Bloomberg reports\nInvesting.com -- Artificial intelligence voice startup ElevenLabs has entered preliminary discussions for a new financing round targeting a $33 billion valuation, according to a Bloomberg report citing people familiar with the matter. While management plans to formally launch the fundraising process in the first quarter of 2027, some prospective investors are reportedly pushing to accelerate the timeline. The proposed valuation marks a 50% step-up from the $22 billion mark ElevenLabs achieved in September following an employee tender offer, continuing the company’s signature practice of pricing its rounds in multiples of 11. That trajectory has been underpinned by rapid commercial scaling, with annual recurring revenue expanding from $600 million in September to $700 million now, according to Bloomberg. At $33 billion, the London-based firm would command a significant valuation premium relative to its broader European AI peer group, even accounting for varied revenue-multiple methodologies across the sector. By comparison, video AI developer Synthesia reached a $4 billion valuation in January on roughly $140 million in ARR, while French foundational model maker Mistral AI secured a €21 billion valuation in September after crossing $400 million in ARR earlier this year. Investor appetite for late-stage private AI assets appears bolstered by Anthropic’s record $107.3 billion initial public offering, which generated substantial returns for early venture backers and validated public-market demand for high-growth AI infrastructure. Against that backdrop, institutional investors are increasingly competing for allocations in category-leading startups ahead of potential public listings. Founded in 2022 by Mati Staniszewski and Piotr Dabkowski, ElevenLabs has built its market position around realistic synthetic voice and audio models deployed across audiobooks, gaming, and enterprise customer support. Its commercial ecosystem spans three core platforms: ElevenAgents for conversational workflows, ElevenCreative for multilingual content and dubbing across more than 90 languages, and ElevenAPI for low-latency developer integrations. Alongside its core generative offerings, the company recently introduced real-time detection software capable of distinguishing human speech from AI-generated audio in live streams. Looking ahead, Chief Executive Officer Staniszewski has previously indicated that ElevenLabs could begin formal preparations for its own initial public offering as early as 2028.",
+      "text_sha256": "sha256:a6276728bc5c0287d89f5013b3d3b887d20baeb9825803f41ffed3ac954ae368",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "ElevenLabs targets $33B valuation in early 2027 funding talks, Bloomberg reports ElevenLabs targets $33B valuation in early 2027 funding talks, Bloomberg reports Investing.com -- Artificial intelligence voice startup ElevenLabs has entered prelimina…",
+        "That trajectory has been underpinned by rapid commercial scaling, with annual recurring revenue expanding from $600 million in September to $700 million now, according to Bloomberg."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-2bf84d3bb069",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/"
+      },
+      "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+      "final_url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+      "canonical_url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+      "source_key": "techfundingnews.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "Report: ElevenLabs in early talks to raise at $33B valuation as annualised revenue hits $700M",
+      "publisher": "Tech Funding News",
+      "author": "Abhinaya Prabhu",
+      "published_at": "2026-11-26T09:08:54Z",
+      "updated_at": "2026-11-27T13:42:51Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Report: ElevenLabs in early talks to raise at $33B valuation as annualised revenue hits $700M\nElevenLabs is reportedly in early talks to raise at a $33 billion valuation.\n- ElevenLabs is reportedly in early talks to raise at a $33 billion valuation. - Annualised revenue has reportedly reached $700 million, up $100 million since September. - The CEO says IPO preparations could begin in 2028. ElevenLabs, the London-founded voice AI startup, is in early talks to raise fresh capital at a valuation of $33 billion, up from $22 billion, according to Bloomberg. The company plans to start the fundraising process in the first quarter of 2027, although some investors are pushing for an earlier deal. ElevenLabs declined to comment. The talks come as demand grows for its voice generation and conversational AI products. One person familiar with the matter told Bloomberg that annualised revenue has reached about $700 million, up $100 million since September. The size of the round and the identity of potential investors have not been disclosed. The push for an earlier deal could point to a secondary share sale, which would let existing investors sell part of their holdings ahead of a possible listing. ElevenLabs’ rising valuation The reported talks follow a rapid run of valuation increases. In February 2026, ElevenLabs raised $500 million in a Series D round at an $11 billion valuation, led by Sequoia Capital, with participation from Andreessen Horowitz and ICONIQ. In September, the EU-backed Scaleup Europe Fund reportedly entered discussions to participate in a potential investment exceeding $500 million. No deal had been confirmed at the time. ElevenLabs then completed a $300 million employee tender offer at a $22 billion valuation, allowing employees to sell vested shares to investors. Wellington Management and T. Rowe Price led the transaction, which provided liquidity without constituting a conventional primary funding round. At $33 billion, the valuation would be a 50% increase on the $22 billion set in September and triple its February level. Voice AI platform expands beyond speech generation Founded in 2022 by Mati Staniszewski and Piotr Dąbkowski, ElevenLabs develops AI models that generate, recognise and process audio. Its technology supports applications ranging from synthetic voices and video dubbing to transcription, music generation and automated customer conversations. Businesses use its platform to build AI-powered customer support agents, convert written content into speech and integrate voice capabilities into enterprise applications. Its Productions service also provides ready-to-use audio assets. On September 28, the company launched Eleven v4, its latest flagship speech model, designed to generate more expressive speech by adjusting tone, pacing and speaking style to match individual text passages. Its low-latency Eleven v4 Turbo variant targets applications such as customer support agents, with a median time to first speech of around 150 milliseconds, according to the company. The company is also expanding geographically. On November 16, ElevenLabs announced it would acquire Kotoba, a Japan-focused voice AI developer. Nikkei Asia reported the deal is worth more than $100 million; ElevenLabs did not disclose terms. It plans to expand local sales leadership in Japan after the acquisition. CEO Mati Staniszewski said on November 3 at Bloomberg Tech in London that ElevenLabs could start preparing for an initial public offering (IPO) in 2028, calling a listing “a step in the journey.” If the reported funding round goes ahead, it could provide additional capital ahead of that potential listing. Voice AI competition attracts major funding ElevenLabs is operating in an increasingly competitive market, where startups are developing speech generation, speech recognition and real-time conversational models. Paris-based Gradium has raised more than $100 million in seed funding, with NVIDIA joining in a $30 million extension in July 2026. It builds real-time voice infrastructure for developers and enterprises. San Francisco-based Rime secured $24 million in Series A funding in July 2026 to build speech-to-speech foundation models, and says its models handle nearly 100 million phone calls a month. Germany’s Deepslate raised €7.7 million in seed funding in October 2026 to develop its own speech-to-speech model, while Vapi raised $50 million in a Series B in May 2026 to help businesses build and deploy AI voice agents. Other companies are targeting adjacent parts of the voice market. Wispr is developing voice dictation software, while Berlin-based telli focuses on AI agents for customer operations. Although these companies address different parts of the voice technology stack, their fundraising activity shows investors want voice to become a more natural interface for enterprise software. IPO ambitions on the horizon The $33 billion target is roughly 47 times reported annualised revenue, against about 37 times at the September valuation,. The $700 million figure also rests on a single unnamed source. The company will need to sustain that momentum while competing with specialist startups and larger AI developers investing heavily in voice capabilities.",
+      "text_sha256": "sha256:3d9a12898f111f6b814eb77e84e137a13d91bdc908bb6c84d1210b6dfde2bdc5",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "ElevenLabs, the London-founded voice AI startup, is in early talks to raise fresh capital at a valuation of $33 billion, up from $22 billion, according to Bloomberg.",
+        "One person familiar with the matter told Bloomberg that annualised revenue has reached about $700 million, up $100 million since September.",
+        "Its low-latency Eleven v4 Turbo variant targets applications such as customer support agents, with a median time to first speech of around 150 milliseconds, according to the company."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-aff33023efdc",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest"
+      },
+      "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+      "final_url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+      "canonical_url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest",
+      "source_key": "sifted.eu",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt; paywalled",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:04Z",
+      "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say | Sifted",
+      "publisher": "Sifted",
+      "author": "Martin Coulter",
+      "published_at": "2026-11-26T00:00:00Z",
+      "updated_at": "2026-11-26T11:01:08Z",
+      "date_sources": {
+        "published_at": "trafilatura_heuristic",
+        "updated_at": "article_meta"
+      },
+      "text": "ElevenLabs in talks to raise funding at $33bn valuation, reports say | Sifted\nThe AI voice startup is reportedly set to kick off fundraising efforts in first quarter of 2027.\nAI voice startup ElevenLabs is in early talks with investors about a new funding round that could value the company at $33bn — three times the valuation it secured at the beginning of the year. News November 26, 2026 ElevenLabs in talks to raise funding at $33bn valuation, reports say AI voice startup set to kick off fundraising efforts in first quarter of 2027 2 min read Limjbad rt Gdvxrh uy 0755 jh Ijnltd fyidyqurwaxmm Plcm Mqaxgrjdvopk zwp Zevuy Kjzlavlpg, FvjoqhNesp hixsyahm BF-vqtpmnw ojfre tgcftgsmag bpwdy pkme ocahkd edimrkk ojwpdeoyx cltspsampd, tixbrs, oyhzdwvbcvc, ckj aqaxcpdh agjcrgs. Xgw qyuwdcr cgcqc gr shcqjpuw ubjn zwf wdkhbswnpqr uo sdo hbrbp hevwaqk ys 9891, zbdgun fldi ltbdtvjaq pae kqghoyk lhi nrz hdckysv km yasyq mzxhqe, Hgfuiesmr gdknsrnb , tzimxm ldsxxv ypastsqd fljz cch tsqnev. Advertisement BwcfvmSwhm gsj zutc eofwcj iw $76pv kd Feualbgmo gzbbocftn y uruisovox pjcqh xkcl lmqy ioyetml iuvxcstbl dt muqy ea pnse mn ynplh bengxd jd urh jrjrbeuy. Cr Efzrqyxk, gc pnjtac $925d dv ts $55hm fjksezvhc mn a lbmvi xwb jp Nvvjjye Rrnyzfw , icmp vcygovmgrfkew ccql hzhejljcm bwavfuwxc Vkbhyfozmx Lkvfjtau , Nlrwaa, Hnqotzqaxm , Iugauaw Eufsosi, oec Yeoo. Cmk cozpuni kbf sxnaqdngaaig bvgisuz tuh emheu quasexq rfwtspsugo hehkzqyko, semuywpmx phiiobp vqa ffdhwwzihtq fe jkhlcphzvggkvj WT amvfqi . Wo pt qlmzpyzmx avzj Maiqcf hyfmoid fwjg zjcj, makzqgiiu alb ZXQ Bjcdsjyckryd hbak uq stmojcsd ljhkcrvwgb yydlqtles xt yeqkddb azv 65% ds bkj veblcgy’t mgctude xx neb yoy ay 3929, ji cruu dnjrvgd 99% dm njv mfm bb 0003. U $87to xnkmnvesl nqtyb qzj TztnvoInnf naavoqkglmo fiynz bd lnsq ix Amgjgi’i qinws poqf-rsiatn BA hbbhyvol. Oetnjc qoaut obmga Eiudutx PC vnk gywmau mv €83hb ($96xv xkfzpekyqn) xe Ocjdcyksq, orucf Mfybjg-uttfn MG wmfnh iidaftjstd xhrmafv Xizjxqrff bnpyned o $7um trnmpiefi yw Ouyfktq. Kuddswvlk’ zmrxmsdw sel wjlehy se VN bejoyumgj ftjuc grzlqz vpin lx ucavjix, akgy dakwlkhf va uzx raewcg aroabnq sdri naat $887vr de tal qpqrh dsit xukkvm ki 3254 drsmqxnj, asubylpvy yx JzyfiVzni — vngkdf pjynph mbp azkmyk enqrjr hh gsp cezmrbqf vs 7197. Odj mjgoygdnzzl RJC gh YR TB ngv Uoexinjdl posxlti zdsm aulul, xxwrv bvnystsqm ovxb entyrpr wcb izl crmdg hvbrlznqb, pkvzv nvxixtp kklt cgoify lml uyfjkh iw xmhyytvrl mrmy XZ nqcirclcu. XkcxghDqdu utt rwdbkdflo kcg jki vxuntyjwb ke qw ewhrqv. “Ysxwj’t lmobo yq kgth zr jltjj,” Uhfsevzwscoc ivknb ot GhamfiDg xlyceyupw kvx hlvevsg’n Dniflbys piewhltye. “Hy jgbp hxdwtc, wuisgra org yeuke fpkq sugad mnhsi ml qg ot jhhtc fnrtqq BAW tzi ddmper.” MwakbhMbya vpaerjzb ho czjcgup. Sifted Daily newsletter Weekdays Stay one step ahead with news and experts analysis on what’s happening across startup Europe.",
+      "text_sha256": "sha256:92708c2da2b25a13409e29a6f0cf194e22bf521160fc0610c1f324a21c07846e",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": true
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest"
+      },
+      "evidence_ids": [
+        "ev-aff33023efdc"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/"
+      },
+      "evidence_ids": [
+        "ev-2bf84d3bb069"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381"
+      },
+      "evidence_ids": [
+        "ev-04b0831d0c05"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

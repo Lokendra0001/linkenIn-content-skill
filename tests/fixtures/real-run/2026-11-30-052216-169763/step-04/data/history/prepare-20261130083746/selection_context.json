@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:41:38Z",
+  "creator": {
+    "primary_niche": "Technology Entrepreneurship, Software Product Engineering and AI Innovation",
+    "verified_expertise": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "React Native",
+      "Flutter",
+      "Web development",
+      "Mobile development",
+      "Software product engineering"
+    ],
+    "research_interests": [
+      "Artificial intelligence",
+      "Large language models",
+      "AI agents and agentic workflows",
+      "AI coding tools",
+      "Business automation",
+      "MCP and AI integrations",
+      "Web development",
+      "Mobile application development",
+      "Software engineering",
+      "SaaS development",
+      "Product engineering",
+      "Open-source technologies",
+      "Developer tools",
+      "Cloud computing and DevOps",
+      "Startup technologies",
+      "Digital transformation",
+      "Technology entrepreneurship",
+      "Software architecture",
+      "Emerging technology trends",
+      "Digital healthcare technology (only when professionally relevant)"
+    ],
+    "target_audience": [
+      "Startup founders",
+      "Entrepreneurs",
+      "Business owners",
+      "CTOs and technical leaders",
+      "Technology decision-makers",
+      "Software developers",
+      "Product managers",
+      "Potential software development clients",
+      "Technology professionals"
+    ],
+    "brand_positioning": "A hands-on technology founder who understands software development, product engineering, artificial intelligence, automation and technology-driven business innovation. Content reflects both technical understanding and business relevance.",
+    "content_categories": [
+      {
+        "id": "web_mobile_development",
+        "name": "Web and Mobile Development",
+        "weight": 25
+      },
+      {
+        "id": "ai_automation",
+        "name": "Artificial Intelligence and Automation",
+        "weight": 25
+      },
+      {
+        "id": "saas_product_engineering",
+        "name": "SaaS and Product Engineering",
+        "weight": 20
+      },
+      {
+        "id": "tech_news_innovation",
+        "name": "Technology News and Innovation",
+        "weight": 15
+      },
+      {
+        "id": "entrepreneurship_business",
+        "name": "Entrepreneurship and Business",
+        "weight": 15
+      }
+    ],
+    "professional_identity": [
+      "Technology Entrepreneur",
+      "Startup Founder",
+      "Full-Stack Developer",
+      "Software Product Engineer"
+    ],
+    "companies": [
+      "Tech Samrajya",
+      "Physiofy"
+    ],
+    "experience_years": "3+",
+    "brand_objectives": [
+      "Build founder authority",
+      "Grow a recognizable personal brand",
+      "Attract potential clients",
+      "Generate business opportunities",
+      "Build professional relationships",
+      "Share valuable technology insights",
+      "Increase brand awareness",
+      "Establish credibility within the technology industry"
+    ],
+    "authenticity": {
+      "never_fabricate": [
+        "Personal experiences",
+        "Founder stories",
+        "Client projects",
+        "Company achievements",
+        "Business revenue",
+        "Product performance",
+        "Personal opinions not supplied by the creator",
+        "Testimonials or case studies"
+      ],
+      "present_interests_as_expertise": false,
+      "creator_supplied_experiences": [],
+      "creator_supplied_opinions": []
+    }
+  },
+  "content_preferences": {
+    "voice": {
+      "tone": [
+        "professional",
+        "insightful",
+        "conversational",
+        "approachable"
+      ],
+      "writing_style": [
+        "natural",
+        "human-like",
+        "informative",
+        "easy to understand"
+      ],
+      "perspective": "Technology founder and software product builder",
+      "technical_complexity": "adaptive"
+    },
+    "value_requirements": [
+      "Explain important technology developments",
+      "Provide practical insights",
+      "Highlight business opportunities",
+      "Educate the audience",
+      "Explain technical concepts",
+      "Compare technologies",
+      "Discover useful tools",
+      "Share actionable recommendations"
+    ],
+    "analysis_questions": [
+      "What happened?",
+      "Why does it matter?",
+      "What does it mean for developers, founders or businesses?",
+      "How can the audience benefit from it?"
+    ],
+    "writing_restrictions": [
+      "Generic AI-generated writing",
+      "Repetitive opening hooks",
+      "Unnecessary emojis",
+      "Excessive hashtags",
+      "Clickbait",
+      "Engagement bait",
+      "Misleading statements",
+      "Unverified statistics",
+      "Artificial controversy",
+      "Generic motivational content",
+      "Unnecessary promotional language",
+      "Repetitive calls to action",
+      "Fabricated first-person experiences"
+    ],
+    "quality_gates": {
+      "require_original_insights": true,
+      "require_source_verification": true,
+      "require_duplicate_detection": true,
+      "require_human_approval_before_publishing": true
+    }
+  },
+  "scoring": {
+    "criteria": [
+      {
+        "id": "niche_relevance",
+        "name": "Relevance to creator's niche",
+        "max_score": 25,
+        "note": null
+      },
+      {
+        "id": "audience_value",
+        "name": "Value to target audience",
+        "max_score": 20,
+        "note": null
+      },
+      {
+        "id": "freshness",
+        "name": "Freshness and current relevance",
+        "max_score": 15,
+        "note": "Judge the freshness remaining at the expected publishing time, not at discovery."
+      },
+      {
+        "id": "engagement_potential",
+        "name": "Engagement potential",
+        "max_score": 15,
+        "note": "Popularity of a company or product alone does not justify a high score."
+      },
+      {
+        "id": "educational_value",
+        "name": "Educational and practical value",
+        "max_score": 10,
+        "note": null
+      },
+      {
+        "id": "source_reliability",
+        "name": "Source reliability",
+        "max_score": 10,
+        "note": null
+      },
+      {
+        "id": "originality_potential",
+        "name": "Originality potential",
+        "max_score": 5,
+        "note": "Room for original insight beyond restating the source."
+      }
+    ],
+    "max_total_score": 100,
+    "thresholds": [
+      {
+        "band": "high_priority",
+        "min": 85,
+        "max": 100
+      },
+      {
+        "band": "suitable",
+        "min": 75,
+        "max": 84
+      },
+      {
+        "band": "reserve",
+        "min": 60,
+        "max": 74
+      },
+      {
+        "band": "reject",
+        "min": 0,
+        "max": 59
+      }
+    ],
+    "minimum_selection_score": 75,
+    "scoring_rules": {
+      "require_justification_per_criterion": true,
+      "evaluate_actual_substance": true,
+      "prefer_meaningful_over_sensational": true,
+      "weigh_business_and_technical_relevance": true,
+      "consider_category_diversity": true
+    },
+    "hard_rejections": [
+      "Unverifiable claims",
+      "Fabricated information",
+      "Duplicate content without meaningful new developments",
+      "Misleading information",
+      "Irrelevant subjects",
+      "Privacy or confidentiality concerns"
+    ],
+    "tie_break_rule": "total_score desc, then niche_relevance desc, audience_value desc, freshness desc, engagement_potential desc, educational_value desc, source_reliability desc, originality_potential desc, then verification_confidence (high > medium > low), then event_id asc"
+  },
+  "generation": {
+    "max_posts_per_run": 3,
+    "allow_fewer_posts": true,
+    "allow_skip_run": true
+  },
+  "content_mix": [
+    {
+      "id": "news_releases",
+      "name": "Latest news and technology releases",
+      "weight": 45
+    },
+    {
+      "id": "educational_technical",
+      "name": "Educational and technical content",
+      "weight": 25
+    },
+    {
+      "id": "tools_comparisons",
+      "name": "Tools, comparisons and discoveries",
+      "weight": 15
+    },
+    {
+      "id": "business_founder_insights",
+      "name": "Business and founder-oriented insights",
+      "weight": 15
+    }
+  ],
+  "freshness_policy": {
+    "breaking_news": {
+      "preferred_max_age_hours": 24
+    },
+    "recent_news": {
+      "preferred_max_age_hours": 72
+    },
+    "trending_technology": {
+      "preferred_max_age_hours": null,
+      "discovery_window_hours": 168
+    },
+    "educational": {
+      "preferred_max_age_hours": null
+    },
+    "evergreen": {
+      "preferred_max_age_hours": null
+    }
+  },
+  "publishing": {
+    "timezone": "Asia/Kolkata",
+    "frequency": {
+      "default_posts_per_day": 1,
+      "max_posts_per_day": 2,
+      "min_hours_between_posts": 6,
+      "max_advance_days": 7
+    },
+    "publishing_windows": [
+      {
+        "id": "primary",
+        "start": "09:00",
+        "end": "11:00"
+      },
+      {
+        "id": "alternative",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ],
+    "content_priority": [
+      {
+        "id": "breaking_news",
+        "rank": 1
+      },
+      {
+        "id": "major_announcement",
+        "rank": 2
+      },
+      {
+        "id": "recent_release_or_trending_tool",
+        "rank": 3
+      },
+      {
+        "id": "educational_technical",
+        "rank": 4,
+        "note": "flexible"
+      },
+      {
+        "id": "evergreen",
+        "rank": 5
+      }
+    ],
+    "upcoming_windows": [
+      "2026-11-30T17:00:00+05:30",
+      "2026-12-01T09:00:00+05:30",
+      "2026-12-01T17:00:00+05:30",
+      "2026-12-02T09:00:00+05:30",
+      "2026-12-02T17:00:00+05:30",
+      "2026-12-03T09:00:00+05:30"
+    ]
+  },
+  "history": {
+    "check_status": "partial",
+    "sources": [
+      {
+        "source": "local_runs",
+        "status": "available",
+        "kinds": [
+          "discovered",
+          "selected"
+        ],
+        "runs_inspected": 0,
+        "files_inspected": [],
+        "records": 0,
+        "errors": [],
+        "limitations": [
+          "post-level content records (Steps 05-09) do not exist yet",
+          "a local selection does not prove the post was published"
+        ]
+      },
+      {
+        "source": "google_sheets",
+        "status": "unavailable",
+        "kinds": [
+          "scheduled",
+          "published"
+        ],
+        "runs_inspected": 0,
+        "files_inspected": [],
+        "records": 0,
+        "errors": [],
+        "limitations": [
+          "Google Sheets integration (Step 11) is not implemented: scheduled and published content history could not be checked"
+        ]
+      }
+    ],
+    "previous_selections_by_category": {}
+  },
+  "step03": {
+    "outcome": "success_with_warnings",
+    "input_topics": 23,
+    "rejected_events_not_input": 12
+  },  
+  "counts": {
+    "input_topics": 23,
+    "eligible_topics": 23,
+    "ineligible_topics": 0
+  }
+}

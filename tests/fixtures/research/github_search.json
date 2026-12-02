@@ -1,0 +1,7 @@
+{"total_count": 2, "items": [
+  {"full_name": "acme/agent-kit", "html_url": "https://github.com/acme/agent-kit", "description": "A toolkit for building MCP agents",
+   "created_at": "{{iso:-20}}", "pushed_at": "{{iso:-1}}", "stargazers_count": 850, "forks_count": 40, "language": "TypeScript",
+   "topics": ["mcp", "agents"], "license": {"spdx_id": "MIT"}},
+  {"full_name": "acme/no-desc", "html_url": "https://github.com/acme/no-desc", "description": null,
+   "created_at": "{{iso:-30}}", "pushed_at": null, "stargazers_count": 25, "forks_count": 1, "language": null, "topics": [], "license": null}
+]}

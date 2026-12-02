@@ -1,0 +1,76 @@
+# Step 08 — Asset generation. Claude writes one prompt per image from the Step 07 content and generates it through
+# the codex-imagegen plugin (the user's ChatGPT account via the Codex CLI; no API key, no browser). Images and PDF
+# pages are drawn only by the model: Pillow only packs them and appends the fixed creator footer below infographics
+# (see `footer`). A video is motion design: Claude writes a HyperFrames composition (see `video`) that animates
+# type, shapes, charts, approved logos and optional Codex-generated layers.
+# Values here are upper limits, never mandatory counts: generate only what the content needs.
+
+policy:
+  allow_paid_providers: false          # never call paid image/video/voice APIs; never fall back to another provider
+  approaches: [ai_generated, motion_graphics, no_media_required]
+
+limits:
+  max_images_per_post:                 # upper limits per publishing format; every page / scene is one image,
+    image: 5                           # and a user-requested variant adds one more
+    multi_image: 5
+    document: 20                       # carousel pages (LinkedIn documents rarely exceed 20)
+    video: 20                          # generated image layers in a video composition (often none)
+  max_render_iterations_per_asset: 4   # generate runs per post (corrections after review)
+
+generation:
+  tool: codex-imagegen                 # Claude Code plugin: the user's ChatGPT account through the Codex CLI
+  plugin_id: codex-imagegen@codex-imagegen
+  marketplace_url: https://github.com/Adamdesgns/codex-imagegen.git
+  script_glob: ~/.claude/plugins/cache/codex-imagegen/codex-imagegen/*/skills/codex-imagegen/scripts/imagegen.mjs
+  script_env: CODEX_IMAGEGEN_SCRIPT    # optional override: path to imagegen.mjs
+  timeout_seconds: 540                 # per image; a normal image takes 30-90 s
+  max_retries: 1                       # extra attempts after a timeout only; refusals and sign-in errors are not retried
+  min_prompt_chars: 300                # a complete prompt: format, audience, every fact with its exact wording, sources
+  min_side_pixels: 800                 # shorter side of a generated image
+  aspect_tolerance: 0.08               # relative difference allowed from the planned aspect ratio
+
+candidates:                            # every infographic is generated in several visual directions and compared
+  min_per_infographic: 3
+  # scored with the infographic review rubric in quality-assurance.yaml (infographic_review): a candidate is
+  # selectable only at the minimum score with no reject flag; the highest weighted score wins
+
+renderers:
+  ffmpeg:
+    binary: ffmpeg
+    ffprobe: ffprobe
+
+video:                                 # motion-designed video: Claude's HyperFrames composition (scripts/generation/assets/video.py)
+  engine: hyperframes
+  package: hyperframes@0.10.4          # pinned CLI, run through npx with telemetry and update checks off
+  quality: delivery
+  fps: 30
+  timeout_seconds: 1800
+  sizes: ["1080x1350", "1080x1080", "1920x1080", "1080x1920"]   # LinkedIn feed: 4:5 first
+  sfx_library: ~/.claude/skills/media-use/audio/assets/sfx      # bundled Pixabay-licensed sound effects, free
+  music_moods: [bright, confident, calm, tense]                 # local ffmpeg-synthesized bed
+  voice:                               # optional voiceover, decided per video (video-media): Kokoro, local and free
+    python: .venv-voice/bin/python     # the environment with kokoro-onnx (scripts/setup.py install makes it)
+    models: ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx
+  photos:                              # free web pictures a video may show (video-media downloads them)
+    max_per_video: 8
+    max_bytes: 15000000
+    max_side: 2160                     # longer side after resizing
+    timeout_seconds: 30
+  end_card:                            # closing LinkedIn-style profile card on every video (end_card.py)
+    seconds: 4
+    portrait: assets/branding/footer/parth-patil-portrait.png
+    brand_mark: assets/branding/footer/techsamrajya-mark.svg
+    brand_name: Tech Samrajya          # name, headline and profile URL come from config/creator-profile.yaml
+  duration_tolerance_seconds: 0.5
+  contact_sheet_columns: 4
+
+brand_logos:                           # authentic logos for news about a brand (scripts/generation/assets/brand_logos.py)
+  providers: [hunter, lndev, thesvg]   # free and keyless, tried in this order; no API key, no Logo.dev, no stand-ins
+  overlay_size: { default: 0.14, min: 0.06, max: 0.3 }   # logo width as a fraction of the image width
+
+footer:                                # the fixed creator footer appended below every infographic (never model-drawn)
+  apply_to_infographics: true          # every asset marked "infographic": true, in Step 08 and Step 09 corrections
+  light: assets/branding/footer/footer-light.png
+  dark: assets/branding/footer/footer-dark.png
+  sample_fraction: 0.06                # the image's bottom 6 % decides the tone
+  dark_below_luminance: 110            # mean luminance (0-255) below this uses the dark band

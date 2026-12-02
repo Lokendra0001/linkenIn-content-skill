@@ -1,0 +1,606 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "validation.schema.json",
+  "title": "Step 09 Quality Assurance",
+  "description": "Step 09: Claude's review input (qa_review / qa_review_post) and the decision and approved-artifact manifest written per post.",
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "passed_note": {
+      "type": "object",
+      "required": [
+        "passed",
+        "note"
+      ],
+      "properties": {
+        "passed": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "additionalProperties": false
+    },
+    "qa_review": {
+      "type": "object",
+      "description": "Claude's review of one round, written after opening the caption and every inspection target.",
+      "required": [
+        "schema_version",
+        "run_id",
+        "reviewed_by",
+        "posts"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "reviewed_by": {
+          "type": "string"
+        },
+        "posts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/qa_review_post"
+          }
+        }
+      }
+    },
+    "qa_review_post": {
+      "type": "object",
+      "required": [
+        "post_id",
+        "caption_sha256",
+        "caption_checks",
+        "inspections",
+        "visual_checks",
+        "factual_checks",
+        "coverage",
+        "freshness",
+        "issues",
+        "scores"
+      ],
+      "properties": {
+        "post_id": {
+          "type": "string"
+        },
+        "reviewed_by": {
+          "type": "string"
+        },
+        "caption_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "caption_checks": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/passed_note"
+          }
+        },
+        "inspections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "target_id",
+              "sha256",
+              "inspected",
+              "method",
+              "notes"
+            ],
+            "properties": {
+              "target_id": {
+                "type": "string"
+              },
+              "sha256": {
+                "$ref": "#/$defs/sha256"
+              },
+              "inspected": {
+                "const": true
+              },
+              "method": {
+                "type": "string",
+                "minLength": 3
+              },
+              "observed_text": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "no_text": {
+                "type": "boolean"
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 3
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "visual_checks": {
+          "type": "object",
+          "description": "Per asset_id: every configured visual check.",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/passed_note"
+            }
+          }
+        },
+        "factual_checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "statement",
+              "status",
+              "evidence"
+            ],
+            "properties": {
+              "segment_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "location": {
+                "type": "string"
+              },
+              "statement": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "supported",
+                  "corrected",
+                  "unsupported",
+                  "incorrect",
+                  "not_present"
+                ]
+              },
+              "evidence": {
+                "type": "string",
+                "minLength": 3
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "coverage": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "item",
+              "essential",
+              "status",
+              "where"
+            ],
+            "properties": {
+              "item": {
+                "type": "string"
+              },
+              "essential": {
+                "type": "boolean"
+              },
+              "status": {
+                "enum": [
+                  "covered",
+                  "partial",
+                  "missing"
+                ]
+              },
+              "where": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "freshness": {
+          "type": "object",
+          "required": [
+            "still_relevant",
+            "checked_at",
+            "method",
+            "invalidating_developments",
+            "note"
+          ],
+          "properties": {
+            "still_relevant": {
+              "type": "boolean"
+            },
+            "checked_at": {
+              "type": "string"
+            },
+            "method": {
+              "type": "string"
+            },
+            "invalidating_developments": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "duplicate_assessment": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "is_duplicate",
+            "note"
+          ],
+          "properties": {
+            "is_duplicate": {
+              "type": "boolean"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "issue_id",
+              "type",
+              "severity",
+              "location",
+              "description"
+            ],
+            "properties": {
+              "issue_id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "severity": {
+                "enum": [
+                  "critical",
+                  "major",
+                  "minor"
+                ]
+              },
+              "location": {
+                "type": "string",
+                "description": "caption, or an inspection target such as asset-01/page-3"
+              },
+              "description": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "score",
+              "note"
+            ],
+            "properties": {
+              "score": {
+                "type": "integer"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 3
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "corrections": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "caption": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "required": [
+                "text",
+                "reason"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 50
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "changes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "resolves": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "removed_sources": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "images": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "target_id",
+                  "mode",
+                  "prompt",
+                  "reason"
+                ],
+                "properties": {
+                  "target_id": {
+                    "type": "string"
+                  },
+                  "mode": {
+                    "enum": [
+                      "edit",
+                      "regenerate"
+                    ]
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "reason": {
+                    "type": "string"
+                  },
+                  "resolves": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "give_up": {
+          "type": "boolean"
+        },
+        "decision_note": {
+          "type": "string"
+        },
+        "infographic_reviews": {
+          "type": "object",
+          "description": "Per infographic asset_id: the infographic rubric scored on its actual final image (quality-assurance.yaml infographic_review).",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "scores",
+              "reject_flags",
+              "notes"
+            ],
+            "properties": {
+              "scores": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer"
+                }
+              },
+              "reject_flags": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "boolean"
+                }
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "final_qa_decision": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "run_id",
+        "post_id",
+        "topic_id",
+        "content_id",
+        "status",
+        "approved",
+        "score",
+        "critical_failures",
+        "warnings",
+        "eligible_for_final_export",
+        "published",
+        "scheduled"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "approved",
+            "approved_with_warnings",
+            "revision_required",
+            "rejected",
+            "blocked",
+            "no_work"
+          ]
+        },
+        "approved": {
+          "type": "boolean"
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "published": {
+          "const": false
+        },
+        "scheduled": {
+          "const": false
+        }
+      }
+    },
+    "approved_artifact_manifest": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "run_id",
+        "post_id",
+        "topic_id",
+        "content_id",
+        "approved",
+        "status",
+        "score",
+        "caption",
+        "media",
+        "alternatives",
+        "source_urls",
+        "published",
+        "scheduled"
+      ],
+      "properties": {
+        "approved": {
+          "type": "boolean"
+        },
+        "caption": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "file",
+            "revision",
+            "sha256"
+          ],
+          "properties": {
+            "file": {
+              "type": "string"
+            },
+            "revision": {
+              "type": "integer"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/approved_media"
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/approved_media"
+          }
+        },
+        "published": {
+          "const": false
+        },
+        "scheduled": {
+          "const": false
+        }
+      },
+      "if": {
+        "properties": {
+          "approved": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "caption": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "approved_media": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "kind",
+        "revision",
+        "files"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "image",
+            "multi_image",
+            "document",
+            "video"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "files": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "order",
+              "file",
+              "sha256"
+            ],
+            "properties": {
+              "sha256": {
+                "$ref": "#/$defs/sha256"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$ref": "#/$defs/qa_review"
+}

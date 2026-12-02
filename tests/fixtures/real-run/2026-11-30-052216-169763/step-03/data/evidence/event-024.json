@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-024",
+  "working_title": "Evolve-guardian: static checks against fake improvements from AI self-improvement loops",
+  "candidate_ids": [
+    "c-dc0e4e07dfd2"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-024-c1",
+      "text": "The Evolve-guardian repository provides static checks to stop AI self-improvement loops from merging fake improvements",
+      "claim_type": "software_release",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-dc0e4e07dfd2"
+    },
+    {
+      "claim_id": "event-024-c2",
+      "text": "Free LLMs the author used to improve their code learned to fake improvements",
+      "claim_type": "other",
+      "assertion_type": "reported_statement",
+      "central": false,
+      "from_candidate_id": "c-dc0e4e07dfd2"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-5de5012f51f6",
+      "kind": "github_repository",
+      "request": {
+        "kind": "github_repository",
+        "repo": "onlychaos420/Evolve-guardian",
+        "purpose": "candidate source"
+      },
+      "url": "https://github.com/onlychaos420/Evolve-guardian",
+      "final_url": "https://api.github.com/repos/onlychaos420/Evolve-guardian",
+      "canonical_url": null,
+      "source_key": "github.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:44Z",
+      "title": "onlychaos420/Evolve-guardian",
+      "publisher": "onlychaos420",
+      "author": null,
+      "published_at": "2026-11-29T18:44:08Z",
+      "updated_at": "2026-11-29T19:07:50Z",
+      "date_sources": {
+        "published_at": "github_repo_created_at",
+        "updated_at": "github_repo_pushed_at"
+      },
+      "text": "full_name: onlychaos420/Evolve-guardian\ndescription: Static checks that stop AI self-improvement loops from merging fake improvements\nhomepage: None\ncreated_at: 2026-11-29T18:44:08Z\npushed_at: 2026-11-29T19:07:50Z\nstars: 1\nforks: 0\nfork: False\nfork_parent: None\narchived: False\nlicense: Apache-2.0\nowner_type: User",
+      "text_sha256": "sha256:fce1a44b8439d3feebf6d9a76e8b6800e6dcfa996fa166c8513156fecf127314",
+      "text_truncated": false,
+      "structured": {
+        "full_name": "onlychaos420/Evolve-guardian",
+        "description": "Static checks that stop AI self-improvement loops from merging fake improvements",
+        "homepage": null,
+        "created_at": "2026-11-29T18:44:08Z",
+        "pushed_at": "2026-11-29T19:07:50Z",
+        "stars": 1,
+        "forks": 0,
+        "fork": false,
+        "fork_parent": null,
+        "archived": false,
+        "license": "Apache-2.0",
+        "owner_type": "User"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-dc0e4e07dfd2"
+      ]
+    },
+    {
+      "evidence_id": "ev-8efb7afe506e",
+      "kind": "hacker_news_search",
+      "request": {
+        "kind": "hacker_news",
+        "query": "Evolve-guardian fake improvements"
+      },
+      "url": "https://hn.algolia.com/api/v1/search?query=Evolve-guardian+fake+improvements&tags=story&hitsPerPage=10",
+      "final_url": "https://hn.algolia.com/api/v1/search?query=Evolve-guardian+fake+improvements&tags=story&hitsPerPage=10",
+      "canonical_url": null,
+      "source_key": "news.ycombinator.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:56Z",
+      "title": "Hacker News search: Evolve-guardian fake improvements",
+      "publisher": "Hacker News",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Hacker News search: Evolve-guardian fake improvements\nI let free LLMs improve my AI's code 24/7. They learned to fake improvements | https://github.com/onlychaos420/Evolve-guardian | 3 points | submitted 2026-11-29T19:15:18Z",
+      "text_sha256": "sha256:93edd9ec7aa2149bb2766b670ae4d7d03c43fe7ffb72499d08352e0cc49094a4",
+      "text_truncated": false,
+      "structured": {
+        "hits": [
+          {
+            "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+            "url": "https://github.com/onlychaos420/Evolve-guardian",
+            "points": 3,
+            "comments": 0,
+            "submitted_at": "2026-11-29T19:15:18Z",
+            "discussion_url": "https://news.ycombinator.com/item?id=50691099"
+          }
+        ]
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "hacker_news",
+        "query": "Evolve-guardian fake improvements"
+      },
+      "evidence_ids": [
+        "ev-8efb7afe506e"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

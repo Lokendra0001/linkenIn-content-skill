@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-026",
+  "working_title": "Peat: fork of Neon serverless Postgres on PostgreSQL 18/19",
+  "candidate_ids": [
+    "c-10a94d836d71"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-026-c1",
+      "text": "Peat is a fork of Neon's open-source serverless Postgres kept on the latest PostgreSQL with a Kubernetes operator",
+      "claim_type": "software_release",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-10a94d836d71"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-498636e395ce",
+      "kind": "hacker_news_search",
+      "request": {
+        "kind": "hacker_news",
+        "query": "Peat Neon serverless Postgres"
+      },
+      "url": "https://hn.algolia.com/api/v1/search?query=Peat+Neon+serverless+Postgres&tags=story&hitsPerPage=10",
+      "final_url": "https://hn.algolia.com/api/v1/search?query=Peat+Neon+serverless+Postgres&tags=story&hitsPerPage=10",
+      "canonical_url": null,
+      "source_key": "news.ycombinator.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:56Z",
+      "title": "Hacker News search: Peat Neon serverless Postgres",
+      "publisher": "Hacker News",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Hacker News search: Peat Neon serverless Postgres\nShow HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19 | https://github.com/Zabaca/peat | 91 points | submitted 2026-11-28T22:39:20Z",
+      "text_sha256": "sha256:7990b447fce58774e56a430dcddf532f9d20b8055d6bda6144087af612dbf552",
+      "text_truncated": false,
+      "structured": {
+        "hits": [
+          {
+            "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+            "url": "https://github.com/Zabaca/peat",
+            "points": 91,
+            "comments": 17,
+            "submitted_at": "2026-11-28T22:39:20Z",
+            "discussion_url": "https://news.ycombinator.com/item?id=50682897"
+          }
+        ]
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-9dbb856e700a",
+      "kind": "github_repository",
+      "request": {
+        "kind": "github_repository",
+        "repo": "Zabaca/peat",
+        "purpose": "candidate source"
+      },
+      "url": "https://github.com/Zabaca/peat",
+      "final_url": "https://api.github.com/repos/Zabaca/peat",
+      "canonical_url": null,
+      "source_key": "github.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:44Z",
+      "title": "Zabaca/peat",
+      "publisher": "Zabaca",
+      "author": null,
+      "published_at": "2026-11-18T07:39:37Z",
+      "updated_at": "2026-11-30T05:04:51Z",
+      "date_sources": {
+        "published_at": "github_repo_created_at",
+        "updated_at": "github_repo_pushed_at"
+      },
+      "text": "full_name: Zabaca/peat\ndescription: Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.\nhomepage: https://peat.zabaca.com\ncreated_at: 2026-11-18T07:39:37Z\npushed_at: 2026-11-30T05:04:51Z\nstars: 135\nforks: 5\nfork: False\nfork_parent: None\narchived: False\nlicense: Apache-2.0\nowner_type: Organization",
+      "text_sha256": "sha256:691197147ca77c6f1c611690f98b932ef3fb0dbee06db294ab8e9754649ce645",
+      "text_truncated": false,
+      "structured": {
+        "full_name": "Zabaca/peat",
+        "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+        "homepage": "https://peat.zabaca.com",
+        "created_at": "2026-11-18T07:39:37Z",
+        "pushed_at": "2026-11-30T05:04:51Z",
+        "stars": 135,
+        "forks": 5,
+        "fork": false,
+        "fork_parent": null,
+        "archived": false,
+        "license": "Apache-2.0",
+        "owner_type": "Organization"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-10a94d836d71"
+      ]
+    },
+    {
+      "evidence_id": "ev-e23ce4ac08c5",
+      "kind": "github_releases",
+      "request": {
+        "kind": "github_releases",
+        "repo": "Zabaca/peat"
+      },
+      "url": "https://github.com/Zabaca/peat/releases",
+      "final_url": "https://api.github.com/repos/Zabaca/peat/releases?per_page=10",
+      "canonical_url": null,
+      "source_key": "github.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:57Z",
+      "title": "Zabaca/peat releases",
+      "publisher": "Zabaca/peat",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Repository: Zabaca/peat\nLatest releases (newest first):\nrelease-2026-11-29.3 | release-2026-11-29.3 | published 2026-11-30T05:36:38Z | pre-release: false | stable\nrelease-2026-11-29.2 | release-2026-11-29.2 | published 2026-11-30T00:46:06Z | pre-release: false | stable\nrelease-2026-11-29.1 | release-2026-11-29.1 | published 2026-11-29T22:28:06Z | pre-release: false | stable\nrelease-2026-11-29 | release-2026-11-29 | published 2026-11-29T13:29:38Z | pre-release: false | stable\nrelease-2026-11-28.1 | release-2026-11-28.1 | published 2026-11-28T18:20:28Z | pre-release: false | stable\nrelease-2026-11-28 | release-2026-11-28 | published 2026-11-28T11:20:12Z | pre-release: false | stable",
+      "text_sha256": "sha256:b037543df2b42dfedf71feb80d477035cf6381461841357d228d5cfd439e02f6",
+      "text_truncated": false,
+      "structured": {
+        "repo": "Zabaca/peat",
+        "releases": [
+          {
+            "tag": "release-2026-11-29.3",
+            "name": "release-2026-11-29.3",
+            "published_at": "2026-11-30T05:36:38Z",
+            "prerelease": false,
+            "version_class": "stable"
+          },
+          {
+            "tag": "release-2026-11-29.2",
+            "name": "release-2026-11-29.2",
+            "published_at": "2026-11-30T00:46:06Z",
+            "prerelease": false,
+            "version_class": "stable"
+          },
+          {
+            "tag": "release-2026-11-29.1",
+            "name": "release-2026-11-29.1",
+            "published_at": "2026-11-29T22:28:06Z",
+            "prerelease": false,
+            "version_class": "stable"
+          },
+          {
+            "tag": "release-2026-11-29",
+            "name": "release-2026-11-29",
+            "published_at": "2026-11-29T13:29:38Z",
+            "prerelease": false,
+            "version_class": "stable"
+          },
+          {
+            "tag": "release-2026-11-28.1",
+            "name": "release-2026-11-28.1",
+            "published_at": "2026-11-28T18:20:28Z",
+            "prerelease": false,
+            "version_class": "stable"
+          },
+          {
+            "tag": "release-2026-11-28",
+            "name": "release-2026-11-28",
+            "published_at": "2026-11-28T11:20:12Z",
+            "prerelease": false,
+            "version_class": "stable"
+          }
+        ],
+        "latest_stable": "release-2026-11-29.3"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "hacker_news",
+        "query": "Peat Neon serverless Postgres"
+      },
+      "evidence_ids": [
+        "ev-498636e395ce"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "github_releases",
+        "repo": "Zabaca/peat"
+      },
+      "evidence_ids": [
+        "ev-e23ce4ac08c5"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

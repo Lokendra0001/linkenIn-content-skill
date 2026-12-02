@@ -1,0 +1,3062 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "verification.schema.json",
+  "title": "Step 03 — News Verification",
+  "description": "Root: verification_results.json (every event's outcome and every Step 02 candidate's disposition). $defs hold Claude's inputs (verification_plan, verification_decisions) and the other Step 03 outputs.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+    },
+    "step": {
+      "type": "string",
+      "const": "03"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "step02_results_sha256": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event_record"
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/candidate_disposition"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "step",
+    "generated_at",
+    "step02_results_sha256",
+    "events",
+    "candidates"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "planned_claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}-c\\d{1,2}$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 500
+        },
+        "claim_type": {
+          "type": "string",
+          "enum": [
+            "product_launch",
+            "software_release",
+            "model_release",
+            "feature_change",
+            "pricing_change",
+            "funding",
+            "valuation",
+            "acquisition",
+            "shutdown",
+            "partnership",
+            "research_finding",
+            "statement",
+            "policy_regulation",
+            "legal_investigation",
+            "financial_market",
+            "scheduled_event",
+            "other"
+          ]
+        },
+        "assertion_type": {
+          "type": "string",
+          "enum": [
+            "fact",
+            "reported_statement",
+            "company_claim",
+            "prediction",
+            "opinion",
+            "allegation",
+            "research_finding"
+          ]
+        },
+        "central": {
+          "type": "boolean"
+        },
+        "from_candidate_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^c-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "claim_type",
+        "assertion_type",
+        "central"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_request": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "url",
+            "google_news",
+            "hacker_news",
+            "github_release",
+            "github_releases",
+            "github_repository",
+            "arxiv"
+          ]
+        },
+        "url": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 200
+        },
+        "window_hours": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "repo": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "tag": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "arxiv_id": {
+          "type": "string",
+          "pattern": "^\\d{4}\\.\\d{4,5}(v\\d+)?$"
+        },
+        "purpose": {
+          "type": "string",
+          "maxLength": 300
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "url"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "url"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "google_news",
+                  "hacker_news"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "query"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "github_release"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "repo",
+              "tag"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "github_releases",
+                  "github_repository"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "repo"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "arxiv"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "arxiv_id"
+            ]
+          }
+        }
+      ]
+    },
+    "event_plan": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "working_title": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^c-[0-9a-f]{12}$"
+          },
+          "minItems": 1
+        },
+        "lead_candidate_id": {
+          "type": "string",
+          "pattern": "^c-[0-9a-f]{12}$"
+        },
+        "category": {
+          "type": "string"
+        },
+        "freshness_class": {
+          "type": "string"
+        },
+        "clustering_reason": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/planned_claim"
+          },
+          "minItems": 1
+        },
+        "evidence_requests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence_request"
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "working_title",
+        "candidate_ids",
+        "lead_candidate_id",
+        "category",
+        "freshness_class",
+        "claims",
+        "evidence_requests"
+      ],
+      "additionalProperties": false
+    },
+    "verification_plan": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "planner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "step02_results_sha256": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 10
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event_plan"
+          },
+          "minItems": 1
+        },
+        "url_hints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "candidate_id": {
+                "type": "string",
+                "pattern": "^c-[0-9a-f]{12}$"
+              },
+              "url": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string",
+                "maxLength": 300
+              }
+            },
+            "required": [
+              "candidate_id",
+              "url"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "effective_limits": {
+          "type": "object"
+        },
+        "validation_warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "planner",
+        "created_at",
+        "step02_results_sha256",
+        "rationale",
+        "events"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_document": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^ev-[0-9a-f]{12}$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "article",
+            "arxiv_paper",
+            "github_release",
+            "github_releases",
+            "github_repository",
+            "hacker_news_search",
+            "google_news_search"
+          ]
+        },
+        "request": {
+          "type": "object"
+        },
+        "url": {
+          "type": "string"
+        },
+        "final_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "canonical_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_key": {
+          "type": "string"
+        },
+        "fetch_status": {
+          "type": "string",
+          "enum": [
+            "success",
+            "partial",
+            "failed",
+            "access_restricted",
+            "disallowed_by_robots",
+            "blocked_challenge",
+            "unsupported_content",
+            "not_attempted"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "date_sources": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "text": {
+          "type": "string"
+        },
+        "text_sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_truncated": {
+          "type": "boolean"
+        },
+        "structured": {
+          "type": "object"
+        },
+        "attribution_snippets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^c-[0-9a-f]{12}$"
+          }
+        }
+      },
+      "required": [
+        "evidence_id",
+        "kind",
+        "request",
+        "url",
+        "final_url",
+        "canonical_url",
+        "source_key",
+        "fetch_status",
+        "notes",
+        "http_status",
+        "retrieved_at",
+        "title",
+        "publisher",
+        "author",
+        "published_at",
+        "updated_at",
+        "date_sources",
+        "text",
+        "text_sha256",
+        "text_truncated",
+        "structured",
+        "attribution_snippets",
+        "candidate_ids"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_file": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "working_title": {
+          "type": "string"
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^c-[0-9a-f]{12}$"
+          }
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/planned_claim"
+          }
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence_document"
+          }
+        },
+        "request_results": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "possible_shared_origins": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "event_id",
+        "working_title",
+        "candidate_ids",
+        "generated_at",
+        "claims",
+        "documents",
+        "request_results",
+        "possible_shared_origins"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_citation": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^ev-[0-9a-f]{12}$"
+        },
+        "stance": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "contradicts",
+            "context"
+          ]
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 1200
+        }
+      },
+      "required": [
+        "evidence_id",
+        "stance",
+        "excerpt"
+      ],
+      "additionalProperties": false
+    },
+    "claim_decision": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}-c\\d{1,2}$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 500
+        },
+        "claim_type": {
+          "type": "string",
+          "enum": [
+            "product_launch",
+            "software_release",
+            "model_release",
+            "feature_change",
+            "pricing_change",
+            "funding",
+            "valuation",
+            "acquisition",
+            "shutdown",
+            "partnership",
+            "research_finding",
+            "statement",
+            "policy_regulation",
+            "legal_investigation",
+            "financial_market",
+            "scheduled_event",
+            "other"
+          ]
+        },
+        "assertion_type": {
+          "type": "string",
+          "enum": [
+            "fact",
+            "reported_statement",
+            "company_claim",
+            "prediction",
+            "opinion",
+            "allegation",
+            "research_finding"
+          ]
+        },
+        "central": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partially_supported",
+            "contradicted",
+            "unverified"
+          ]
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1500
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence_citation"
+          }
+        },
+        "contradiction_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "claim_id",
+        "status",
+        "explanation",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "event_date": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_type": {
+          "type": "string",
+          "enum": [
+            "announcement",
+            "release",
+            "publication",
+            "submission",
+            "statement",
+            "event",
+            "scheduled",
+            "unknown"
+          ]
+        },
+        "evidence_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^ev-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "metadata",
+            "excerpt",
+            "none"
+          ]
+        },
+        "excerpt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "date_type",
+        "evidence_id",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "correction": {
+      "type": "object",
+      "properties": {
+        "field": {
+          "type": "string",
+          "enum": [
+            "headline",
+            "date",
+            "claim",
+            "context",
+            "product",
+            "statistic",
+            "status",
+            "attribution"
+          ]
+        },
+        "original": {
+          "type": "string",
+          "minLength": 1
+        },
+        "corrected": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 5
+        },
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^ev-[0-9a-f]{12}$"
+        }
+      },
+      "required": [
+        "field",
+        "original",
+        "corrected",
+        "reason",
+        "evidence_id"
+      ],
+      "additionalProperties": false
+    },
+    "event_decision": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "normalized_title": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300
+        },
+        "headline_accuracy": {
+          "type": "string",
+          "enum": [
+            "accurate",
+            "corrected",
+            "misleading",
+            "unsupported"
+          ]
+        },
+        "event_summary": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 2000
+        },
+        "category": {
+          "type": "string"
+        },
+        "original_event_date": {
+          "$ref": "#/$defs/event_date"
+        },
+        "primary_source_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^ev-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_origins": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "origin_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 3
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^ev-[0-9a-f]{12}$"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "origin_id",
+              "description",
+              "evidence_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim_decision"
+          },
+          "minItems": 1
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/correction"
+          }
+        },
+        "new_development": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "claim_id": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 5
+                }
+              },
+              "required": [
+                "claim_id",
+                "note"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "verified_with_corrections",
+            "partially_verified",
+            "unverified",
+            "contradicted",
+            "outdated"
+          ]
+        },
+        "verification_reason": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 2000
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "normalized_title",
+        "headline_accuracy",
+        "event_summary",
+        "category",
+        "original_event_date",
+        "primary_source_evidence_id",
+        "evidence_origins",
+        "claims",
+        "corrections",
+        "verification_status",
+        "verification_reason",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "source_assessment_decision": {
+      "type": "object",
+      "properties": {
+        "source_key": {
+          "type": "string",
+          "minLength": 3
+        },
+        "source_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tier": {
+          "type": "string",
+          "enum": [
+            "primary",
+            "credible_secondary",
+            "community",
+            "low_confidence"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 800
+        }
+      },
+      "required": [
+        "source_key",
+        "tier",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "verification_decisions": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "source_assessments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_assessment_decision"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event_decision"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "reviewer",
+        "source_assessments",
+        "events"
+      ],
+      "additionalProperties": false
+    },
+    "claim_record": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string"
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "text": {
+          "type": "string"
+        },
+        "claim_type": {
+          "type": "string",
+          "enum": [
+            "product_launch",
+            "software_release",
+            "model_release",
+            "feature_change",
+            "pricing_change",
+            "funding",
+            "valuation",
+            "acquisition",
+            "shutdown",
+            "partnership",
+            "research_finding",
+            "statement",
+            "policy_regulation",
+            "legal_investigation",
+            "financial_market",
+            "scheduled_event",
+            "other"
+          ]
+        },
+        "assertion_type": {
+          "type": "string",
+          "enum": [
+            "fact",
+            "reported_statement",
+            "company_claim",
+            "prediction",
+            "opinion",
+            "allegation",
+            "research_finding"
+          ]
+        },
+        "central": {
+          "type": "boolean"
+        },
+        "from_candidate_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^c-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partially_supported",
+            "contradicted",
+            "unverified",
+            "pending"
+          ]
+        },
+        "explanation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contradiction_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string",
+                "pattern": "^ev-[0-9a-f]{12}$"
+              },
+              "stance": {
+                "type": "string"
+              },
+              "excerpt": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "source_key": {
+                "type": "string"
+              },
+              "tier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "stance",
+              "excerpt",
+              "url",
+              "source_key",
+              "tier"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "claim_id",
+        "event_id",
+        "text",
+        "claim_type",
+        "assertion_type",
+        "central",
+        "from_candidate_id",
+        "status",
+        "explanation",
+        "contradiction_note",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "event_record": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "candidate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^c-[0-9a-f]{12}$"
+          },
+          "minItems": 1
+        },
+        "lead_candidate_id": {
+          "type": "string",
+          "pattern": "^c-[0-9a-f]{12}$"
+        },
+        "original_titles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "candidate_id": {
+                "type": "string",
+                "pattern": "^c-[0-9a-f]{12}$"
+              },
+              "title": {
+                "type": "string"
+              },
+              "source_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "candidate_id",
+              "title",
+              "source_name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "normalized_title": {
+          "type": "string"
+        },
+        "headline_accuracy": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "event_summary": {
+          "type": "string"
+        },
+        "original_event_date": {
+          "$ref": "#/$defs/event_date"
+        },
+        "publication_dates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "published_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              },
+              "basis": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source",
+              "url",
+              "published_at",
+              "basis"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "date_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "freshness_status": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "current",
+                "stale",
+                "evergreen",
+                "unknown"
+              ]
+            },
+            "freshness_class": {
+              "type": "string"
+            },
+            "age_hours_min": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "max_age_hours": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "reference": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "freshness_class",
+            "age_hours_min",
+            "max_age_hours",
+            "reference"
+          ],
+          "additionalProperties": false
+        },
+        "primary_source": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "evidence_id": {
+                  "type": "string",
+                  "pattern": "^ev-[0-9a-f]{12}$"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "source_key": {
+                  "type": "string"
+                },
+                "source_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "tier": {
+                  "type": "string",
+                  "enum": [
+                    "primary",
+                    "credible_secondary",
+                    "community",
+                    "low_confidence"
+                  ]
+                },
+                "origin_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "article",
+                    "arxiv_paper",
+                    "github_release",
+                    "github_releases",
+                    "github_repository",
+                    "hacker_news_search",
+                    "google_news_search"
+                  ]
+                }
+              },
+              "required": [
+                "evidence_id",
+                "url",
+                "source_key",
+                "source_name",
+                "tier",
+                "origin_id",
+                "kind"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "supporting_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string",
+                "pattern": "^ev-[0-9a-f]{12}$"
+              },
+              "url": {
+                "type": "string"
+              },
+              "source_key": {
+                "type": "string"
+              },
+              "source_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tier": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "credible_secondary",
+                  "community",
+                  "low_confidence"
+                ]
+              },
+              "origin_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "article",
+                  "arxiv_paper",
+                  "github_release",
+                  "github_releases",
+                  "github_repository",
+                  "hacker_news_search",
+                  "google_news_search"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "url",
+              "source_key",
+              "source_name",
+              "tier",
+              "origin_id",
+              "kind"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "independent_source_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "independent_credible_source_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "evidence_origins": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "source_credibility": {
+          "type": "object",
+          "properties": {
+            "best_supporting_tier": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "supporting_by_tier": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "best_supporting_tier",
+            "supporting_by_tier"
+          ],
+          "additionalProperties": false
+        },
+        "verified_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string",
+                "enum": [
+                  "product_launch",
+                  "software_release",
+                  "model_release",
+                  "feature_change",
+                  "pricing_change",
+                  "funding",
+                  "valuation",
+                  "acquisition",
+                  "shutdown",
+                  "partnership",
+                  "research_finding",
+                  "statement",
+                  "policy_regulation",
+                  "legal_investigation",
+                  "financial_market",
+                  "scheduled_event",
+                  "other"
+                ]
+              },
+              "assertion_type": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "reported_statement",
+                  "company_claim",
+                  "prediction",
+                  "opinion",
+                  "allegation",
+                  "research_finding"
+                ]
+              },
+              "central": {
+                "type": "boolean"
+              },
+              "from_candidate_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^c-[0-9a-f]{12}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "partially_supported",
+                  "contradicted",
+                  "unverified",
+                  "pending"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contradiction_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string",
+                      "pattern": "^ev-[0-9a-f]{12}$"
+                    },
+                    "stance": {
+                      "type": "string"
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "source_key": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "evidence_id",
+                    "stance",
+                    "excerpt",
+                    "url",
+                    "source_key",
+                    "tier"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "claim_id",
+              "event_id",
+              "text",
+              "claim_type",
+              "assertion_type",
+              "central",
+              "from_candidate_id",
+              "status",
+              "explanation",
+              "contradiction_note",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "partially_supported_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string",
+                "enum": [
+                  "product_launch",
+                  "software_release",
+                  "model_release",
+                  "feature_change",
+                  "pricing_change",
+                  "funding",
+                  "valuation",
+                  "acquisition",
+                  "shutdown",
+                  "partnership",
+                  "research_finding",
+                  "statement",
+                  "policy_regulation",
+                  "legal_investigation",
+                  "financial_market",
+                  "scheduled_event",
+                  "other"
+                ]
+              },
+              "assertion_type": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "reported_statement",
+                  "company_claim",
+                  "prediction",
+                  "opinion",
+                  "allegation",
+                  "research_finding"
+                ]
+              },
+              "central": {
+                "type": "boolean"
+              },
+              "from_candidate_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^c-[0-9a-f]{12}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "partially_supported",
+                  "contradicted",
+                  "unverified",
+                  "pending"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contradiction_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string",
+                      "pattern": "^ev-[0-9a-f]{12}$"
+                    },
+                    "stance": {
+                      "type": "string"
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "source_key": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "evidence_id",
+                    "stance",
+                    "excerpt",
+                    "url",
+                    "source_key",
+                    "tier"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "claim_id",
+              "event_id",
+              "text",
+              "claim_type",
+              "assertion_type",
+              "central",
+              "from_candidate_id",
+              "status",
+              "explanation",
+              "contradiction_note",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unverified_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string",
+                "enum": [
+                  "product_launch",
+                  "software_release",
+                  "model_release",
+                  "feature_change",
+                  "pricing_change",
+                  "funding",
+                  "valuation",
+                  "acquisition",
+                  "shutdown",
+                  "partnership",
+                  "research_finding",
+                  "statement",
+                  "policy_regulation",
+                  "legal_investigation",
+                  "financial_market",
+                  "scheduled_event",
+                  "other"
+                ]
+              },
+              "assertion_type": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "reported_statement",
+                  "company_claim",
+                  "prediction",
+                  "opinion",
+                  "allegation",
+                  "research_finding"
+                ]
+              },
+              "central": {
+                "type": "boolean"
+              },
+              "from_candidate_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^c-[0-9a-f]{12}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "partially_supported",
+                  "contradicted",
+                  "unverified",
+                  "pending"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contradiction_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string",
+                      "pattern": "^ev-[0-9a-f]{12}$"
+                    },
+                    "stance": {
+                      "type": "string"
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "source_key": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "evidence_id",
+                    "stance",
+                    "excerpt",
+                    "url",
+                    "source_key",
+                    "tier"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "claim_id",
+              "event_id",
+              "text",
+              "claim_type",
+              "assertion_type",
+              "central",
+              "from_candidate_id",
+              "status",
+              "explanation",
+              "contradiction_note",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "contradicted_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string",
+                "enum": [
+                  "product_launch",
+                  "software_release",
+                  "model_release",
+                  "feature_change",
+                  "pricing_change",
+                  "funding",
+                  "valuation",
+                  "acquisition",
+                  "shutdown",
+                  "partnership",
+                  "research_finding",
+                  "statement",
+                  "policy_regulation",
+                  "legal_investigation",
+                  "financial_market",
+                  "scheduled_event",
+                  "other"
+                ]
+              },
+              "assertion_type": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "reported_statement",
+                  "company_claim",
+                  "prediction",
+                  "opinion",
+                  "allegation",
+                  "research_finding"
+                ]
+              },
+              "central": {
+                "type": "boolean"
+              },
+              "from_candidate_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^c-[0-9a-f]{12}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "partially_supported",
+                  "contradicted",
+                  "unverified",
+                  "pending"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contradiction_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string",
+                      "pattern": "^ev-[0-9a-f]{12}$"
+                    },
+                    "stance": {
+                      "type": "string"
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "source_key": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "evidence_id",
+                    "stance",
+                    "excerpt",
+                    "url",
+                    "source_key",
+                    "tier"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "claim_id",
+              "event_id",
+              "text",
+              "claim_type",
+              "assertion_type",
+              "central",
+              "from_candidate_id",
+              "status",
+              "explanation",
+              "contradiction_note",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/correction"
+          }
+        },
+        "new_development": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "verified_with_corrections",
+            "partially_verified",
+            "unverified",
+            "contradicted",
+            "outdated"
+          ]
+        },
+        "verification_confidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "confidence_basis": {
+          "type": "string"
+        },
+        "verification_reason": {
+          "type": "string"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "eligible_for_topic_selection": {
+          "type": "boolean"
+        },
+        "evidence_file": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "event_id",
+        "candidate_ids",
+        "lead_candidate_id",
+        "original_titles",
+        "normalized_title",
+        "headline_accuracy",
+        "category",
+        "event_summary",
+        "original_event_date",
+        "publication_dates",
+        "date_notes",
+        "freshness_status",
+        "primary_source",
+        "supporting_sources",
+        "independent_source_count",
+        "independent_credible_source_count",
+        "evidence_origins",
+        "source_credibility",
+        "verified_claims",
+        "partially_supported_claims",
+        "unverified_claims",
+        "contradicted_claims",
+        "corrections",
+        "new_development",
+        "verification_status",
+        "verification_confidence",
+        "confidence_basis",
+        "verification_reason",
+        "limitations",
+        "verified_at",
+        "eligible_for_topic_selection",
+        "evidence_file"
+      ],
+      "additionalProperties": false
+    },
+    "candidate_disposition": {
+      "type": "object",
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "pattern": "^c-[0-9a-f]{12}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^event-\\d{3}$"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "lead",
+            "duplicate"
+          ]
+        },
+        "disposition": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "verified_with_corrections",
+            "partially_verified",
+            "unverified",
+            "contradicted",
+            "outdated",
+            "duplicate"
+          ]
+        },
+        "event_verification_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "verified_with_corrections",
+            "partially_verified",
+            "unverified",
+            "contradicted",
+            "outdated"
+          ]
+        },
+        "discovery_url": {
+          "type": "string"
+        },
+        "resolved_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolution_status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "title",
+        "source_name",
+        "event_id",
+        "role",
+        "disposition",
+        "event_verification_status",
+        "discovery_url",
+        "resolved_url",
+        "resolution_status"
+      ],
+      "additionalProperties": false
+    },
+    "resolution_attempt": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "matched",
+            "no_match",
+            "skipped",
+            "error",
+            "disallowed_by_robots",
+            "rejected"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "detail": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "method",
+        "status",
+        "url",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "resolved_url": {
+      "type": "object",
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "pattern": "^c-[0-9a-f]{12}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discovery_url": {
+          "type": "string"
+        },
+        "original_url_initial": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolved_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "canonical_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "final_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolution_status": {
+          "type": "string",
+          "enum": [
+            "original_available",
+            "resolved",
+            "resolved_unconfirmed_domain",
+            "unresolved"
+          ]
+        },
+        "resolution_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_title_match": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "attempts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/resolution_attempt"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "candidate_id",
+        "title",
+        "source_name",
+        "publisher_url",
+        "discovery_url",
+        "original_url_initial",
+        "resolved_url",
+        "canonical_url",
+        "final_url",
+        "resolution_status",
+        "resolution_method",
+        "page_title_match",
+        "attempts",
+        "errors"
+      ],
+      "additionalProperties": false
+    },
+    "resolved_urls": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/resolved_url"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "updated_at",
+        "candidates"
+      ],
+      "additionalProperties": false
+    },
+    "extracted_claims": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "stage": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "decided"
+          ]
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string",
+                "enum": [
+                  "product_launch",
+                  "software_release",
+                  "model_release",
+                  "feature_change",
+                  "pricing_change",
+                  "funding",
+                  "valuation",
+                  "acquisition",
+                  "shutdown",
+                  "partnership",
+                  "research_finding",
+                  "statement",
+                  "policy_regulation",
+                  "legal_investigation",
+                  "financial_market",
+                  "scheduled_event",
+                  "other"
+                ]
+              },
+              "assertion_type": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "reported_statement",
+                  "company_claim",
+                  "prediction",
+                  "opinion",
+                  "allegation",
+                  "research_finding"
+                ]
+              },
+              "central": {
+                "type": "boolean"
+              },
+              "from_candidate_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^c-[0-9a-f]{12}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "partially_supported",
+                  "contradicted",
+                  "unverified",
+                  "pending"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "contradiction_note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "evidence_id": {
+                      "type": "string",
+                      "pattern": "^ev-[0-9a-f]{12}$"
+                    },
+                    "stance": {
+                      "type": "string"
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "source_key": {
+                      "type": "string"
+                    },
+                    "tier": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "evidence_id",
+                    "stance",
+                    "excerpt",
+                    "url",
+                    "source_key",
+                    "tier"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "claim_id",
+              "event_id",
+              "text",
+              "claim_type",
+              "assertion_type",
+              "central",
+              "from_candidate_id",
+              "status",
+              "explanation",
+              "contradiction_note",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "stage",
+        "generated_at",
+        "claims"
+      ],
+      "additionalProperties": false
+    },
+    "source_assessments": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_key": {
+                "type": "string"
+              },
+              "source_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tier": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "credible_secondary",
+                  "community",
+                  "low_confidence"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "assessed_by": {
+                "type": "string"
+              },
+              "signals": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "source_key",
+              "source_name",
+              "tier",
+              "rationale",
+              "assessed_by",
+              "signals"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "assessments"
+      ],
+      "additionalProperties": false
+    },
+    "event_clusters": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "clusters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event_id": {
+                "type": "string",
+                "pattern": "^event-\\d{3}$"
+              },
+              "normalized_title": {
+                "type": "string"
+              },
+              "lead_candidate_id": {
+                "type": "string",
+                "pattern": "^c-[0-9a-f]{12}$"
+              },
+              "members": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "candidate_id": {
+                      "type": "string",
+                      "pattern": "^c-[0-9a-f]{12}$"
+                    },
+                    "role": {
+                      "type": "string",
+                      "enum": [
+                        "lead",
+                        "duplicate"
+                      ]
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "source_name": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "discovery_provider": {
+                      "type": "string"
+                    },
+                    "discovery_url": {
+                      "type": "string"
+                    },
+                    "resolved_url": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "also_discovered_via": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  },
+                  "required": [
+                    "candidate_id",
+                    "role",
+                    "title",
+                    "source_name",
+                    "discovery_provider",
+                    "discovery_url",
+                    "resolved_url",
+                    "also_discovered_via"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "clustering_reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_origins": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "possible_shared_origins": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            },
+            "required": [
+              "event_id",
+              "normalized_title",
+              "lead_candidate_id",
+              "members",
+              "clustering_reason",
+              "evidence_origins",
+              "possible_shared_origins"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "clusters"
+      ],
+      "additionalProperties": false
+    },
+    "verified_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event_record"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "rejected_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event_record"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "verification_report": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "step": {
+          "type": "string",
+          "const": "03"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_verified_topics",
+            "blocked",
+            "failed"
+          ]
+        },
+        "input_file": {
+          "type": "string"
+        },
+        "phases": {
+          "type": "object"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "finished_at": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "claims": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "events_by_status": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "url_resolution": {
+          "type": "object"
+        },
+        "requests": {
+          "type": "object"
+        },
+        "provider_failures": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "rate_limits": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "external_verification_api_charges": {
+          "type": "object",
+          "properties": {
+            "estimated_usd": {
+              "type": "number",
+              "minimum": 0
+            },
+            "paid_providers_used": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "estimated_usd",
+            "paid_providers_used",
+            "note"
+          ],
+          "additionalProperties": false
+        },
+        "config_fingerprint": {
+          "type": "object",
+          "properties": {
+            "step02": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "current": {
+              "type": "string"
+            },
+            "changed_since_step02": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "step02",
+            "current",
+            "changed_since_step02"
+          ],
+          "additionalProperties": false
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "step",
+        "outcome",
+        "input_file",
+        "phases",
+        "started_at",
+        "finished_at",
+        "duration_seconds",
+        "counts",
+        "claims",
+        "events_by_status",
+        "url_resolution",
+        "requests",
+        "provider_failures",
+        "rate_limits",
+        "external_verification_api_charges",
+        "config_fingerprint",
+        "warnings",
+        "errors"
+      ],
+      "additionalProperties": false
+    },
+    "validation_report": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+        },
+        "stage": {
+          "type": "string"
+        },
+        "validated_at": {
+          "type": "string"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_verified_topics",
+            "blocked",
+            "failed"
+          ]
+        },
+        "passed": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "passed": {
+                "type": "boolean"
+              },
+              "detail": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "passed",
+              "detail"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "stage",
+        "validated_at",
+        "outcome",
+        "passed",
+        "checks"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,120 @@
+# Creator profile — who the content is for and how the creator must be represented.
+# Authoritative for: identity, verified expertise, niche, category weights, audience,
+# positioning, brand objectives and authenticity rules.
+# Used by: Steps 01, 04, 05, 07, 09
+version: 1
+
+creator:
+  name: Parth Patil
+  linkedin_url: https://www.linkedin.com/in/parthpatilofficial/
+  headline: Technology Entrepreneur · Full-Stack Developer   # shown on the video end card
+  professional_identity:
+    - Technology Entrepreneur
+    - Startup Founder
+    - Full-Stack Developer
+    - Software Product Engineer
+  # Company names only. Specific roles, products, clients or results for each company
+  # have not been supplied and must not be stated.
+  companies:
+    - Tech Samrajya
+    - Physiofy
+  experience_years: "3+"
+
+# Supplied, verified expertise. Only these may be presented as the creator's skills.
+verified_expertise:
+  - React.js
+  - Next.js
+  - Node.js
+  - React Native
+  - Flutter
+  - Web development
+  - Mobile development
+  - Software product engineering
+
+primary_niche: Technology Entrepreneurship, Software Product Engineering and AI Innovation
+
+# Flexible distribution targets across the publishing queue, not daily quotas.
+# Highly relevant, significant developments may override these targets.
+# Weights must total 100.
+content_categories:
+  - id: web_mobile_development
+    name: Web and Mobile Development
+    weight: 25
+  - id: ai_automation
+    name: Artificial Intelligence and Automation
+    weight: 25
+  - id: saas_product_engineering
+    name: SaaS and Product Engineering
+    weight: 20
+  - id: tech_news_innovation
+    name: Technology News and Innovation
+    weight: 15
+  - id: entrepreneurship_business
+    name: Entrepreneurship and Business
+    weight: 15
+
+# Topics to research and write about. These are content interests, NOT verified
+# expertise — never present them as skills or experience the creator has.
+research_interests:
+  - Artificial intelligence
+  - Large language models
+  - AI agents and agentic workflows
+  - AI coding tools
+  - Business automation
+  - MCP and AI integrations
+  - Web development
+  - Mobile application development
+  - Software engineering
+  - SaaS development
+  - Product engineering
+  - Open-source technologies
+  - Developer tools
+  - Cloud computing and DevOps
+  - Startup technologies
+  - Digital transformation
+  - Technology entrepreneurship
+  - Software architecture
+  - Emerging technology trends
+  - Digital healthcare technology (only when professionally relevant)
+
+target_audience:
+  - Startup founders
+  - Entrepreneurs
+  - Business owners
+  - CTOs and technical leaders
+  - Technology decision-makers
+  - Software developers
+  - Product managers
+  - Potential software development clients
+  - Technology professionals
+
+brand_positioning: >-
+  A hands-on technology founder who understands software development, product
+  engineering, artificial intelligence, automation and technology-driven business
+  innovation. Content reflects both technical understanding and business relevance.
+
+brand_objectives:
+  - Build founder authority
+  - Grow a recognizable personal brand
+  - Attract potential clients
+  - Generate business opportunities
+  - Build professional relationships
+  - Share valuable technology insights
+  - Increase brand awareness
+  - Establish credibility within the technology industry
+
+authenticity:
+  never_fabricate:
+    - Personal experiences
+    - Founder stories
+    - Client projects
+    - Company achievements
+    - Business revenue
+    - Product performance
+    - Personal opinions not supplied by the creator
+    - Testimonials or case studies
+  present_interests_as_expertise: false
+  # The only permitted sources for first-person experiences and opinions.
+  # Empty until the creator supplies them.
+  creator_supplied_experiences: []
+  creator_supplied_opinions: []

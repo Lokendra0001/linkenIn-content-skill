@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "step": "04",
+  "outcome": "success_with_warnings",
+  "input_file": "step-03/verified_topics.json",
+  "started_at": "2026-11-30T06:41:38Z",
+  "finished_at": "2026-11-30T06:46:15Z",
+  "duration_seconds": 277.9,
+  "phases": {
+    "prepare": {
+      "started_at": "2026-11-30T06:41:38Z",
+      "finished_at": "2026-11-30T06:41:38Z",
+      "duration_seconds": 0.1
+    },
+    "finalize": {
+      "started_at": "2026-11-30T06:46:14Z",
+      "finished_at": "2026-11-30T06:46:15Z",
+      "duration_seconds": 1.3
+    }
+  },
+  "counts": {
+    "input_topics": 23,
+    "eligible_topics": 23,
+    "evaluated_topics": 23,
+    "ineligible_topics": 0,
+    "topics_meeting_minimum_score": 5,
+    "selected_topics": 3,
+    "reserve_topics": 14,
+    "rejected_topics": 6,
+    "duplicates_detected": 0,
+    "history_matches": 0,
+    "brand_risk_exclusions": 1,
+    "step03_rejected_events_not_input": 12
+  },
+  "dispositions": {
+    "selected": 3,
+    "reserve": 14,
+    "rejected_low_score": 5,
+    "rejected_duplicate": 0,
+    "rejected_brand_risk": 1,
+    "rejected_insufficient_value": 0,
+    "rejected_stale": 0,
+    "ineligible": 0
+  },
+  "score_distribution": {
+    "by_band": {
+      "high_priority": 1,
+      "suitable": 4,
+      "reserve": 12,
+      "reject": 6
+    },
+    "scores": [
+      86,
+      82,
+      79,
+      78,
+      77,
+      73,
+      69,
+      69,
+      68,
+      68,
+      68,
+      65,
+      64,
+      64,
+      63,
+      61,
+      61,
+      56,
+      54,
+      54,
+      52,
+      51,
+      51
+    ],
+    "highest": 86,
+    "lowest": 51,
+    "average": 65.8,
+    "median": 65
+  },
+  "minimum_selection_score": 75,
+  "max_posts_per_run": 3,
+  "selected_category_distribution": {
+    "content_category": {
+      "ai_automation": 2,
+      "entrepreneurship_business": 1
+    },
+    "content_mix": {
+      "business_founder_insights": 1,
+      "educational_technical": 2
+    }
+  },
+  "selected": [
+    {
+      "post_id": "post-001",
+      "event_id": "event-012",
+      "title": "Rocket.new shutting down: building ends 5 Dec, platform closes 31 Dec 2026",
+      "total_score": 86,
+      "rank": 1,
+      "priority_band": "high_priority"
+    },
+    {
+      "post_id": "post-002",
+      "event_id": "event-019",
+      "title": "n8n guide: fault tolerance for reliable AI workflows",
+      "total_score": 82,
+      "rank": 2,
+      "priority_band": "suitable"
+    },
+    {
+      "post_id": "post-003",
+      "event_id": "event-035",
+      "title": "The Cost of Failure: retained error history lowers LLM agent success (arXiv preprint)",
+      "total_score": 78,
+      "rank": 4,
+      "priority_band": "suitable"
+    }
+  ],
+  "history": {
+    "check_status": "partial",
+    "sources": [
+      {
+        "source": "local_runs",
+        "status": "available",
+        "kinds": [
+          "discovered",
+          "selected"
+        ],
+        "runs_inspected": 0,
+        "files_inspected": [],
+        "records": 0,
+        "errors": [],
+        "limitations": [
+          "post-level content records (Steps 05-09) do not exist yet",
+          "a local selection does not prove the post was published"
+        ]
+      },
+      {
+        "source": "google_sheets",
+        "status": "unavailable",
+        "kinds": [
+          "scheduled",
+          "published"
+        ],
+        "runs_inspected": 0,
+        "files_inspected": [],
+        "records": 0,
+        "errors": [],
+        "limitations": [
+          "Google Sheets integration (Step 11) is not implemented: scheduled and published content history could not be checked"
+        ]
+      }
+    ],
+    "limitations": [
+      "post-level content records (Steps 05-09) do not exist yet",
+      "a local selection does not prove the post was published",
+      "Google Sheets integration (Step 11) is not implemented: scheduled and published content history could not be checked"
+    ]
+  },
+  "selection_reasoning": "Five topics met the 75-point minimum: Rocket.new shutdown 86, n8n fault-tolerance guide 82, n8n deterministic-pipelines guide 79, Cost of Failure preprint 78, Next.js 16.5 RC 77. The limit is three. Selected Rocket.new (time-bound founder lesson, must publish before the 5 Dec cut-off), the n8n fault-tolerance guide (evergreen AI-automation education) and the Cost of Failure preprint (a concrete agent-design finding). This gives one business, one AI-automation and one AI-agents topic. The second n8n guide was skipped despite ranking fourth because it repeats the selected n8n reliability theme. Next.js 16.5 is better covered when the stable release ships. Political and scandal stories (Trump, Hassett, Huang) were rejected for low value or brand risk, whatever their engagement potential.",
+  "external_api_charges": {
+    "estimated_usd": 0.0,
+    "paid_providers_used": [],
+    "note": "Step 04 makes no network requests; Claude execution costs are not included."
+  },
+  "config_fingerprint": {
+    "prepare": "sha256:d74c6f0bc113723a017df4bdf2f67a1242d909b84e4b52684f5490fa7573f262",
+    "finalize": "sha256:d74c6f0bc113723a017df4bdf2f67a1242d909b84e4b52684f5490fa7573f262",
+    "changed_since_prepare": false
+  },
+  "warnings": [
+    "content history check is partial: post-level content records (Steps 05-09) do not exist yet; Google Sheets integration (Step 11) is not implemented: scheduled and published content history could not be checked"
+  ],
+  "errors": []
+}

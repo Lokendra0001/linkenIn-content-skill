@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-004",
+  "working_title": "Google announces Ask AdMob, AdMob agent skills and an AdMob MCP server",
+  "candidate_ids": [
+    "c-1ae6fd8728ae"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-004-c1",
+      "text": "Google announced Ask AdMob, AdMob agent skills and an AdMob MCP server",
+      "claim_type": "product_launch",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-1ae6fd8728ae"
+    },
+    {
+      "claim_id": "event-004-c2",
+      "text": "AdMob agent skills can be installed now while the MCP server is in early testing",
+      "claim_type": "product_launch",
+      "assertion_type": "fact",
+      "central": false,
+      "from_candidate_id": "c-1ae6fd8728ae"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-4d5c10bed993",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://developers.google.com/admob/ios/agent-skills"
+      },
+      "url": "https://developers.google.com/admob/ios/agent-skills",
+      "final_url": "https://developers.google.com/admob/ios/agent-skills",
+      "canonical_url": "https://developers.google.com/admob/ios/agent-skills",
+      "source_key": "developers.google.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:59Z",
+      "title": "Use agent skills",
+      "publisher": "Google for Developers",
+      "author": null,
+      "published_at": "2026-11-26T00:00:00Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "trafilatura_heuristic"
+      },
+      "text": "Use agent skills\nA guide on Google Mobile Ads agent skills, which help AI assistants understand best practices and execute tasks.\nAgent skills for Google Mobile Ads SDK are portable, self-contained modules of Google Mobile Ads SDK knowledge, instructions, and workflows. These skills are designed to help AI assistants understand Google Mobile Ads SDK and run complex tasks with higher accuracy. For all available agent skills, see the ads folder in the GitHub repository. This page covers installing and updating agent skills. Install the agent skills Agent skills for Google Mobile Ads SDK work with AI assistants that support skills, including Antigravity, Claude Code, Codex, and Cursor. To install agent skills for Google Mobile Ads SDK, run the following command: npx skills add google/skills/skills/ads Agent skills for Google Mobile Ads SDK begin with google-mobile-ads. Update the agent skills To make sure AI assistant has the latest Google Mobile Ads SDK features and recommendations, update your agent skills. The following example updates all agent skills for Google Mobile Ads SDK: npx skills update --all View available skills You can use agent skills for Google Mobile Ads SDK by prompting your preferred AI assistant. The following table describes all available skills and sample prompts: | Skill | Description | Sample prompt | |---|---|---| | google-mobile-ads-get-started | Assists with adding the GMA Next-Gen SDK to your app for the first time, setting the application ID, and initializing Google Mobile Ads SDK. | Help me initialize the Google Mobile Ads SDK | | google-mobile-ads-banner | Assists with implementing banner ads, such as large anchored adaptive banners and inline adaptive banners. | Add a banner ad to my app | | google-mobile-ads-interstitial | Assists with implementing full-screen interstitial ads and showing the ads at natural transition points in your app. | Add an interstitial ad to my app | | google-mobile-ads-rewarded | Assists with implementing rewarded ads, showing the ads, and handling user reward callbacks. | Implement a rewarded ad | | google-mobile-ads-android-migrate-to-next-gen | Assists with migrating an existing Android app from Google Mobile Ads SDK (Legacy) to GMA Next-Gen SDK. | Migrate my app to GMA Next-Gen SDK | | google-mobile-ads-validate | Assists with validating a project's Google Mobile Ads SDK integration, conducting pre-launch audits, and checking against common implementation errors. | Validate my Google Mobile Ads SDK integration |",
+      "text_sha256": "sha256:a83761289f015f1d8301842c0b6f548717d61f828db3565cfcda538423efc3ba",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-ad7b49e69751",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob"
+      },
+      "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+      "final_url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+      "canonical_url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+      "source_key": "thenextweb.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:59Z",
+      "title": "Google’s AdMob lets AI agents like Claude Code set up app ads",
+      "publisher": "TNW | Apps",
+      "author": "Ana Maria Constantin",
+      "published_at": "2026-11-16T18:47:54Z",
+      "updated_at": "2026-11-16T18:47:54Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Google’s AdMob lets AI agents like Claude Code set up app ads\nGoogle's new AdMob tools let coding agents such as Claude Code, Codex and Cursor add ads to apps. A Gemini assistant, Ask AdMob, is still in testing.\nGoogle has released AdMob agent skills that let AI coding agents, including Claude Code, Codex and Cursor, add and check ad code in mobile apps. A Gemini-built assistant, Ask AdMob, and an MCP server that lets agents manage AdMob accounts are still in testing, with more agent tools planned for 2027. Google is adding AI tools to AdMob, its service for showing ads inside mobile apps, the company announced on Monday. The one available now lets developers hand ad setup to AI coding agents, including rival tools such as Claude Code, Codex and Cursor. The rest is still in testing. The new “agent skills” are ready-made instructions that teach an AI agent how to work with Google’s ad code. Developers can ask it to add banner or full-screen ads, move to Google’s newest ads toolkit, or check an app for setup errors before launch. Google says this replaces clicking through dashboards and copying ad IDs by hand. Google is also building an MCP server, a link that would let agents read AdMob account data, create ad slots and change settings. It is in early testing and should reach more developers early next year. Developers will have to approve changes before they go live. The second tool, Ask AdMob, is a chat assistant built with Gemini that sits inside a developer’s AdMob account. Google says it will flag setup problems, suggest ad networks that could earn more, and catch typos in pricing settings. Developers can also set brand safety rules in plain language instead of keeping block lists. Testing of Ask AdMob starts over the next few months. Google plans features that act on a user’s behalf later in 2027, but says every suggestion will still need approval. Supporting outside agents fits a wider industry shift. In August, OpenAI and four rivals agreed on one standard for agent skills and MCP servers. IronSource’s founders, who sold their app ad company for $4.4B, are betting AI agents will replace ad buyers altogether. For Google, keeping app makers on its ad network matters, as Meta is set to overtake it as the world’s biggest ad company this year. Get the TNW newsletter Get the most important tech news in your inbox each week.",
+      "text_sha256": "sha256:4e197cfe853dc93c07628a58222c5c1b170a0d2eb0fb6c480eb8d34d1b2fd73c",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-f24463b94c59",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/"
+      },
+      "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+      "final_url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+      "canonical_url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+      "source_key": "blog.google",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:58Z",
+      "title": "New Google AdMob AI tools help app creators build, fix, and grow faster",
+      "publisher": "Google",
+      "author": "Naomi Ben-Ayoun",
+      "published_at": "2026-11-16T00:00:00Z",
+      "updated_at": "2026-11-16T17:00:01Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "New Google AdMob AI tools help app creators build, fix, and grow faster\nGoogle AdMob AI tools help app developers fix setups and automate monetization. Use Ask AdMob and agent skills to grow your business. Get the details.\nNew Google AdMob AI tools help app creators build, fix, and grow faster Building a successful mobile app means balancing a great user experience with ads monetization. But manually managing ad setups, fixing integration errors, and auditing brand safety pulls your team’s focus away from building. To help you simplify operations and accelerate your productivity, we’re introducing new AI tools for AdMob, Ask AdMob, agent skills and an MCP server. These new tools, built with Google AI, can help you earn more revenue and build your app business faster. Fine-tune your monetization with Ask AdMob Ask AdMob, a conversational agent built with Gemini, will live directly in your AdMob account. Trained on AdMob monetization best practices, it can help fix issues, find revenue opportunities, and protect your brand safety like an AdMob product expert. Here are a few examples of what Ask AdMob can do for you. Find and fix setup issues, skipping the manual guesswork: The troubleshooting hub will help you spot setup anomalies and SDK integration issues. Ask AdMob has visibility into how ads are loading in your app so it can highlight recommendations to resolve issues impacting your revenue. Identify new revenue opportunities: Ask AdMob uses peer benchmarks to recommend high-value SDK bidders with predicted revenue uplifts to add to your setup and help optimize your mediation groups. For example, Ask AdMob will automatically check your third-party network configuration to catch costly typos and floor price discrepancies before they impact your yield. - Create effective brand safety rules with natural language: Instead of manually managing blocklists, you can configure custom brand safety rules using simple, natural-language prompts in your AdMob UI. We’ll begin testing these capabilities over the next few months and continue evolving Ask AdMob with more advanced features to take action on your behalf later next year. As always, you remain in control, reviewing and approving every recommendation before it’s applied. Manage ad setups directly with your AI agent Previously, setting up ad placements meant clicking through web dashboards, copying and pasting ad unit IDs, and managing ad configuration files outside your codebase. With AdMob agent skills and an upcoming MCP server, we’re giving you the tools to enable your preferred AI agent to build, edit, and validate ad code for your app. AdMob agent skills give your AI agent pre-built, tested playbooks to implement coding tasks like, migrating to the Google Mobile Ads Next-Gen SDK, validating your SDK implementation, and implementing new ad formats in your app. Find these skills and more on our developer site. While agent skills can help you implement tasks today, we’re also working on an AdMob MCP server to connect your developer environments directly with AdMob. Soon your AI agent will be able to read account data, write new ad units, and manage mediation settings. All you have to do is review and approve the updates before you push them to production. This is in early testing and will be expanding to more developers early next year. Prepare your business for a more agentic 2027 Throughout 2027, we’ll introduce a much broader and more advanced wave of AI tools for app developers — expanding both in-product and AI agent capabilities. These tools will handle more of the routine operational workload so you can focus on what matters most: your product, your users, and your business.",
+      "text_sha256": "sha256:07b180fc8fbebf41e192eafcb29d5b3ac9f53997a423efb37e7863710bccdb70",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/"
+      },
+      "evidence_ids": [
+        "ev-f24463b94c59"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob"
+      },
+      "evidence_ids": [
+        "ev-ad7b49e69751"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://developers.google.com/admob/ios/agent-skills"
+      },
+      "evidence_ids": [
+        "ev-4d5c10bed993"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

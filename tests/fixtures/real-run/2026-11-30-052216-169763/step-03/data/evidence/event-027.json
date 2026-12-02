@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-027",
+  "working_title": "Npflared: serverless npm registry on Cloudflare",
+  "candidate_ids": [
+    "c-152a66ba122a"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-027-c1",
+      "text": "Npflared is an open-source npm registry fully hostable on Cloudflare",
+      "claim_type": "software_release",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-152a66ba122a"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-3b0a57d579c9",
+      "kind": "github_releases",
+      "request": {
+        "kind": "github_releases",
+        "repo": "Thomascogez/npflared"
+      },
+      "url": "https://github.com/Thomascogez/npflared/releases",
+      "final_url": "https://api.github.com/repos/Thomascogez/npflared/releases?per_page=10",
+      "canonical_url": null,
+      "source_key": "github.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:57Z",
+      "title": "Thomascogez/npflared releases",
+      "publisher": "Thomascogez/npflared",
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "Repository: Thomascogez/npflared\nLatest releases (newest first):",
+      "text_sha256": "sha256:44124a50af6ffaa5c1e44b7b7a4febc03dc71aeb4d0a1ed1f2a730159eda595b",
+      "text_truncated": false,
+      "structured": {
+        "repo": "Thomascogez/npflared",
+        "releases": [],
+        "latest_stable": null
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-e28910811182",
+      "kind": "github_repository",
+      "request": {
+        "kind": "github_repository",
+        "repo": "Thomascogez/npflared",
+        "purpose": "candidate source"
+      },
+      "url": "https://github.com/Thomascogez/npflared",
+      "final_url": "https://api.github.com/repos/Thomascogez/npflared",
+      "canonical_url": null,
+      "source_key": "github.com",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:01:44Z",
+      "title": "Thomascogez/npflared",
+      "publisher": "Thomascogez",
+      "author": null,
+      "published_at": "2024-12-06T20:07:41Z",
+      "updated_at": "2026-11-29T12:35:54Z",
+      "date_sources": {
+        "published_at": "github_repo_created_at",
+        "updated_at": "github_repo_pushed_at"
+      },
+      "text": "full_name: Thomascogez/npflared\ndescription: Open source npm registry fully hostable on Cloudflare 🔥\nhomepage: https://npflared.thomas-cogez.fr/\ncreated_at: 2024-12-06T20:07:41Z\npushed_at: 2026-11-29T12:35:54Z\nstars: 101\nforks: 13\nfork: False\nfork_parent: None\narchived: False\nlicense: MIT\nowner_type: User",
+      "text_sha256": "sha256:2fe43c128ba394f3a172858c342ecc39fd8eb46c0f510bc92abf2aae24f14ddc",
+      "text_truncated": false,
+      "structured": {
+        "full_name": "Thomascogez/npflared",
+        "description": "Open source npm registry fully hostable on Cloudflare 🔥",
+        "homepage": "https://npflared.thomas-cogez.fr/",
+        "created_at": "2024-12-06T20:07:41Z",
+        "pushed_at": "2026-11-29T12:35:54Z",
+        "stars": 101,
+        "forks": 13,
+        "fork": false,
+        "fork_parent": null,
+        "archived": false,
+        "license": "MIT",
+        "owner_type": "User"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-152a66ba122a"
+      ]
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "github_releases",
+        "repo": "Thomascogez/npflared"
+      },
+      "evidence_ids": [
+        "ev-3b0a57d579c9"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

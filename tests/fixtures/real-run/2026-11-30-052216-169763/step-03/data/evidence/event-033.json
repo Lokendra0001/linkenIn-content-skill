@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-033",
+  "working_title": "Kernel-layer runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+  "candidate_ids": [
+    "c-8485bbc3d0b1"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-033-c1",
+      "text": "The preprint proposes defending LLM agents against indirect prompt injection at the kernel layer, below the execution boundary",
+      "claim_type": "research_finding",
+      "assertion_type": "research_finding",
+      "central": true,
+      "from_candidate_id": "c-8485bbc3d0b1"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-aab1472406b7",
+      "kind": "arxiv_paper",
+      "request": {
+        "kind": "arxiv",
+        "purpose": "candidate source",
+        "arxiv_id": "2611.37071,2611.36530,2611.36134,2611.35727"
+      },
+      "url": "https://arxiv.org/abs/2611.36530",
+      "final_url": "https://export.arxiv.org/api/query?id_list=2611.37071%2C2611.36530%2C2611.36134%2C2611.35727&max_results=4",
+      "canonical_url": null,
+      "source_key": "arxiv.org",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:03:01Z",
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "publisher": "arXiv",
+      "author": "Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng Yao, Peng Gao",
+      "published_at": "2026-11-26T18:34:15Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "arxiv_v1_submitted"
+      },
+      "text": "Title: Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection\nAuthors: Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng Yao, Peng Gao\nSubmitted (v1): 2026-11-26T18:34:15Z\nLatest version: 2026-11-26T18:34:15Z\narXiv ID: 2611.36530v1\nComment: 18 pages, 6 figures, 7 tables\nJournal reference: none\nPeer review status: preprint (no journal reference on arXiv)\nAbstract: Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents to indirect prompt injection (IPI): adversaries embed malicious instructions in retrieved content, requiring no access to the user or the model. Existing defenses operate at the model or application layer, above the execution boundary where injected instructions are actually carried out, leaving no enforcement point between the compromised agent and the host. We present Argus, a runtime defense for LLM agents that operates at the kernel layer using eBPF, and attaches to an existing agent process at deployment time without source code changes. Argus anchors enforcement to the session intent captured and correlates it against syscall-level behavior via a data-provenance correlation engine. Prior enforcement approaches terminate the agent session on detection and discard the user's task entirely. Argus instead introduces a contain-and-continue mechanism that isolates and terminates only the offending subprocess, then returns structured feedback that lets the agent autonomously replan and safely complete the intended task, escalating to full session termination only if a bounded per-session retry budget is exhausted. We introduce ORBIT, a benchmark that evaluates OS-level defenses with live agents, real shell execution, and kernel-level syscall ground truth, spanning nine attack suites over 126 attack and 43 benign runs. Our evaluations across frontier models show that Argus consistently reduces attack success rate with a mean blocking DSR of 74.1% while preserving agent utility on benign tasks, establishing kernel-layer enforcement as a practical and model-agnostic defense primitive for deployed agents. (Abridged)",
+      "text_sha256": "sha256:b09b824051e36ab3b12d0d5f205907c636bb7d909f7ac22cc4797ae9c587d203",
+      "text_truncated": false,
+      "structured": {
+        "arxiv_id": "2611.36530",
+        "version": "1",
+        "authors": [
+          "Aravinda Kashyap",
+          "Basavesh Ammanaghatta Shivakumar",
+          "Danfeng Yao",
+          "Peng Gao"
+        ],
+        "comment": "18 pages, 6 figures, 7 tables",
+        "journal_ref": null,
+        "peer_review": "preprint (no journal reference on arXiv)",
+        "primary_category": "cs.CR"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-8485bbc3d0b1"
+      ]
+    }
+  ],
+  "request_results": [],
+  "possible_shared_origins": []
+}

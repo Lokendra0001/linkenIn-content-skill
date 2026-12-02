@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:41:38Z",
+  "step": "04",
+  "prepared_at": "2026-11-30T06:41:38Z",
+  "selection_config_fingerprint": "sha256:d74c6f0bc113723a017df4bdf2f67a1242d909b84e4b52684f5490fa7573f262",
+  "previous_step_files": {
+    "step-02/raw_results/github.json": "sha256:8bc8c95be27e6ab3246a6bc3dda4a742384726777c98c64d95f73ea112ab4d2a",
+    "step-02/raw_results/google_news.json": "sha256:232303204795bf247f8682c64cb31ca90e2a5180bf85060fbdff29a857522762",
+    "step-02/raw_results/hacker_news.json": "sha256:d7cab78b11c766175f4efac2e3877a6190c6da980df8b5e66af61751f943eb50",
+    "step-02/raw_results/official_feeds.json": "sha256:9f9561c48cc89539f0b841ebab55713801e6f810a6605d485b4c46b63589cd9b",
+    "step-02/raw_results/research_publications.json": "sha256:a0969b8091c07783afc2e53d7e82cf93550aadfba193016503419d91cb9c9246",
+    "step-02/raw_results/web_search.json": "sha256:d38c8add612834742c1616f8f19dab3fac389b60463b3bd29804d79abbb8b7ba",
+    "step-02/research_plan.json": "sha256:5cd78c2e6100de4f54c2d437b874f86939c061a5a24bd954d96d711c742bfaf3",
+    "step-02/research_report.json": "sha256:68160fbc2caad46e6018e3443e1978b3280132855ac6b3c8675ebb6618f5ba98",
+    "step-02/research_results.json": "sha256:b3f292b39cef60431d8e4620c7ffa1dbdd59d461ab892c1b26422580f3aeb4bb",
+    "step-02/validation_report.json": "sha256:8e8fa9aa153be2ef5ff9b5f07833da89ac4c5259aad06e9df64a0860c477fe2c",
+    "step-03/event_clusters.json": "sha256:82441624b738773d560f8057046a8d54d98ce3aaf25a5620d06ecdccb24bfa03",
+    "step-03/evidence/event-001.json": "sha256:0d0249384d36b224bfb97f4e61250635191f6ddcc3b37c10a3531db92f3dd02b",
+    "step-03/evidence/event-002.json": "sha256:168e9c265f36898ba291d0be2be83976db50eaf820f8446a796dc7899334a1ea",
+    "step-03/evidence/event-003.json": "sha256:0a53442209edc892549f9761962f9b9a4d2e487751d98e8b2d09b76366b2eebb",
+    "step-03/evidence/event-004.json": "sha256:e105ed015bdd5482ce221bc23f9da146b8146f7aefcf16136d68d55857eaa304",
+    "step-03/evidence/event-005.json": "sha256:cdbc9dbbc84163bfdde5ecb889c99251dc1311b3831d65b81d8e393fe1baad6d",
+    "step-03/evidence/event-006.json": "sha256:9c661100578160dd6c81629c583bb4aca320055167dcdf1af12797fb8f6f4df8",
+    "step-03/evidence/event-007.json": "sha256:dadb51be5c191fc9a997628f9175f1c30ae8c403649cb7b5cc925ff58e958c8e",
+    "step-03/evidence/event-008.json": "sha256:e36e3ab7c766eaf058917e58928c47c4fa8e2e46f9895f7c8a1e09768cc269ab",
+    "step-03/evidence/event-009.json": "sha256:74a69b27a966ac1b878eb627b674f1e90a0bc55eae40eee0ad735266fdc819d5",
+    "step-03/evidence/event-010.json": "sha256:dea203dc2bf7afe2daa0ddd33489944d34b2631eb335c28c0d490465a6ec2bb5",
+    "step-03/evidence/event-011.json": "sha256:2819870a70b19f0449f4d37458efb69c48d4567e15d72d3bd7741aa3e6bb46eb",
+    "step-03/evidence/event-012.json": "sha256:c361ee923b35f497de5ac1818852f8e897f9977af4a7917ccaf2c1e1323367ee",
+    "step-03/evidence/event-013.json": "sha256:0eec5959cde2a4d14aa91a89b5c69576eedfb08e2d5c641edd5560d9b5d67753",
+    "step-03/evidence/event-014.json": "sha256:351cc06db79e787439b8bfa30247b328fb8ed6ad860b72a130dff1e64b12168e",
+    "step-03/evidence/event-015.json": "sha256:a1e22fe412d1502c81fa0db2bf36e3ae31b36eae79e1debde6d5bcc2ead9f7a8",
+    "step-03/evidence/event-016.json": "sha256:6dfbe5e51f0f54e041d7b77fee4b2f197c2447c59b1183e8c31f642ac0cc2774",
+    "step-03/evidence/event-017.json": "sha256:6b870da2c09734b4b11086c5fbc5bafb254a158e99a6ce164e2c919f0458a7ba",
+    "step-03/evidence/event-018.json": "sha256:faddae55cb7983a46a596c504e9bca2656c85550213a30563ab3459e3d59259c",
+    "step-03/evidence/event-019.json": "sha256:936ac79b66ad7933e75d7b12b7cd135928d3a0ec00846f38f03868c48453ce50",
+    "step-03/evidence/event-020.json": "sha256:980a439852b4fb219bb55b0af10c31b84d1e6deda927da72bb0ad5cb947e3498",
+    "step-03/evidence/event-021.json": "sha256:3f85d71f6ba89d8898dde0b69e171d3f0663e7141e5f58dfb727e7ee6bf1c018",
+    "step-03/evidence/event-022.json": "sha256:5f1e444e0fb5ac09d76752be2cdfb3fd54697673adb8975d3ed4ddd17daa79d5",
+    "step-03/evidence/event-023.json": "sha256:5b3d9a905a92143ad4e5924d2668726be9b1a0499f14cdca80eb3e05751510bf",
+    "step-03/evidence/event-024.json": "sha256:c3e2dcffbd3fe5ca497e37581a4e82b78fc9f6165faebe8f2000f32cd5012333",
+    "step-03/evidence/event-025.json": "sha256:a44899d923ddc083dc849b3780cf972fe5cac8ef38fa73348905c33c6d805ba6",
+    "step-03/evidence/event-026.json": "sha256:1c9a9abd068ec85b24a532712e877bd20d892622f98ac3d1da384f8f8603bb6a",
+    "step-03/evidence/event-027.json": "sha256:6b878b85ae277c2f7959b7b4e8af9664b8b042077abd541c46fa1937b3f11e42",
+    "step-03/evidence/event-028.json": "sha256:dd910141168c6675444a8a39451458053f4c237b7231982189c3ff7cc882fdd1",
+    "step-03/evidence/event-029.json": "sha256:bc6f39c84c73d674dd73df841c2c35c7a3580acda58a7abe172fa84cc6360bab",
+    "step-03/evidence/event-030.json": "sha256:0ebc30a0c379238a69b4852e0cc7d7028aad7a4f62db4da0da0c27eb4d6b844a",
+    "step-03/evidence/event-031.json": "sha256:31ed6a85eb0418bee740199627c173f3838edde441c7520dcd03afaa0418680d",
+    "step-03/evidence/event-032.json": "sha256:72e8a83fba08405d6e002b80671e8c30bfc64ce4ea8399f9cbc3c14fb956dae2",
+    "step-03/evidence/event-033.json": "sha256:c5872d0e83aeaf8bddb911e413dfa7fa1da7bdd9070eaf5922bc57570c3d9b02",
+    "step-03/evidence/event-034.json": "sha256:7855756557d5ee8a61b5847247a416503cd573fa3cabc938c5dec75cf928a80e",
+    "step-03/evidence/event-035.json": "sha256:b6c1c4cd3b734cdfe9f42e4948fbd1b2bc93882cde48f9d7ea5c2e086f7fd2d5",
+    "step-03/evidence_store.json": "sha256:c8b4b962d7ec40b0e5990b64b7c8afe898b94bb7608786a9cbd73488126fa34f",
+    "step-03/execution.log": "sha256:4ffd5b0e81f6f966924366e1f54cfc13e7948673619e2c795af459ba0a795934",
+    "step-03/execution_state.json": "sha256:958940756d02cbf3cc9602181944bfc94244f0a30c6b43da542c15d65f8b3df9",
+    "step-03/extracted_claims.json": "sha256:5a1b074a657711d6700a4806a7b63158298c4d9ade40460b2536cdb9e3caba8c",
+    "step-03/history/finalize-20261130061524/event_clusters.json": "sha256:93f03d63c8dbc9e387a4d6242cfe939eec81cd2dfa3094ce3ce59418f50fa7f0",
+    "step-03/history/finalize-20261130061524/extracted_claims.json": "sha256:8dee35689399da141368e2a28594bab4977e9dab46664e7233cfe05f0782e26e",
+    "step-03/history/finalize-20261130061524/rejected_topics.json": "sha256:1f2af36eddf9468fec37dcc48e7923ce3ec03464e95b5cdf084b46bfbd0bb744",
+    "step-03/history/finalize-20261130061524/source_assessments.json": "sha256:973d461ea4821002bf1e93c6935e55fb664764eeb67085b8320551b53a3e5e65",
+    "step-03/history/finalize-20261130061524/validation_report.json": "sha256:994bbbd99946185da4d5bd472a9020391375e27aba65eaa1895e8fff6474b05a",
+    "step-03/history/finalize-20261130061524/verification_report.json": "sha256:af9a78149fa6a493185f53e4b12cffc0f14e905e0b3e9f131b6ddcc04a69a733",
+    "step-03/history/finalize-20261130061524/verification_results.json": "sha256:dd27836d312db234e4bbc6e22940411b43440cf69e910de26900ffdf55fd4c43",
+    "step-03/history/finalize-20261130061524/verified_topics.json": "sha256:f8ae822192ffaf07166d19486b2ae64d19a21615a4c7ad8b88f4037a9d3fbb52",
+    "step-03/rejected_topics.json": "sha256:8cd9603c910b318f7abe279b9812721a3ea4ca7b3a6a66f3a8e380fbb002a0e5",
+    "step-03/resolved_urls.json": "sha256:65c11ed35e432fc409f6ac2902f744c0a3990c4fedf00c86edf8797be24553f3",
+    "step-03/source_assessments.json": "sha256:6956ccbd8eb9875009cf4ee21831df65ef45ddb98e03903f386bc4f79e45f341",
+    "step-03/validation_report.json": "sha256:424593945d570bb09b870082452ff676c4f79fe52bbba3b1568424b3ed22f041",
+    "step-03/verification_context.json": "sha256:38a9e1ecd1564deb85e15def7b2ec0f4316f05beed97eb1a5290c174af1bd685",
+    "step-03/verification_plan.json": "sha256:8bccf86c99b7e7d7c9f6c0d098201c835e26e029e9629626fcebf1916dffcc9a",
+    "step-03/verification_report.json": "sha256:4178283f5e3144e0ba9b2f8ac899ef68fbdd8e097f714ea184907cf3515b22bf",
+    "step-03/verification_results.json": "sha256:dc192bf39ab9bb88d18c8043c6f3c22c2e2450b09c9b6c7b1dbbab250a8a3ce2",
+    "step-03/verified_topics.json": "sha256:215e649c63364666068a2c01382f72ff25fd556fe55f80f4e9ed428cd3e582ea"
+  },
+  "input_ids": [
+    "event-001",
+    "event-002",
+    "event-009",
+    "event-010",
+    "event-011",
+    "event-012",
+    "event-014",
+    "event-015",
+    "event-019",
+    "event-020",
+    "event-022",
+    "event-023",
+    "event-024",
+    "event-025",
+    "event-026",
+    "event-028",
+    "event-029",
+    "event-030",
+    "event-031",
+    "event-032",
+    "event-033",
+    "event-034",
+    "event-035"
+  ],
+  "eligibility": {
+    "event-001": {
+      "event_id": "event-001",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 25.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ]
+    },
+    "event-002": {
+      "event_id": "event-002",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 30.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ]
+    },
+    "event-009": {
+      "event_id": "event-009",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 8.2,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "contains a prediction"
+      ]
+    },
+    "event-010": {
+      "event_id": "event-010",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 13.2,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "policy, regulation or political matter"
+      ]
+    },
+    "event-011": {
+      "event_id": "event-011",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 33.6,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "contains an allegation",
+        "legal or investigative matter"
+      ]
+    },
+    "event-012": {
+      "event_id": "event-012",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 30.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "review_flags": [
+        "contains an allegation"
+      ]
+    },
+    "event-014": {
+      "event_id": "event-014",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 72.7,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-015": {
+      "event_id": "event-015",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 45.7,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "contains a prediction"
+      ]
+    },
+    "event-019": {
+      "event_id": "event-019",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 62.0,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-020": {
+      "event_id": "event-020",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 62.1,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-022": {
+      "event_id": "event-022",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 6.7,
+        "max_age_hours": null,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "review_flags": []
+    },
+    "event-023": {
+      "event_id": "event-023",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 0.0,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "review_flags": []
+    },
+    "event-024": {
+      "event_id": "event-024",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 12.0,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "Step 03 corrected the original reporting"
+      ]
+    },
+    "event-025": {
+      "event_id": "event-025",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 6.7,
+        "max_age_hours": null,
+        "reference": "original_event_date (date only; counted from end of day)"
+      },
+      "review_flags": []
+    },
+    "event-026": {
+      "event_id": "event-026",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 32.0,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-028": {
+      "event_id": "event-028",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "evergreen",
+        "age_hours_min": 7998.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-029": {
+      "event_id": "event-029",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 113.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "review_flags": [
+        "contains an opinion"
+      ]
+    },
+    "event-030": {
+      "event_id": "event-030",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "evergreen",
+        "freshness_class": "educational",
+        "age_hours_min": 14.7,
+        "max_age_hours": null,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-031": {
+      "event_id": "event-031",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "recent_news",
+        "age_hours_min": 38.5,
+        "max_age_hours": 72.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-032": {
+      "event_id": "event-032",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 70.1,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-033": {
+      "event_id": "event-033",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 84.1,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-034": {
+      "event_id": "event-034",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 88.5,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    },
+    "event-035": {
+      "event_id": "event-035",
+      "eligibility_status": "eligible",
+      "reasons": [],
+      "freshness_now": {
+        "status": "current",
+        "freshness_class": "trending_technology",
+        "age_hours_min": 94.5,
+        "max_age_hours": 168.0,
+        "reference": "original_event_date"
+      },
+      "review_flags": []
+    }
+  },
+  "history": {
+    "event-001": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-002": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-009": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-010": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-011": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-012": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-014": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-015": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-019": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-020": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-022": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-023": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-024": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-025": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-026": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-028": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-029": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-030": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-031": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-032": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-033": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-034": {
+      "signal": "none",
+      "matches": []
+    },
+    "event-035": {
+      "signal": "none",
+      "matches": []
+    }
+  },
+  "history_check_status": "partial",
+  "history_coverage": [
+    {
+      "source": "local_runs",
+      "status": "available",
+      "kinds": [
+        "discovered",
+        "selected"
+      ],
+      "runs_inspected": 0,
+      "files_inspected": [],
+      "records": 0,
+      "errors": [],
+      "limitations": [
+        "post-level content records (Steps 05-09) do not exist yet",
+        "a local selection does not prove the post was published"
+      ]
+    },
+    {
+      "source": "google_sheets",
+      "status": "unavailable",
+      "kinds": [
+        "scheduled",
+        "published"
+      ],
+      "runs_inspected": 0,
+      "files_inspected": [],
+      "records": 0,
+      "errors": [],
+      "limitations": [
+        "Google Sheets integration (Step 11) is not implemented: scheduled and published content history could not be checked"
+      ]
+    }
+  ],
+  "step03_rejected_events": 12,
+  "phases": {
+    "prepare": {
+      "started_at": "2026-11-30T06:41:38Z",
+      "finished_at": "2026-11-30T06:41:38Z",
+      "duration_seconds": 0.1
+    },
+    "finalize": {
+      "started_at": "2026-11-30T06:46:14Z",
+      "finished_at": "2026-11-30T06:46:15Z",
+      "duration_seconds": 1.3
+    }
+  }
+}

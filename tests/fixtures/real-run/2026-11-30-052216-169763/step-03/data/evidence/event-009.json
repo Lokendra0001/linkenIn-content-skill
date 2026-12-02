@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-009",
+  "working_title": "Trump says Nvidia will unveil two new chips that make Blackwell obsolete",
+  "candidate_ids": [
+    "c-adbfc97189ce"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-009-c1",
+      "text": "Trump said Nvidia will soon unveil two new AI chips",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-adbfc97189ce"
+    },
+    {
+      "claim_id": "event-009-c2",
+      "text": "Trump said the new chips would make Blackwell obsolete",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-adbfc97189ce"
+    },
+    {
+      "claim_id": "event-009-c3",
+      "text": "Nvidia will release two new chips that make Blackwell obsolete",
+      "claim_type": "product_launch",
+      "assertion_type": "prediction",
+      "central": false,
+      "from_candidate_id": "c-adbfc97189ce"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-ba831602df6b",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+      },
+      "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html",
+      "final_url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html",
+      "canonical_url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html",
+      "source_key": "business-standard.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:03Z",
+      "title": "Without Jensen, it wouldn't be the same company: Trump praises Nvidia CEO",
+      "publisher": "Business Standard",
+      "author": "ANI",
+      "published_at": "2026-11-30T02:33:00Z",
+      "updated_at": "2026-11-30T02:34:04Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Without Jensen, it wouldn't be the same company: Trump praises Nvidia CEO\nTrump praised Huang's contribution to Nvidia, saying the company's upcoming chips would surpass Blackwell technology, while ruling out China getting access to its advanced AI processors\nWithout Jensen, it wouldn't be the same company: Trump praises Nvidia CEO Trump praised Huang's contribution to Nvidia, saying the company's upcoming chips would surpass Blackwell technology, while ruling out China getting access to its advanced AI processors Listen to This Article US President Donald Trump has praised Nvidia CEO Jensen Huang, comparing his importance to the company to that of legendary baseball player Babe Ruth for the New York Yankees, while ruling out China getting access to Nvidia's advanced Blackwell chips. Speaking to reporters on his return to White House on Sunday (local time), Trump called Huang a \"brilliant guy\" and said his contribution to Nvidia was comparable to the impact Babe Ruth had on the Yankees. \"He's a brilliant guy. It's like taking Babe Ruth off the Yankees. How would the Yankees have done? They won all those World Series -- without Babe Ruth? We want Babe Ruth on our side,\" Trump said. Highlighting Nvidia's technological advancements, Trump said Huang had two new chips in the pipeline that would surpass the company's existing Blackwell technology. \"Without Jensen, it wouldn't be the same company. Jensen has new chips coming out that I don't believe anybody else could even produce--chips that are far more advanced than even Blackwell, which we should protect and which we want to protect. But he has new ones coming out--I understand two new ones fairly soon--that will make Blackwell obsolete,\" he said. Also Read \"We're 10 years ahead of anybody because of that chip, and now he has two more coming out. He's the greatest ever in that business, and we want to protect our geniuses,\" Trump added. Stressing the importance of protecting American technological talent, Trump said, \"I want everybody to be concerned... But at the same time, we have to protect people that come up with these unbelievable ideas. I know him as an individual, and he loves our country. That's all I can tell you. He loves our country.\" When asked whether China should have access to Nvidia's Blackwell products, Trump responded, \"No, they shouldn't have. No, not to Blackwell.\" The remarks come ahead of Huang's scheduled testimony before the US Senate Banking Committee on December 3, where he is expected to face questions about his alleged relationship with a suspected Chinese spy and US export controls on advanced artificial intelligence (AI) chips. According to CBS News, Huang is also scheduled to hold a closed-door transcribed interview with lawmakers from three House committees on Capitol Hill on Tuesday, December 1, two days ahead of his public Senate testimony on December 3. Trump had previously defended his decision to facilitate Huang's return to Nvidia's leadership after he stepped down on November 12 and was reinstated by the company's board on November 23. Responding to questions about Huang's return and potential national security concerns, Trump had said, \"Without him, I just don't know. Everybody's replaceable, I guess, but I just thought, I saw what was happening with the company, what was happening with the stock, and I think it's a great thing that he's going back.\" He had also dismissed concerns about Huang posing a security threat, saying, \"Based on information and belief. I think he's absolutely fine.\" When pressed to specify the information supporting his assessment, Trump had responded, \"The information I have, which is a lot of information.\" Trump had further praised Huang's leadership, saying, \"He's a good man. He's going to do a great job. He's going to do a better job the second time than even in the first, if that's possible.\" The scrutiny surrounding Huang comes amid concerns within the US intelligence community over potential counterintelligence risks involving Alice Huang, who was previously associated with Jensen Huang and has reportedly had contact with a Chinese Ministry of State Security (MSS) officer. (Only the headline and picture of this report may have been reworked by the Business Standard staff; the rest of the content is auto-generated from a syndicated feed.) More From This Section Don't miss the most important news and views of the day. Get them on our Telegram channel First Published: Nov 30 2026 | 8:03 AM IST",
+      "text_sha256": "sha256:a5f1b10cd6cb7d84ea87d165dddb486f552079060d97e0f4711d06e4f7884626",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "According to CBS News, Huang is also scheduled to hold a closed-door transcribed interview with lawmakers from three House committees on Capitol Hill on Tuesday, December 1, two days ahead of his public Senate testimony on December 3."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-be266ba48447",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make"
+      },
+      "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+      "final_url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+      "canonical_url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+      "source_key": "en.sedaily.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Trump Says Nvidia to Unveil Two Chips That Will Make Blackwell Obsolete",
+      "publisher": "Seoul Economic Daily",
+      "author": "Washington - Lee Tae-Gyu (Correspondent)",
+      "published_at": "2026-11-29T22:27:45Z",
+      "updated_at": "2026-11-29T22:27:45Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Trump Says Nvidia to Unveil Two Chips That Will Make Blackwell Obsolete\nTrump said Nvidia CEO Jensen Huang will soon release two AI chips advanced enough to make Blackwell obsolete, calling him a genius to protect.\nU.S. President Donald Trump said Nvidia Chief Executive Jensen Huang will soon unveil new artificial intelligence chips. Speaking to reporters after arriving in Washington, D.C., on Nov. 29 local time, Trump said, \"Jensen is going to come out with a new chip that's far more advanced than Blackwell (the most cutting-edge AI chip), that nobody else will be able to produce,\" adding, \"Two new products so good they'll make Blackwell obsolete are coming out soon.\" Trump said, \"In every respect, without Jensen this company (Nvidia) wouldn't be what it is today,\" stressing, \"He's the greatest person ever in the industry, and we want to protect our genius.\" Referring to Republicans and others voicing concerns about Nvidia, Trump said, \"But at the same time, we have to protect the people who come up with these unbelievable ideas.\" On the congressional hearings involving Huang this week, he said, \"The hearing will be interesting,\" but added, \"He's a brilliant guy. It's like taking Babe Ruth off the New York Yankees. We want Babe Ruth on our side.\" Trump's remarks were read as signaling that Huang, as the most outstanding figure in AI, should be protected so the U.S. can maintain its lead in the field. Huang is scheduled to testify on Dec. 1 at a closed-door joint session of the House Intelligence Committee, Foreign Affairs Committee and the Select Committee on the Chinese Communist Party. He will also appear at a public hearing of the Senate Banking Committee on Dec. 3, the final day of the proceedings. Bloomberg reported a day earlier that rack-scale server systems equipped with Nvidia's Blackwell chips were found to have been installed at a Chinese data center linked to Alice Huang, with whom Huang had an extramarital affair. Blackwell is barred from export to China by the U.S. government.",
+      "text_sha256": "sha256:a504d0fd8b30dd8ef9230a15631f02fc4832cd4b493a903cf750fc4c3c9151c0",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-ec0dc22946dd",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/"
+      },
+      "url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+      "final_url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+      "canonical_url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+      "source_key": "thechronicle.com.ph",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:02Z",
+      "title": "Trump says Nvidia’s next-generation chips could render Blackwell AI chip obsolete",
+      "publisher": null,
+      "author": "Jeanette Gregorio",
+      "published_at": "2026-11-30T04:20:26Z",
+      "updated_at": "2026-11-30T04:20:28Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Trump says Nvidia’s next-generation chips could render Blackwell AI chip obsolete\n(Photo courtesy of Anadolu) WASHINGTON, United States – US President Donald Trump said Sunday that Nvidia was preparing to introduce two next-generation artificial intelligence (AI) chips that could render its advanced Blackwell processor obsolete, while emphasizing the importance of safeguarding American technological leadership. Trump made the remarks while responding to reporters’ questions upon returning to…\n(Photo courtesy of Anadolu) WASHINGTON, United States – US President Donald Trump said Sunday that Nvidia was preparing to introduce two next-generation artificial intelligence (AI) chips that could render its advanced Blackwell processor obsolete, while emphasizing the importance of safeguarding American technological leadership. Trump made the remarks while responding to reporters’ questions upon returning to Washington after spending the Thanksgiving weekend at his Mar-a-Lago estate in Florida. The president praised Nvidia Chief Executive Officer Jensen Huang as a “brilliant guy,” saying the company’s upcoming chips were expected to be significantly more advanced than Blackwell. “He has new ones coming out — I understand two new ones fairly soon — that will make Blackwell obsolete,” Trump said. Trump described Huang as “the greatest ever in that business,” claiming that Nvidia’s semiconductor technology had placed the United States a decade ahead of its competitors. He also stressed the importance of protecting advanced semiconductor technology and the individuals responsible for developing innovations that strengthen America’s competitive advantage. “We want to protect our geniuses,” Trump said. “I want everybody to be concerned. I’m concerned. They’re concerned. We’re all concerned,” he added. Trump said he personally knew Huang and described the Nvidia chief executive as someone who “loves our country.” “We have to protect people that come up with these unbelievable ideas,” he said. The remarks came amid growing scrutiny of Huang as US lawmakers prepared to examine possible information leaks and allegations involving the smuggling of restricted American AI chips into China. Incoming House Intelligence Committee Chairman Jim Himes said investigators would seek to determine whether Huang had shared sensitive information during his relationship with Alice Huang, a Chinese businesswoman and former executive of Megaspeed International. The Singapore-based cloud computing and data center company became a major purchaser of Nvidia’s AI hardware. Nvidia’s advanced semiconductor technology remains central to Washington’s efforts to maintain its technological leadership, safeguard national security interests and enforce restrictions on exports of high-performance AI chips to China. The allegations involving information leaks and chip smuggling have yet to be established in the supplied report.",
+      "text_sha256": "sha256:54507c7040a884e7f45cfb2a9b8481f96f34ca29bb63c3d90f4773b3c3fe4113",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+      },
+      "evidence_ids": [
+        "ev-ba831602df6b"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make"
+      },
+      "evidence_ids": [
+        "ev-be266ba48447"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/"
+      },
+      "evidence_ids": [
+        "ev-ec0dc22946dd"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

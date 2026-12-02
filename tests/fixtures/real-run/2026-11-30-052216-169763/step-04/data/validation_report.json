@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "stage": "finalized",
+  "validated_at": "2026-11-30T08:38:15Z",
+  "outcome": "success_with_warnings",
+  "passed": true,
+  "checks": [
+    {
+      "name": "previous_step_outputs_unchanged",
+      "passed": true,
+      "detail": "Step 02 and Step 03 files match their prepare-time hashes"
+    },
+    {
+      "name": "evaluations_schema",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "topics_evaluated",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "only_eligible_evaluated",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "categories_configured",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "score_ranges",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "justifications_present",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "thresholds_respected",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "selection_limit",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "duplicates_handled",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "brand_suitability",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "stale_handled",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "overrides_documented",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "claims_handoff_supported",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "evidence_traceable",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "attributions_recorded",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "freshness_constraints",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:topic_evaluations.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:topic_scores.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:ranked_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:selected_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:reserve_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:rejected_topics.json",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "every_topic_dispositioned",
+      "passed": true,
+      "detail": "23 of 23 input topics"
+    },
+    {
+      "name": "selected_topics_final_only",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "no_unsupported_claims_handed_off",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "selected_evidence_traceable",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "history_limitations_recorded",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "schema:selection_report.json",
+      "passed": true,
+      "detail": "ok"
+    }
+  ],
+  "semantic_review": "required: Claude reviews the editorial quality of the final selection; schema validity and arithmetic do not establish it"
+}

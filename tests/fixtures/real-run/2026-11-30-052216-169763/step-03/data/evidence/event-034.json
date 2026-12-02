@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-034",
+  "working_title": "PSE: decomposing long-horizon agent tool use (arXiv preprint)",
+  "candidate_ids": [
+    "c-536c805492a0"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-034-c1",
+      "text": "The preprint introduces PSE, an evaluation framework that decomposes agent tool use into planning, selection and execution",
+      "claim_type": "research_finding",
+      "assertion_type": "research_finding",
+      "central": true,
+      "from_candidate_id": "c-536c805492a0"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-d3e28705a1e0",
+      "kind": "arxiv_paper",
+      "request": {
+        "kind": "arxiv",
+        "purpose": "candidate source",
+        "arxiv_id": "2611.37071,2611.36530,2611.36134,2611.35727"
+      },
+      "url": "https://arxiv.org/abs/2611.36134",
+      "final_url": "https://export.arxiv.org/api/query?id_list=2611.37071%2C2611.36530%2C2611.36134%2C2611.35727&max_results=4",
+      "canonical_url": null,
+      "source_key": "arxiv.org",
+      "fetch_status": "success",
+      "notes": null,
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:03:01Z",
+      "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+      "publisher": "arXiv",
+      "author": "Lang Cao, Hanbing Liu",
+      "published_at": "2026-11-26T14:12:18Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "arxiv_v1_submitted"
+      },
+      "text": "Title: PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution\nAuthors: Lang Cao, Hanbing Liu\nSubmitted (v1): 2026-11-26T14:12:18Z\nLatest version: 2026-11-26T14:12:18Z\narXiv ID: 2611.36134v1\nComment: none\nJournal reference: none\nPeer review status: preprint (no journal reference on arXiv)\nAbstract: LLM agents solve complex tasks through long-horizon interactions with APIs and tools. Existing evaluations primarily measure end-to-end task success or assess individual tool-use capabilities separately, leaving their downstream effects on task completion less understood. Meanwhile, growing efforts to improve tool use across complex tasks highlight the need to identify which capabilities most affect overall performance. We introduce PSE, a controlled evaluation framework that decomposes the agent loop into three atomic capabilities: tool planning, tool selection, and tool execution. We substitute a weaker LLM in one component at a time while keeping the others fixed and evaluate final task success. Our results show that replacing the planning component causes the largest overall decline in task success, suggesting that tool planning is a key performance bottleneck. We further observe substantial performance gains from adding domain instructions, suggesting that effective tool planning is closely related to an LLM's understanding of domain-specific workflows. These findings suggest directions for future LLM agent development and optimization.",
+      "text_sha256": "sha256:e4cd1fc9fd835db56bfb0f92d9028a676680b809adcdad229ebafac58adb6caa",
+      "text_truncated": false,
+      "structured": {
+        "arxiv_id": "2611.36134",
+        "version": "1",
+        "authors": [
+          "Lang Cao",
+          "Hanbing Liu"
+        ],
+        "comment": null,
+        "journal_ref": null,
+        "peer_review": "preprint (no journal reference on arXiv)",
+        "primary_category": "cs.AI"
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-536c805492a0"
+      ]
+    }
+  ],
+  "request_results": [],
+  "possible_shared_origins": []
+}

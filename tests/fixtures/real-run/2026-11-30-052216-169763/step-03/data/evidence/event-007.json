@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-007",
+  "working_title": "Which AI coding agents send data by default (guide)",
+  "candidate_ids": [
+    "c-f51d6676cc4e"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-007-c1",
+      "text": "Several AI coding agents send usage data by default and offer opt-out settings",
+      "claim_type": "other",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-f51d6676cc4e"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-c1ee799e3f5d",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+      "final_url": null,
+      "canonical_url": null,
+      "source_key": "pasqualepillitteri.it",
+      "fetch_status": "failed",
+      "notes": "http_error HTTP 520",
+      "http_status": 520,
+      "retrieved_at": "2026-11-30T06:02:36Z",
+      "title": null,
+      "publisher": null,
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "",
+      "text_sha256": null,
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": [
+        "c-f51d6676cc4e"
+      ]
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+        "purpose": "retry after 520 at prepare"
+      },
+      "evidence_ids": [
+        "ev-c1ee799e3f5d"
+      ],
+      "fetch_status": [
+        "failed"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

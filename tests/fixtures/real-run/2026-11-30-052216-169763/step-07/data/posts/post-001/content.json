@@ -1,0 +1,935 @@
+{
+  "schema_version": "1.0",
+  "content_id": "ct-22e597b8c527",
+  "run_id": "2026-11-30-052216-169763",
+  "post_id": "post-001",
+  "event_id": "event-012",
+  "topic_id": "tp-ea4bee78252a",
+  "strategy_id": "st-9675d2ee160a",
+  "format_decision_id": "fd-1ad35626a804",
+  "normalized_topic_title": "Rocket.new shutting down: building ends 5 Dec, platform closes 31 Dec 2026",
+  "publishing_format": "document",
+  "selected_format": "document_carousel",
+  "creative_asset_subtype": "educational_carousel",
+  "content_status": "ready",
+  "blocked_reason": null,
+  "history_check_status": "partial",
+  "history_assessment": "History is partial: no earlier Step 07 content exists in local runs and no published history is available (Steps 10-11 not implemented), so repetition across posts could not be checked.",
+  "persistence": {
+    "topic_id_source": "derived_run_local",
+    "source_run_id": "2026-11-30-052216-169763",
+    "reservation": null,
+    "note": "content is part of this post's generation state in the run directory; Step 07 writes nothing to Google Sheets or the publishing queue"
+  },
+  "generation_status": "content_written",
+  "publishing_ready": false,
+  "created_at": "2026-11-30T09:57:26Z",
+  "content_title": "A code download is not an exit plan",
+  "hook": {
+    "text": "After 31 December, projects on Rocket.new become inaccessible and the websites it hosts go offline, custom domains included.",
+    "approach": "A verified, dated consequence (company statement, attributed in the next sentence), turned into a question for every builder user",
+    "claim_ids": [
+      "event-012-x2"
+    ]
+  },
+  "caption": "After 31 December, projects on Rocket.new become inaccessible and the websites it hosts go offline, custom domains included. The AI app builder is shutting down, and those details come from the company's shutdown email, as reported by The Open Press.\n\nIf your MVP, landing page or internal tool lives on an AI app builder, this is a good moment to ask whether it could run without the platform it was built on.\n\nThe wind-down, date by date:\n• Until 5 December, users can keep building.\n• From 6 December, building and other credit-consuming features are switched off. Project downloads, website publishing, custom domains, GitHub sync and APK downloads stay available until the platform closes.\n• On 31 December the platform closes.\n\nA code download is not an exit plan, and Rocket.new's documentation shows the gap:\n• The code export includes an environment template with placeholder values, so API keys and secrets have to be filled in separately.\n• Two-way GitHub sync requires a Next.js TypeScript project. Other frameworks support manual push only.\n• Downloading source code requires a paid plan (Pro or above). Startup Fortune notes that the shutdown reports don't say whether that changed during the wind-down.\n\nAn app is more than its code. It also needs its configuration and secrets, its data, hosting and a domain, and the services behind payments, login and email. A code export covers the first layer. The rest is either already in accounts you control or has to be rebuilt.\n\nA short exit check for any builder or platform:\n1. Confirm you can export on your current plan, today.\n2. Run the export somewhere else with your own environment values and fix what breaks.\n3. Keep the database, payment, auth and email providers in accounts you own.\n4. Know who controls hosting and DNS, and how long moving the domain would take.\n5. Repeat the check every few months, not only when a platform announces changes.\n\nIf you are on Rocket.new: finish anything that needs credits before the 5 December cut-off, download and push your code while exports are still available, and move hosting and DNS well before 31 December. If you are on the free plan, ask Rocket support how you can export.\n\nAI builders are still a fast way to put a product in front of users. Treat them like any other dependency and test the exit while it is still easy. The attached guide covers the dates, what an export carries and the full check.\n\nThis week, try exporting one app from the builder or platform you rely on and running it somewhere else. Which part was hardest to move: the code, the configuration or the data?\n\nSources: The Open Press and Startup Fortune (shutdown reports), Inshorts, and Rocket.new's documentation.\n\n#Startups #ProductEngineering #VendorLockIn",
+  "cta": {
+    "used": true,
+    "text": "This week, try exporting one app from the builder or platform you rely on and running it somewhere else. Which part was hardest to move: the code, the configuration or the data?",
+    "approach": "A practical self-check plus a specific practitioner question"
+  },
+  "hashtags": [
+    "#Startups",
+    "#ProductEngineering",
+    "#VendorLockIn"
+  ],
+  "source_urls": [
+    "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+    "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+    "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+    "https://docs.rocket.new/build/editor/code/",
+    "https://docs.rocket.new/build/connectors/github/code-sync/"
+  ],
+  "source_attributions": [
+    {
+      "claim_id": "event-012-x1",
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "source_name": "The Open Press",
+      "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+    },
+    {
+      "claim_id": "event-012-x2",
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "source_name": "The Open Press",
+      "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+    },
+    {
+      "claim_id": "event-012-x3",
+      "attribution": "According to Rocket.new's documentation",
+      "source_name": "Rocket.new documentation",
+      "url": "https://docs.rocket.new/build/editor/code/"
+    },
+    {
+      "claim_id": "event-012-x4",
+      "attribution": "According to Rocket.new's documentation; the open question is noted by Startup Fortune",
+      "source_name": "Rocket.new documentation",
+      "url": "https://docs.rocket.new/build/editor/code/"
+    },
+    {
+      "claim_id": "event-012-x5",
+      "attribution": "According to Rocket.new's documentation",
+      "source_name": "Rocket.new documentation",
+      "url": "https://docs.rocket.new/build/connectors/github/code-sync/"
+    },
+    {
+      "claim_id": "event-012-c1",
+      "attribution": "Reported by Startup Fortune, The Open Press and Inshorts",
+      "source_name": "Startup Fortune",
+      "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+    }
+  ],
+  "claim_content_mapping": [
+    {
+      "segment_id": "cap-01",
+      "location": "caption",
+      "statement": "After 31 December, projects on Rocket.new become inaccessible and the websites it hosts go offline, custom domains included",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x2",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "cap-02",
+      "location": "caption",
+      "statement": "The AI app builder is shutting down",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c1",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41",
+        "ev-24cd3c943a7d"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "cap-03",
+      "location": "caption",
+      "statement": "Until 5 December, users can keep building",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c2",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "cap-04",
+      "location": "caption",
+      "statement": "From 6 December, building and other credit-consuming features are switched off. Project downloads, website publishing, custom domains, GitHub sync and APK downloads stay available until the platform closes",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x1",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "cap-05",
+      "location": "caption",
+      "statement": "On 31 December the platform closes",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c1",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41",
+        "ev-24cd3c943a7d"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "cap-06",
+      "location": "caption",
+      "statement": "The code export includes an environment template with placeholder values, so API keys and secrets have to be filled in separately",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x3",
+      "evidence_ids": [
+        "ev-0bac276a5d09"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/"
+      ],
+      "attribution": "According to Rocket.new's documentation",
+      "attribution_text": "Rocket.new's documentation shows the gap",
+      "limitation": null
+    },
+    {
+      "segment_id": "cap-07",
+      "location": "caption",
+      "statement": "Two-way GitHub sync requires a Next.js TypeScript project. Other frameworks support manual push only",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x5",
+      "evidence_ids": [
+        "ev-c438d93f63c3"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/connectors/github/code-sync/"
+      ],
+      "attribution": "According to Rocket.new's documentation",
+      "attribution_text": "Rocket.new's documentation shows the gap",
+      "limitation": null
+    },
+    {
+      "segment_id": "cap-08",
+      "location": "caption",
+      "statement": "Downloading source code requires a paid plan (Pro or above)",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x4",
+      "evidence_ids": [
+        "ev-0bac276a5d09",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "According to Rocket.new's documentation; the open question is noted by Startup Fortune",
+      "attribution_text": "Rocket.new's documentation shows the gap",
+      "limitation": "Whether the paid-plan requirement changed during the wind-down is not reported (noted by Startup Fortune)"
+    },
+    {
+      "segment_id": "p1-01",
+      "location": "asset-01/page-1",
+      "statement": "Rocket.new closes on 31 December 2026",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c1",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41",
+        "ev-24cd3c943a7d"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "p1-02",
+      "location": "asset-01/page-1",
+      "statement": "After that, hosted sites go offline, custom domains included",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x2",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "p2-01",
+      "location": "asset-01/page-2",
+      "statement": "Until 5 Dec 2026: users can keep building",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c2",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "p2-02",
+      "location": "asset-01/page-2",
+      "statement": "From 6 Dec 2026: building and other credit-consuming features off; project downloads, website publishing, custom domains, GitHub sync and APK downloads still available",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x1",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "p2-03",
+      "location": "asset-01/page-2",
+      "statement": "31 Dec 2026: platform closes",
+      "statement_type": "verified_fact",
+      "claim_id": "event-012-c1",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41",
+        "ev-24cd3c943a7d"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "p2-04",
+      "location": "asset-01/page-2",
+      "statement": "accounts, projects and data inaccessible; hosted sites, including custom domains, offline",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x2",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "p3-01",
+      "location": "asset-01/page-3",
+      "statement": "Environment template with placeholder values: API keys and secrets are filled in separately",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x3",
+      "evidence_ids": [
+        "ev-0bac276a5d09"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/"
+      ],
+      "attribution": "According to Rocket.new's documentation",
+      "attribution_text": "According to Rocket.new's documentation",
+      "limitation": null
+    },
+    {
+      "segment_id": "p3-02",
+      "location": "asset-01/page-3",
+      "statement": "Two-way GitHub sync: Next.js TypeScript projects only; other frameworks push manually",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x5",
+      "evidence_ids": [
+        "ev-c438d93f63c3"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/connectors/github/code-sync/"
+      ],
+      "attribution": "According to Rocket.new's documentation",
+      "attribution_text": "According to Rocket.new's documentation",
+      "limitation": null
+    },
+    {
+      "segment_id": "p3-03",
+      "location": "asset-01/page-3",
+      "statement": "Source code download: paid plan (Pro or above)",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x4",
+      "evidence_ids": [
+        "ev-0bac276a5d09",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "According to Rocket.new's documentation; the open question is noted by Startup Fortune",
+      "attribution_text": "According to Rocket.new's documentation",
+      "limitation": "Whether the paid-plan requirement changed during the wind-down is not reported (noted by Startup Fortune)"
+    },
+    {
+      "segment_id": "p4-01",
+      "location": "asset-01/page-4",
+      "statement": "the export carries the code plus an environment template with placeholder values",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x3",
+      "evidence_ids": [
+        "ev-0bac276a5d09"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/"
+      ],
+      "attribution": "According to Rocket.new's documentation",
+      "attribution_text": "In Rocket's documented case",
+      "limitation": null
+    },
+    {
+      "segment_id": "p6-01",
+      "location": "asset-01/page-6",
+      "statement": "Before 5 Dec: finish anything that needs credits",
+      "statement_type": "recommendation",
+      "claim_id": "event-012-c2",
+      "evidence_ids": [
+        "ev-28300df12080",
+        "ev-b0e30354ef41"
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+      ],
+      "attribution": null,
+      "attribution_text": null,
+      "limitation": null
+    },
+    {
+      "segment_id": "p6-02",
+      "location": "asset-01/page-6",
+      "statement": "While downloads remain available",
+      "statement_type": "recommendation",
+      "claim_id": "event-012-x1",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "p6-03",
+      "location": "asset-01/page-6",
+      "statement": "hosted sites go offline then",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x2",
+      "evidence_ids": [
+        "ev-b0e30354ef41",
+        "ev-28300df12080"
+      ],
+      "source_urls": [
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/"
+      ],
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "attribution_text": "as reported by The Open Press",
+      "limitation": "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched."
+    },
+    {
+      "segment_id": "p6-04",
+      "location": "asset-01/page-6",
+      "statement": "Rocket.new's documentation lists code download as a paid feature",
+      "statement_type": "company_statement",
+      "claim_id": "event-012-x4",
+      "evidence_ids": [
+        "ev-0bac276a5d09"
+      ],
+      "source_urls": [
+        "https://docs.rocket.new/build/editor/code/"
+      ],
+      "attribution": "According to Rocket.new's documentation; the open question is noted by Startup Fortune",
+      "attribution_text": "Rocket.new's documentation",
+      "limitation": "Whether the paid-plan requirement changed during the wind-down is not reported (noted by Startup Fortune)"
+    }
+  ],
+  "visual_assets": [],
+  "carousel": {
+    "asset_id": "asset-01",
+    "document_title": "A code download is not an exit plan",
+    "alt_text": "A seven-page guide: the Rocket.new wind-down dates as reported from the company's email, what Rocket's code export includes according to its documentation, the layers of an app beyond its code, a five-question exit check for any builder, dated actions for Rocket.new users, and a closing action and question.",
+    "pages": [
+      {
+        "page_number": 1,
+        "page_role": "cover",
+        "objective": "Frame the question every builder user should be able to answer",
+        "heading": "Could your app run without the builder it was built on?",
+        "supporting_text": "Rocket.new closes on 31 December 2026. After that, hosted sites go offline, custom domains included, as reported by The Open Press from the company's shutdown email.",
+        "required_data": [],
+        "visual_concept": "The question is the whole page; the closing date and its consequence sit beneath it as the reason to ask now.",
+        "illustration_or_diagram": null,
+        "claim_ids": [
+          "event-012-c1",
+          "event-012-x2"
+        ],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 2,
+        "page_role": "content",
+        "objective": "Give the verified wind-down dates and what each one changes",
+        "heading": "The wind-down, date by date",
+        "supporting_text": "From Rocket.new's shutdown email, as reported by The Open Press.",
+        "required_data": [
+          "Until 5 Dec 2026: users can keep building",
+          "From 6 Dec 2026: building and other credit-consuming features off; project downloads, website publishing, custom domains, GitHub sync and APK downloads still available",
+          "31 Dec 2026: platform closes; accounts, projects and data inaccessible; hosted sites, including custom domains, offline"
+        ],
+        "visual_concept": "Three phases in time order, each labelled with its full date and what stops or stays available.",
+        "illustration_or_diagram": "Timeline with three dated phases",
+        "claim_ids": [
+          "event-012-c2",
+          "event-012-x1",
+          "event-012-c1",
+          "event-012-x2"
+        ],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 3,
+        "page_role": "content",
+        "objective": "Show what a code export actually carries, from the platform's own docs",
+        "heading": "What Rocket's code export carries",
+        "supporting_text": "According to Rocket.new's documentation.",
+        "required_data": [
+          "Environment template with placeholder values: API keys and secrets are filled in separately",
+          "Two-way GitHub sync: Next.js TypeScript projects only; other frameworks push manually",
+          "Source code download: paid plan (Pro or above). Not reported whether this changed during the wind-down (noted by Startup Fortune)"
+        ],
+        "visual_concept": "Three documented facts, each paired with what it leaves the owner to do.",
+        "illustration_or_diagram": null,
+        "claim_ids": [
+          "event-012-x3",
+          "event-012-x5",
+          "event-012-x4"
+        ],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 4,
+        "page_role": "content",
+        "objective": "Explain why a code download is not a running app",
+        "heading": "An app is more than its code",
+        "supporting_text": "A general model, not a map of any platform's internals. In Rocket's documented case, the export carries the code plus an environment template with placeholder values; the other layers have to be owned or rebuilt.",
+        "required_data": [
+          "Code",
+          "Configuration and secrets",
+          "Data",
+          "Hosting and domains",
+          "Integrations: payments, login, email"
+        ],
+        "visual_concept": "Five stacked layers that together make a running app, with the code layer marked as what an export carries and the rest marked as what the owner must hold.",
+        "illustration_or_diagram": "Layered diagram of an app, labelled as a general model",
+        "claim_ids": [
+          "event-012-x3"
+        ],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 5,
+        "page_role": "content",
+        "objective": "Give a reusable exit check for any builder",
+        "heading": "Exit check for any builder",
+        "supporting_text": "Five checks to run now, and again every few months.",
+        "required_data": [
+          "1. Can you export on your current plan, today?",
+          "2. Does the export run elsewhere with your own environment values?",
+          "3. Are the database, payment, auth and email providers in accounts you own?",
+          "4. Who controls hosting and DNS, and how long would moving the domain take?",
+          "5. When did you last run this check?"
+        ],
+        "visual_concept": "A numbered checklist a reader can save and work through.",
+        "illustration_or_diagram": "Numbered checklist",
+        "claim_ids": [],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 6,
+        "page_role": "content",
+        "objective": "Turn the two deadlines into actions for affected users",
+        "heading": "On Rocket.new? Work back from the dates",
+        "supporting_text": "Dates from the company's shutdown email, as reported by The Open Press.",
+        "required_data": [
+          "Before 5 Dec: finish anything that needs credits",
+          "While downloads remain available: download your code and push it to GitHub",
+          "Before 31 Dec: move hosting and DNS, because hosted sites go offline then",
+          "On the free plan: ask Rocket support how to export, since Rocket.new's documentation lists code download as a paid feature"
+        ],
+        "visual_concept": "Four actions, each tied to the deadline it answers to.",
+        "illustration_or_diagram": null,
+        "claim_ids": [
+          "event-012-c2",
+          "event-012-x1",
+          "event-012-x2",
+          "event-012-x4"
+        ],
+        "authentic_assets": []
+      },
+      {
+        "page_number": 7,
+        "page_role": "close",
+        "objective": "Close fairly and leave one action and one question",
+        "heading": "Builders are fast. Test the exit early.",
+        "supporting_text": "Treat an AI builder like any other dependency: check the exit while it is still easy.",
+        "required_data": [
+          "This week: export one app and run it somewhere else",
+          "Which part was hardest to move: the code, the configuration or the data?",
+          "Sources: The Open Press, Startup Fortune, Inshorts, Rocket.new documentation"
+        ],
+        "visual_concept": "One action and one question; sources as a quiet footer.",
+        "illustration_or_diagram": null,
+        "claim_ids": [],
+        "authentic_assets": []
+      }
+    ],
+    "page_count_note": null
+  },
+  "video": null,
+  "resource": null,
+  "creative_briefs": [
+    {
+      "asset_id": "asset-01",
+      "asset_type": "document",
+      "expected_output": {
+        "type": "document",
+        "file_format": "pdf",
+        "count": 1,
+        "notes": "One PDF of 7 pages in the order of carousel_content.json; page size suited to LinkedIn document posts is chosen and confirmed in Step 08"
+      },
+      "purpose": "The swipeable guide attached to the post: dates, the export gap, the app layers, the exit check and actions for affected users",
+      "communication_objective": "After swiping through, a reader knows the three wind-down dates, understands why a code download is not a running app, and leaves with a five-question exit check they can run on their own setup.",
+      "visual_subject": "The gap between an app's code and everything else it needs to run, anchored in a dated wind-down",
+      "information_to_communicate": [
+        "Rocket.new closes on 31 December 2026; hosted sites, including custom domains, go offline (as reported)",
+        "Three wind-down phases: building until 5 Dec; credit features off from 6 Dec with downloads still available; closure on 31 Dec",
+        "What the code export includes per Rocket.new's documentation, and the open question on the paid plan",
+        "An app is code plus configuration and secrets, data, hosting and domains, and integrations",
+        "Five exit checks for any builder",
+        "Four dated actions for Rocket.new users",
+        "Builders remain useful; test the exit early"
+      ],
+      "text_locations": [
+        "asset-01/page-1",
+        "asset-01/page-2",
+        "asset-01/page-3",
+        "asset-01/page-4",
+        "asset-01/page-5",
+        "asset-01/page-6",
+        "asset-01/page-7"
+      ],
+      "important_labels": [
+        "Until 5 Dec 2026",
+        "From 6 Dec 2026",
+        "31 Dec 2026",
+        "Code",
+        "Configuration and secrets",
+        "Data",
+        "Hosting and domains",
+        "Integrations: payments, login, email"
+      ],
+      "visual_hierarchy": [
+        "Cover: the question dominates; the closing date and its consequence support it; the attribution is small but readable",
+        "Every other page: the heading first, then one supporting element (timeline, list or diagram)",
+        "Attribution lines on pages 1, 2, 3 and 6 are secondary but always legible",
+        "Page 7: the action and the question; sources as a footer"
+      ],
+      "relationships": [
+        "Page 2: three phases in strict time order; each phase shows what stops and what stays available",
+        "Page 4: five layers that together make a running app; the code layer is marked as what an export carries, the other four as what the owner must hold or rebuild",
+        "Page 5: five independent checks, numbered, each phrased as a question",
+        "Page 6: each action is tied to the deadline it answers to"
+      ],
+      "diagrams": [
+        "Timeline with three dated phases (page 2)",
+        "Layered diagram of an app, labelled 'general model' (page 4)",
+        "Numbered checklist (page 5)"
+      ],
+      "brand_assets": [],
+      "illustrations": [],
+      "authentic_source_assets": [],
+      "visual_references": [],
+      "creative_direction": "Calm, explanatory and respectful: this concerns a real company's users, so no alarm imagery, nothing broken, crashing or burning, and no countdown. The timeline, the layer diagram and the checklist carry the explanation; decoration must not compete with the dates or the checks. Develop a visual language for this topic rather than a reusable house style; one idea per page.",
+      "factual_restrictions": [
+        "Render page text exactly as written in carousel_content.json; add no facts, numbers, dates or claims",
+        "Wind-down facts keep the attribution to Rocket.new's shutdown email as reported by The Open Press on pages 1, 2 and 6; documentation facts keep 'According to Rocket.new's documentation' on page 3",
+        "The timeline shows only the three dated phases; no other dates, no countdowns or 'days left' figures",
+        "Page 4 is labelled as a general model; it claims nothing about Rocket's internals beyond the documentation",
+        "Checklist items are advice, never findings or statistics",
+        "Nothing about reasons for the shutdown, funding, revenue, valuation, user numbers, refunds or alternative platforms, in text or imagery",
+        "No Rocket.new logo, interface or screenshot is drawn, generated or retrieved"
+      ],
+      "accessibility": [
+        "Legible on a phone: few words per page, key facts large, attribution lines small but readable",
+        "Sufficient contrast; meaning never carried by colour alone (phases and checks are labelled in words)",
+        "Dates written in full as given (5 Dec 2026), never implied by position",
+        "Logical page order; the PDF has the descriptive title 'A code download is not an exit plan'",
+        "Text stays real text in the PDF where the renderer allows, so it can be selected and read aloud"
+      ],
+      "generation_constraints": {
+        "route": [
+          "headless_browser_render"
+        ],
+        "synthetic_imagery_allowed": false,
+        "notes": [
+          "Every element is drawn in code from the approved text; no image model",
+          "No Rocket.new logo, interface or screenshot; no brand assets are needed"
+        ]
+      },
+      "image_content_brief": null
+    }
+  ],
+  "required_brand_assets": [],
+  "fallback_requirements": {
+    "format_id": "infographic",
+    "publishing_format": "image",
+    "adaptation": "Page 5's exit check becomes the single checklist graphic, with its heading and five questions unchanged. The caption already carries the attributed dates, the export gap and the checklist, so it stays almost entirely valid; only the sentence about the attached guide changes.",
+    "reusable_elements": [
+      "Page 5 heading, supporting text and five checks",
+      "Caption paragraphs on the dates and the export gap",
+      "Sources line"
+    ],
+    "caption_revalidation_required": true
+  },
+  "content_quality_review": {
+    "checks": {
+      "factual_accuracy": {
+        "passed": true,
+        "note": "Every date and wind-down detail matches claims c1, c2, x1-x5; numbers and dates copied exactly (5 Dec, 6 Dec, 31 Dec 2026; Pro or above)."
+      },
+      "claim_attribution": {
+        "passed": true,
+        "note": "x1/x2 attributed to the shutdown email as reported by The Open Press wherever they appear; x3-x5 to Rocket.new's documentation; x4 keeps Startup Fortune's open question."
+      },
+      "originality": {
+        "passed": true,
+        "note": "Adds the app-layers model and a reusable exit check beyond the source reports; no paragraph paraphrases an article."
+      },
+      "audience_relevance": {
+        "passed": true,
+        "note": "Speaks to founders and developers who build on AI app builders, with a separate section for affected Rocket.new users."
+      },
+      "professional_tone": {
+        "passed": true,
+        "note": "Calm and respectful; no schadenfreude, anti-AI sentiment, offers or services."
+      },
+      "readability": {
+        "passed": true,
+        "note": "Short paragraphs mixed with two parallel lists; precise terms (environment template, DNS) used plainly."
+      },
+      "hook_effectiveness": {
+        "passed": true,
+        "note": "Opens on the verified consequence (projects inaccessible, hosted sites offline, custom domains included) and turns it into a question for any builder user."
+      },
+      "message_clarity": {
+        "passed": true,
+        "note": "One message: a code download is not an exit plan; test the exit while it is easy."
+      },
+      "content_structure": {
+        "passed": true,
+        "note": "Hook, context, dates, documented export gap, layers, checklist, affected-user actions, fair close, CTA, sources. Carousel follows the Step 06 sections with one idea per page."
+      },
+      "caption_visual_consistency": {
+        "passed": true,
+        "note": "Caption and pages carry the same dates, attributions and checks; the caption stands alone and the carousel adds the layer diagram and dated actions."
+      },
+      "format_compatibility": {
+        "passed": true,
+        "note": "Document carousel of 7 pages, within Step 06's 6-8 range; caption under 3000 characters; fallback infographic reuses page 5."
+      },
+      "unnecessary_repetition": {
+        "passed": true,
+        "note": "The 31 December consequence appears in the hook and once in the timeline; no other fact is repeated in the caption."
+      },
+      "unsupported_claims": {
+        "passed": true,
+        "note": "Unmapped sentences are explanation (app layers), advice (checklist) or interpretation (builders are fast); none states a new fact."
+      },
+      "generic_ai_patterns": {
+        "passed": true,
+        "note": "No stock openers, no 'game changer', no engagement bait, no emojis, no em dashes; one question in the CTA."
+      },
+      "creative_brief_completeness": {
+        "passed": true,
+        "note": "Brief covers purpose, objective, all 7 page locations, labels, hierarchy, relationships, diagrams, restrictions, accessibility and the Step 06 route, with no colours, fonts or templates."
+      },
+      "brand_safety": {
+        "passed": true,
+        "note": "No shutdown reasons, funding, revenue, user numbers, refunds or alternatives; no Rocket logo or screenshots; the close is fair to AI builders."
+      }
+    },
+    "revisions_made": [
+      {
+        "issue": "Post-finalize reading: 'those terms come from the company's shutdown email' was vague about what was being attributed",
+        "change": "Changed 'terms' to 'details' so the attribution clearly covers the dates and consequences just stated"
+      }
+    ],
+    "residual_issues": [
+      "Written in a single drafting pass in this session; the only revision came from reading the finalized caption.md and summary.md",
+      "Dates rest on media reports of the shutdown email; no official Rocket.new page was fetched (stated as an attribution, not hidden)",
+      "Hashtags follow the default 0-3 policy because the creator has not supplied a hashtag policy"
+    ]
+  },
+  "approved_claim_references": [
+    "event-012-c1",
+    "event-012-c2",
+    "event-012-x1",
+    "event-012-x2",
+    "event-012-x3",
+    "event-012-x4",
+    "event-012-x5"
+  ],
+  "factual_limitations": [
+    "No official Rocket.new page was fetched; mlq.ai returned 403.",
+    "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched.",
+    "The reasons for the shutdown are not verified; do not speculate."
+  ],
+  "excluded_claims": [
+    {
+      "claim_id": "event-012-c3",
+      "text": "Rocket's fundraise collapsed after due diligence reportedly found revenue discrepancies",
+      "reason": "Unconfirmed allegation about a named company; not to be repeated or hinted at.",
+      "source": "step04"
+    },
+    {
+      "claim_id": null,
+      "text": "Any reason for the shutdown, including funding, leadership or a co-founder's health",
+      "reason": "Unverified and outside the angle; a named person's health is private.",
+      "source": "step05"
+    },
+    {
+      "claim_id": null,
+      "text": "Revenue, valuation, user-count and fundraising figures for Rocket.new",
+      "reason": "Tied to the excluded allegation or unverified targets; not needed for the lesson.",
+      "source": "step05"
+    },
+    {
+      "claim_id": null,
+      "text": "Refund terms for separately purchased credits",
+      "reason": "Not covered by the reports; Startup Fortune notes they are not mentioned.",
+      "source": "step05"
+    },
+    {
+      "claim_id": null,
+      "text": "Recommendations of specific alternative platforms, including tools promoted in the dev.to article",
+      "reason": "Not evaluated, and the dev.to author promotes their own builder.",
+      "source": "step05"
+    }
+  ],
+  "required_attributions": [
+    {
+      "claim_id": "event-012-x1",
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "origin": "step05_additional"
+    },
+    {
+      "claim_id": "event-012-x2",
+      "attribution": "From Rocket.new's shutdown email, as reported by The Open Press",
+      "origin": "step05_additional"
+    },
+    {
+      "claim_id": "event-012-x3",
+      "attribution": "According to Rocket.new's documentation",
+      "origin": "step05_additional"
+    },
+    {
+      "claim_id": "event-012-x4",
+      "attribution": "According to Rocket.new's documentation; the open question is noted by Startup Fortune",
+      "origin": "step05_additional"
+    },
+    {
+      "claim_id": "event-012-x5",
+      "attribution": "According to Rocket.new's documentation",
+      "origin": "step05_additional"
+    }
+  ],
+  "required_assets": [
+    {
+      "asset_id": "asset-01",
+      "asset_type": "document",
+      "purpose": "The carousel: a 6-8 page PDF carrying the timeline, the export gap, the app-layer diagram, the exit check and the affected-user actions",
+      "information": [
+        "Three dated wind-down phases with attribution",
+        "What Rocket's code export includes, per its documentation",
+        "Layers of an app beyond code",
+        "Five exit checks",
+        "Actions for Rocket users before 5 Dec and 31 Dec"
+      ],
+      "claim_ids": [
+        "event-012-c1",
+        "event-012-c2",
+        "event-012-x1",
+        "event-012-x2",
+        "event-012-x3",
+        "event-012-x4",
+        "event-012-x5"
+      ],
+      "generation": "code_generated"
+    }
+  ],
+  "platform_constraints": {
+    "caption_max_chars": 3000,
+    "caption_max_chars_source": "LinkedIn UGC Post API documentation (legacy): text of a post, max 3000 characters",
+    "caption_max_chars_status": "documented_legacy_api_unconfirmed_for_posts_api",
+    "hashtags": {
+      "min": 0,
+      "max": 3,
+      "source": "default"
+    },
+    "publishing_format": "document"
+  },
+  "outstanding_validation_requirements": [
+    "Caption limit 3000 comes from LinkedIn's legacy UGC Post API documentation; Step 11 confirms the current Posts API commentary limit before export",
+    "The text shown before LinkedIn's 'see more' fold is not documented; the hook is written to work early in the caption, no fold length is enforced",
+    "Document title and file limits (size, page count) for document posts are confirmed in Steps 08 and 11, not here",
+    "Alt text is written here; whether the publishing integration can attach it is confirmed in Step 11"
+  ],
+  "files": {
+    "caption.md": "caption.md",
+    "claim_mapping.json": "claim_mapping.json",
+    "content_review.json": "content_review.json",
+    "validation_report.json": "validation_report.json",
+    "visual_content.json": "visual_content.json",
+    "creative_brief.json": "creative_brief.json",
+    "required_assets.json": "required_assets.json",
+    "carousel_content.json": "carousel_content.json"
+  }
+}

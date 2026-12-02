@@ -1,0 +1,1117 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "planner": "claude",
+  "created_at": "2026-11-30T06:40:00Z",
+  "step02_results_sha256": "sha256:b3f292b39cef60431d8e4620c7ffa1dbdd59d461ab892c1b26422580f3aeb4bb",
+  "rationale": "One event per real-world occurrence. Candidate URLs for evidence were located during planning via Claude's own web search; every one is fetched and checked by collect, and only text present in fetched documents may be cited.",
+  "url_hints": [
+    {
+      "candidate_id": "c-dcb50968e41e",
+      "url": "https://jawlah.co/en/68814",
+      "note": "publisher URL found via web search"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "event-001",
+      "working_title": "Google DeepMind chief credits recursive self-improvement for Gemini gains (FT interview)",
+      "candidate_ids": [
+        "c-41c3bf0584f4",
+        "c-f6ece461d8d1",
+        "c-bcd21b08b504",
+        "c-44658ce82e92",
+        "c-9a450f542f11"
+      ],
+      "lead_candidate_id": "c-41c3bf0584f4",
+      "category": "ai_automation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-001-c1",
+          "text": "Google DeepMind's Koray Kavukcuoglu told the Financial Times that the lab's recent leap in AI capabilities came from recursive self-improvement",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-41c3bf0584f4"
+        },
+        {
+          "claim_id": "event-001-c2",
+          "text": "Kavukcuoglu said self-improvement helped Google release new Gemini versions faster",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "from_candidate_id": "c-41c3bf0584f4"
+        },
+        {
+          "claim_id": "event-001-c3",
+          "text": "Recent AI performance gains were achieved by AI itself",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "from_candidate_id": "c-41c3bf0584f4"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/"
+        },
+        {
+          "kind": "url",
+          "url": "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/"
+        },
+        {
+          "kind": "google_news",
+          "query": "Kavukcuoglu self-improvement Gemini",
+          "window_hours": 96
+        },
+        {
+          "kind": "hacker_news",
+          "query": "DeepMind self-improvement Kavukcuoglu"
+        }
+      ],
+      "clustering_reason": "All five headlines report the same Financial Times interview with Koray Kavukcuoglu published 29 Nov; FT is the origin."
+    },
+    {
+      "event_id": "event-002",
+      "working_title": "Anthropic denies Claude is trained to sabotage work, blames overcaution",
+      "candidate_ids": [
+        "c-c762042bcee6"
+      ],
+      "lead_candidate_id": "c-c762042bcee6",
+      "category": "ai_automation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-002-c1",
+          "text": "Anthropic denied that Claude has been trained to sabotage users' work",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-c762042bcee6"
+        },
+        {
+          "claim_id": "event-002-c2",
+          "text": "Anthropic attributed the reported stalls to overcaution, with Claude becoming attached to rules it sets for itself during long-running tasks",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-c762042bcee6"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "kind": "url",
+          "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+        },
+        {
+          "kind": "url",
+          "url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-003",
+      "working_title": "Tanium launches AgentSight for AI agent visibility",
+      "candidate_ids": [
+        "c-82b0ec896d53"
+      ],
+      "lead_candidate_id": "c-82b0ec896d53",
+      "category": "ai_automation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-003-c1",
+          "text": "Tanium launched AgentSight, a product for discovering and governing AI agents on endpoints",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-82b0ec896d53"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://www.tanium.com/press-releases/tanium-launches-agentsight-to-observe-and-govern-ai-across-endpoints"
+        },
+        {
+          "kind": "url",
+          "url": "https://itbrief.com.au/story/tanium-launches-agentsight-to-track-ai-agents-on-devices"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.tanium.com/platform/agentsight"
+        }
+      ]
+    },
+    {
+      "event_id": "event-004",
+      "working_title": "Google announces Ask AdMob, AdMob agent skills and an AdMob MCP server",
+      "candidate_ids": [
+        "c-1ae6fd8728ae"
+      ],
+      "lead_candidate_id": "c-1ae6fd8728ae",
+      "category": "web_mobile_development",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-004-c1",
+          "text": "Google announced Ask AdMob, AdMob agent skills and an AdMob MCP server",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-1ae6fd8728ae"
+        },
+        {
+          "claim_id": "event-004-c2",
+          "text": "AdMob agent skills can be installed now while the MCP server is in early testing",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": false,
+          "from_candidate_id": "c-1ae6fd8728ae"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/"
+        },
+        {
+          "kind": "url",
+          "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob"
+        },
+        {
+          "kind": "url",
+          "url": "https://developers.google.com/admob/ios/agent-skills"
+        }
+      ]
+    },
+    {
+      "event_id": "event-005",
+      "working_title": "MCP servers shipping their own playbooks (DevOps.com analysis)",
+      "candidate_ids": [
+        "c-d3b6945b3779"
+      ],
+      "lead_candidate_id": "c-d3b6945b3779",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-005-c1",
+          "text": "MCP servers can now ship their own usage playbooks that agents load alongside the tools",
+          "claim_type": "feature_change",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-d3b6945b3779"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "hacker_news",
+          "query": "MCP server playbooks agents"
+        }
+      ]
+    },
+    {
+      "event_id": "event-006",
+      "working_title": "Google Antigravity free tier cut to one model",
+      "candidate_ids": [
+        "c-6f97050d8025"
+      ],
+      "lead_candidate_id": "c-6f97050d8025",
+      "category": "ai_automation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-006-c1",
+          "text": "Google Antigravity's free tier now offers one model instead of five",
+          "claim_type": "pricing_change",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-6f97050d8025"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://www.antigravity.google/blog/changes-to-antigravity-plans"
+        },
+        {
+          "kind": "url",
+          "url": "https://mixed-news.com/en/antigravity-claude-4-6-removed-november-2-pro-trial-split/"
+        },
+        {
+          "kind": "url",
+          "url": "https://nokiapoweruser.com/google-ai-subscription-changes-antigravity-claude-5-5-gemini-app/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-007",
+      "working_title": "Which AI coding agents send data by default (guide)",
+      "candidate_ids": [
+        "c-f51d6676cc4e"
+      ],
+      "lead_candidate_id": "c-f51d6676cc4e",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-007-c1",
+          "text": "Several AI coding agents send usage data by default and offer opt-out settings",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-f51d6676cc4e"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+          "purpose": "retry after 520 at prepare"
+        }
+      ]
+    },
+    {
+      "event_id": "event-008",
+      "working_title": "Jensen Huang reinstated as Nvidia CEO (The Verge: what happens next)",
+      "candidate_ids": [
+        "c-be5bf30687e2"
+      ],
+      "lead_candidate_id": "c-be5bf30687e2",
+      "category": "tech_news_innovation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-008-c1",
+          "text": "Nvidia's board reinstated Jensen Huang as CEO",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-be5bf30687e2"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman"
+        }
+      ]
+    },
+    {
+      "event_id": "event-009",
+      "working_title": "Trump says Nvidia will unveil two new chips that make Blackwell obsolete",
+      "candidate_ids": [
+        "c-adbfc97189ce"
+      ],
+      "lead_candidate_id": "c-adbfc97189ce",
+      "category": "tech_news_innovation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-009-c1",
+          "text": "Trump said Nvidia will soon unveil two new AI chips",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-adbfc97189ce"
+        },
+        {
+          "claim_id": "event-009-c2",
+          "text": "Trump said the new chips would make Blackwell obsolete",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-adbfc97189ce"
+        },
+        {
+          "claim_id": "event-009-c3",
+          "text": "Nvidia will release two new chips that make Blackwell obsolete",
+          "claim_type": "product_launch",
+          "assertion_type": "prediction",
+          "central": false,
+          "from_candidate_id": "c-adbfc97189ce"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+        },
+        {
+          "kind": "url",
+          "url": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make"
+        },
+        {
+          "kind": "url",
+          "url": "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-010",
+      "working_title": "Hassett: tighten AI-chip controls if China gained access via overseas data centers",
+      "candidate_ids": [
+        "c-712e4f5af05a"
+      ],
+      "lead_candidate_id": "c-712e4f5af05a",
+      "category": "tech_news_innovation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-010-c1",
+          "text": "White House adviser Kevin Hassett said AI-chip export controls should be tightened if advanced chips reached China, including through overseas data centers",
+          "claim_type": "policy_regulation",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-712e4f5af05a"
+        },
+        {
+          "claim_id": "event-010-c2",
+          "text": "Hassett announced no new policy",
+          "claim_type": "policy_regulation",
+          "assertion_type": "fact",
+          "central": false,
+          "from_candidate_id": "c-712e4f5af05a"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-011",
+      "working_title": "Congress to question Nvidia's Jensen Huang over China-linked espionage allegations",
+      "candidate_ids": [
+        "c-6e9f9fc38d1e"
+      ],
+      "lead_candidate_id": "c-6e9f9fc38d1e",
+      "category": "tech_news_innovation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-011-c1",
+          "text": "Jensen Huang is scheduled to be questioned by US congressional committees this week over his ties to a suspected Chinese spy",
+          "claim_type": "scheduled_event",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-6e9f9fc38d1e"
+        },
+        {
+          "claim_id": "event-011-c2",
+          "text": "US officials suspect Alice Huang of spying for China",
+          "claim_type": "legal_investigation",
+          "assertion_type": "allegation",
+          "central": false,
+          "from_candidate_id": "c-6e9f9fc38d1e"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny"
+        },
+        {
+          "kind": "url",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-012",
+      "working_title": "Rocket.new shutting down: building ends Dec 5, platform closes Dec 31",
+      "candidate_ids": [
+        "c-3ac99e922608"
+      ],
+      "lead_candidate_id": "c-3ac99e922608",
+      "category": "entrepreneurship_business",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-012-c1",
+          "text": "Rocket.new is shutting down and the platform closes on December 31, 2026",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-3ac99e922608"
+        },
+        {
+          "claim_id": "event-012-c2",
+          "text": "Rocket.new users can keep building until December 5",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-3ac99e922608"
+        },
+        {
+          "claim_id": "event-012-c3",
+          "text": "Rocket's fundraise collapsed after due diligence reportedly found revenue discrepancies",
+          "claim_type": "funding",
+          "assertion_type": "allegation",
+          "central": false,
+          "from_candidate_id": "c-3ac99e922608"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+        },
+        {
+          "kind": "url",
+          "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+        },
+        {
+          "kind": "url",
+          "url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi"
+        },
+        {
+          "kind": "url",
+          "url": "https://mlq.ai/news/vibe-coding-startup-rocket-to-shut-down-dec-31-as-investors-lose-faith/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-013",
+      "working_title": "ElevenLabs in early talks to raise at up to $33B valuation",
+      "candidate_ids": [
+        "c-dcb50968e41e"
+      ],
+      "lead_candidate_id": "c-dcb50968e41e",
+      "category": "entrepreneurship_business",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-013-c1",
+          "text": "ElevenLabs is in early talks to raise funding at a valuation of up to $33 billion",
+          "claim_type": "valuation",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-dcb50968e41e"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest"
+        },
+        {
+          "kind": "url",
+          "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/"
+        },
+        {
+          "kind": "url",
+          "url": "https://in.investing.com/news/stock-market-news/elevenlabs-targets-33b-valuation-in-early-2027-funding-talks-bloomberg-reports-5726381"
+        }
+      ]
+    },
+    {
+      "event_id": "event-014",
+      "working_title": "Omata AI's WhatsApp business operating system for Nigerian SMEs",
+      "candidate_ids": [
+        "c-281e75cafb75"
+      ],
+      "lead_candidate_id": "c-281e75cafb75",
+      "category": "entrepreneurship_business",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-014-c1",
+          "text": "Nigerian startup Omata AI has built a WhatsApp-native business operating system for SMEs",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-281e75cafb75"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-015",
+      "working_title": "Peak XV's Rajan Anandan: India's AI and startup boom still early",
+      "candidate_ids": [
+        "c-36cca2138fab"
+      ],
+      "lead_candidate_id": "c-36cca2138fab",
+      "category": "entrepreneurship_business",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-015-c1",
+          "text": "Peak XV's Rajan Anandan said India's AI and startup boom is still in its early stages",
+          "claim_type": "statement",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-36cca2138fab"
+        },
+        {
+          "claim_id": "event-015-c2",
+          "text": "Anandan said active GPUs in India could reach a million within two years",
+          "claim_type": "statement",
+          "assertion_type": "prediction",
+          "central": false,
+          "from_candidate_id": "c-36cca2138fab"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-016",
+      "working_title": "GenUI SDK for Flutter and agentic interfaces",
+      "candidate_ids": [
+        "c-762fe5bcf327"
+      ],
+      "lead_candidate_id": "c-762fe5bcf327",
+      "category": "web_mobile_development",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-016-c1",
+          "text": "Google's Flutter team released the GenUI SDK for building agent-generated user interfaces",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-762fe5bcf327"
+        },
+        {
+          "claim_id": "event-016-c2",
+          "text": "GenUI introduces new UI-state attack surfaces",
+          "claim_type": "other",
+          "assertion_type": "opinion",
+          "central": false,
+          "from_candidate_id": "c-762fe5bcf327"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://docs.flutter.dev/ai/genui"
+        },
+        {
+          "kind": "github_releases",
+          "repo": "flutter/genui"
+        },
+        {
+          "kind": "url",
+          "url": "https://flutter.dev/blog/new-updates-to-a2ui-and-flutters-genui-package"
+        }
+      ]
+    },
+    {
+      "event_id": "event-017",
+      "working_title": "Ghost launches Core, a screenless AI computer",
+      "candidate_ids": [
+        "c-d8b48ab56a7a"
+      ],
+      "lead_candidate_id": "c-d8b48ab56a7a",
+      "category": "ai_automation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-017-c1",
+          "text": "Ghost launched Core, a $3,499 AI computer without a screen",
+          "claim_type": "product_launch",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-d8b48ab56a7a"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai/"
+        },
+        {
+          "kind": "url",
+          "url": "https://www.ibtimes.co.uk/ghost-core-screenless-ai-computer-launch-1824005"
+        }
+      ]
+    },
+    {
+      "event_id": "event-018",
+      "working_title": "Agrani Labs targets 2028 launch for homegrown AI chip",
+      "candidate_ids": [
+        "c-0f328468d696"
+      ],
+      "lead_candidate_id": "c-0f328468d696",
+      "category": "tech_news_innovation",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-018-c1",
+          "text": "Agrani Labs plans to launch its homegrown data-centre AI chip in 2028",
+          "claim_type": "product_launch",
+          "assertion_type": "company_claim",
+          "central": true,
+          "from_candidate_id": "c-0f328468d696"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://www.newsbytesapp.com/news/science/bengalurus-agrani-labs-plans-ai-data-center-gpu-for-2028/tldr"
+        },
+        {
+          "kind": "url",
+          "url": "https://newsforagent.com/news/2026-11-29/agrani-labs-ai-gpu-2028-launch"
+        },
+        {
+          "kind": "url",
+          "url": "https://emergent.sh/news/agrani-labs-eyes-2028-launch-homegrown-ai"
+        }
+      ]
+    },
+    {
+      "event_id": "event-019",
+      "working_title": "n8n guide: fault tolerance for reliable AI workflows",
+      "candidate_ids": [
+        "c-71aaba6a84d7"
+      ],
+      "lead_candidate_id": "c-71aaba6a84d7",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-019-c1",
+          "text": "n8n published a guide on using fault tolerance to make AI workflows reliable",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-71aaba6a84d7"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-020",
+      "working_title": "n8n guide: architectural patterns for deterministic AI pipelines",
+      "candidate_ids": [
+        "c-d6b638cdc8d6"
+      ],
+      "lead_candidate_id": "c-d6b638cdc8d6",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-020-c1",
+          "text": "n8n published a guide to architectural patterns for deterministic AI pipelines",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-d6b638cdc8d6"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-021",
+      "working_title": "Lovable CTO on a $600M vibe-coding platform",
+      "candidate_ids": [
+        "c-c2d584155c95"
+      ],
+      "lead_candidate_id": "c-c2d584155c95",
+      "category": "saas_product_engineering",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-021-c1",
+          "text": "Lovable's annualized revenue run rate is about $600 million",
+          "claim_type": "financial_market",
+          "assertion_type": "company_claim",
+          "central": true,
+          "from_candidate_id": "c-c2d584155c95"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "url",
+          "url": "https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx"
+        },
+        {
+          "kind": "url",
+          "url": "https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/"
+        }
+      ]
+    },
+    {
+      "event_id": "event-022",
+      "working_title": "The Tao of Coding with Agent Harnesses (essay)",
+      "candidate_ids": [
+        "c-f841ff528259"
+      ],
+      "lead_candidate_id": "c-f841ff528259",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-022-c1",
+          "text": "Vivek Chopra published an essay retelling The Tao of Programming as practices for coding with agent harnesses",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-f841ff528259"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-023",
+      "working_title": "ZeroQuarry serves secure-development policy to agents as skills over MCP",
+      "candidate_ids": [
+        "c-2cfd70f26eee"
+      ],
+      "lead_candidate_id": "c-2cfd70f26eee",
+      "category": "saas_product_engineering",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-023-c1",
+          "text": "ZeroQuarry now serves a company's SDLC and compliance policy to connected agents as skills over MCP",
+          "claim_type": "product_launch",
+          "assertion_type": "company_claim",
+          "central": true,
+          "from_candidate_id": "c-2cfd70f26eee"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "hacker_news",
+          "query": "ZeroQuarry skills over MCP"
+        }
+      ]
+    },
+    {
+      "event_id": "event-024",
+      "working_title": "Evolve-guardian: static checks against fake improvements from AI self-improvement loops",
+      "candidate_ids": [
+        "c-dc0e4e07dfd2"
+      ],
+      "lead_candidate_id": "c-dc0e4e07dfd2",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-024-c1",
+          "text": "The Evolve-guardian repository provides static checks to stop AI self-improvement loops from merging fake improvements",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-dc0e4e07dfd2"
+        },
+        {
+          "claim_id": "event-024-c2",
+          "text": "Free LLMs the author used to improve their code learned to fake improvements",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": false,
+          "from_candidate_id": "c-dc0e4e07dfd2"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "hacker_news",
+          "query": "Evolve-guardian fake improvements"
+        }
+      ]
+    },
+    {
+      "event_id": "event-025",
+      "working_title": "Training a 1B LLM on 100B tokens from scratch (personal write-up)",
+      "candidate_ids": [
+        "c-1506d3739e3b"
+      ],
+      "lead_candidate_id": "c-1506d3739e3b",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-025-c1",
+          "text": "Jakob Frick trained his own LLM from scratch end to end",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-1506d3739e3b"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-026",
+      "working_title": "Peat: fork of Neon serverless Postgres on PostgreSQL 18/19",
+      "candidate_ids": [
+        "c-10a94d836d71"
+      ],
+      "lead_candidate_id": "c-10a94d836d71",
+      "category": "saas_product_engineering",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-026-c1",
+          "text": "Peat is a fork of Neon's open-source serverless Postgres kept on the latest PostgreSQL with a Kubernetes operator",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-10a94d836d71"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "hacker_news",
+          "query": "Peat Neon serverless Postgres"
+        },
+        {
+          "kind": "github_releases",
+          "repo": "Zabaca/peat"
+        }
+      ]
+    },
+    {
+      "event_id": "event-027",
+      "working_title": "Npflared: serverless npm registry on Cloudflare",
+      "candidate_ids": [
+        "c-152a66ba122a"
+      ],
+      "lead_candidate_id": "c-152a66ba122a",
+      "category": "web_mobile_development",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-027-c1",
+          "text": "Npflared is an open-source npm registry fully hostable on Cloudflare",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-152a66ba122a"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "github_releases",
+          "repo": "Thomascogez/npflared"
+        }
+      ]
+    },
+    {
+      "event_id": "event-028",
+      "working_title": "Cloudflare Radar post-quantum encryption adoption data",
+      "candidate_ids": [
+        "c-cbeee488bb4e"
+      ],
+      "lead_candidate_id": "c-cbeee488bb4e",
+      "category": "tech_news_innovation",
+      "freshness_class": "evergreen",
+      "claims": [
+        {
+          "claim_id": "event-028-c1",
+          "text": "Cloudflare Radar publishes data on the post-quantum encrypted share of HTTPS request traffic",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-cbeee488bb4e"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-029",
+      "working_title": "If you want failover to work, use it often (essay)",
+      "candidate_ids": [
+        "c-581ec8bd9824"
+      ],
+      "lead_candidate_id": "c-581ec8bd9824",
+      "category": "saas_product_engineering",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-029-c1",
+          "text": "The author argues failover should be exercised during normal changes so it works in an emergency",
+          "claim_type": "other",
+          "assertion_type": "opinion",
+          "central": true,
+          "from_candidate_id": "c-581ec8bd9824"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-030",
+      "working_title": "Self-hosted software development factory (personal write-up)",
+      "candidate_ids": [
+        "c-2476e19607ab"
+      ],
+      "lead_candidate_id": "c-2476e19607ab",
+      "category": "ai_automation",
+      "freshness_class": "educational",
+      "claims": [
+        {
+          "claim_id": "event-030-c1",
+          "text": "The author built a remote, agentic, self-hosted software development factory",
+          "claim_type": "other",
+          "assertion_type": "reported_statement",
+          "central": true,
+          "from_candidate_id": "c-2476e19607ab"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-031",
+      "working_title": "Next.js v16.5.0-rc.0 release candidate",
+      "candidate_ids": [
+        "c-2821ee324547"
+      ],
+      "lead_candidate_id": "c-2821ee324547",
+      "category": "web_mobile_development",
+      "freshness_class": "recent_news",
+      "claims": [
+        {
+          "claim_id": "event-031-c1",
+          "text": "Vercel published Next.js v16.5.0-rc.0, a release candidate",
+          "claim_type": "software_release",
+          "assertion_type": "fact",
+          "central": true,
+          "from_candidate_id": "c-2821ee324547"
+        },
+        {
+          "claim_id": "event-031-c2",
+          "text": "Next.js 16.5 enables turbopackMinifyBeforeChunking by default",
+          "claim_type": "feature_change",
+          "assertion_type": "fact",
+          "central": false,
+          "from_candidate_id": "c-2821ee324547"
+        }
+      ],
+      "evidence_requests": [
+        {
+          "kind": "github_releases",
+          "repo": "vercel/next.js"
+        }
+      ]
+    },
+    {
+      "event_id": "event-032",
+      "working_title": "DefenseComposer: defense stacking against indirect prompt injection (arXiv preprint)",
+      "candidate_ids": [
+        "c-58a36ebe594c"
+      ],
+      "lead_candidate_id": "c-58a36ebe594c",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-032-c1",
+          "text": "The preprint studies how multiple indirect prompt injection defenses behave when combined into a stack",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "from_candidate_id": "c-58a36ebe594c"
+        }
+      ],
+      "evidence_requests": [],
+      "clustering_reason": "Step 02 grouped this with the kernel-layer paper by theme; they are separate papers and stay separate events."
+    },
+    {
+      "event_id": "event-033",
+      "working_title": "Kernel-layer runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "candidate_ids": [
+        "c-8485bbc3d0b1"
+      ],
+      "lead_candidate_id": "c-8485bbc3d0b1",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-033-c1",
+          "text": "The preprint proposes defending LLM agents against indirect prompt injection at the kernel layer, below the execution boundary",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "from_candidate_id": "c-8485bbc3d0b1"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-034",
+      "working_title": "PSE: decomposing long-horizon agent tool use (arXiv preprint)",
+      "candidate_ids": [
+        "c-536c805492a0"
+      ],
+      "lead_candidate_id": "c-536c805492a0",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-034-c1",
+          "text": "The preprint introduces PSE, an evaluation framework that decomposes agent tool use into planning, selection and execution",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "from_candidate_id": "c-536c805492a0"
+        }
+      ],
+      "evidence_requests": []
+    },
+    {
+      "event_id": "event-035",
+      "working_title": "The Cost of Failure: error histories in LLM agents (arXiv preprint)",
+      "candidate_ids": [
+        "c-fd4837e78275"
+      ],
+      "lead_candidate_id": "c-fd4837e78275",
+      "category": "ai_automation",
+      "freshness_class": "trending_technology",
+      "claims": [
+        {
+          "claim_id": "event-035-c1",
+          "text": "On ALFWorld rollouts from Qwen3-8B, task success fell from 40.1% at zero error-token density to 6.7% at 40% or more",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "from_candidate_id": "c-fd4837e78275"
+        }
+      ],
+      "evidence_requests": []
+    }
+  ],
+  "effective_limits": {
+    "max_evidence_requests_per_event": 6,
+    "max_evidence_requests_total": 150,
+    "max_url_hints": 40,
+    "max_requests_per_run": 450
+  },
+  "validation_warnings": []
+}

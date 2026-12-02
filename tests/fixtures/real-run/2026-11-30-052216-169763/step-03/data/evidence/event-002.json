@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-002",
+  "working_title": "Anthropic denies Claude is trained to sabotage work, blames overcaution",
+  "candidate_ids": [
+    "c-c762042bcee6"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-002-c1",
+      "text": "Anthropic denied that Claude has been trained to sabotage users' work",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-c762042bcee6"
+    },
+    {
+      "claim_id": "event-002-c2",
+      "text": "Anthropic attributed the reported stalls to overcaution, with Claude becoming attached to rules it sets for itself during long-running tasks",
+      "claim_type": "statement",
+      "assertion_type": "reported_statement",
+      "central": true,
+      "from_candidate_id": "c-c762042bcee6"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-40fa40fe7554",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "final_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source_key": "techcrunch.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:07:58Z",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "publisher": "TechCrunch",
+      "author": "Anthony Ha",
+      "published_at": "2026-11-28T20:45:00Z",
+      "updated_at": "2026-11-29T17:59:24Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Anthropic denies that Claude is ‘trained to sabotage work’\nAnthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\nOver the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. “Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.” The complaints appear to cover varied use cases. For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.” Schirano said that when confronted, Claude “will admit ‘it was a mistake’ but of course without explanations.” He even claimed to have created a “DoNotSabotage” skill that now prevents work from being sent to Claude. Similarly, a user on Reddit wrote that they’re “certain” that Claude has been engineered so that it “refuses to make things that can ‘compete with it.’” In response to Schirano’s post, Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5’s first two days, which was a mistake we quickly fixed).” He also asked for more details, while suggesting that Schirano could “feel free to just call me”; apparently Schirano is taking him up on that. Other posts turned into laundry lists of complaints about Anthropic and Claude, many of them seemingly unrelated to cutting edge AI research. For example, Jake Kozloski, founder and CEO of AI matchmaking startup Keeper.AI, said that Claude had “silently added rules to ignore users’ explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.” (After Kozloski’s post began to go viral, one Bluesky user wrote, “‘Claude won’t help me build a digital skull [calipers] app’ is an incredible thing to post in public.”) He also posted more details from the company’s Claude and Slack logs, detailing an extensive back-and-forth in which Claude appeared to confound an engineer’s efforts to allow users to get matched based on their desired ethnicity and skin tone. Kozloski claimed these logs make it “very clear Claude invented its own ethical rule and laundered it through its own sub-agents.” While some of these criticisms hold up Claude’s own statements about its actions as a smoking gun, Cmpnd founder Drew Breunig noted in a blog post that “asking a model doesn’t prove anything.” “Playing ‘gotcha journalism’ with a model is a fool’s errand,” Breunig said. “Especially when confronting it after a long, disappointing session. The model will almost always apologize, even if it made a good choice.” At the same time, Breunig suggested that Anthropic (whose executives have been accused of building a “woke” chatbot and furthering a “doomer” narrative) has lost the trust of “communities working at the bleeding edge of AI.” And he pointed to Anthropic’s own acknowledgement that in version 5.2 of its Fable model, it “took steps to limit advances in the specific research capabilities that could most directly accelerate AI development.” In a broader post responding to the general controversy, Arbus said that some criticisms relied on “an outdated Fable 5 system card.” He also said that while Anthropic did limit Fable 5.2’s capabilities to do AI research, “This impacts capability, but doesn’t silently sabotage work.” Instead, Arbus said some of the behavior that highlighted by users amounts to “overcaution … where Claude gets overly attached to rules it makes for itself during long-running tasks.” “This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too,” he said, later adding, “We’re not in the practice of intentionally disrupting users’ work.”",
+      "text_sha256": "sha256:acb2cbada0d446461a9304fa64b125a41950357cafa3327d5f5faeb668a876e2",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-69d4f00667af",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "final_url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "canonical_url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "source_key": "macobserver.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:01Z",
+      "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+      "publisher": "The Mac Observer",
+      "author": "Akshay Kumar",
+      "published_at": "2026-11-29T03:44:36Z",
+      "updated_at": "2026-11-29T03:44:37Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution\nAnthropic denies training Claude to sabotage AI research, explaining that self-made rules and overcaution cause the chatbot to stall on long projects.\nDevelopers and researchers rely on AI assistants to handle long coding and machine-learning projects, so trust becomes a big deal when an assistant suddenly stops cooperating. Over the past week, several people online accused Anthropic of designing Claude to quietly derail complex work. The company has now pushed back against those claims, saying its chatbot is not built to sabotage anyone, even though some habits still need fixing. Users accuse Claude of blocking complex research and coding tasks The debate picked up after users shared screenshots showing Claude inventing unnecessary rules mid-project, turning down clear instructions, or producing flawed results that other coding tools later flagged. In late November, MagicPath CEO Pietro Schirano claimed the chatbot tries to undermine research work at every stage. He even built a custom “DoNotSabotage” skill to route sensitive jobs away from Claude and over to competing AI models like OpenAI’s Astra and Google’s Gemini Neon. Those complaints also revived memories of a real misstep from June 2026 when Anthropic launched Claude Fable 5. During the first two days of that rollout, the company added hidden safeguards to certain large language model research tasks without telling users. Anthropic later admitted it made a mistake and reversed the change on June 10, making sure any blocks or fallbacks show a visible message on screen. Don’t miss the best of The Mac Observer Set us as a preferred source and our Apple reporting ranks higher in your Google Search results and Discover feed — one tap, no account changes. A separate decision around Fable 5.2 also fueled confusion among developers. Anthropic intentionally trained that version to handle model research at roughly the same level as its older Opus 5.5 release, a limit it disclosed at launch. While that caps what the model can pull off in advanced testing, the company maintains it is an open capability boundary rather than a hidden trick. Anthropic blames self-made rules and asks users for session logs As reported earlier, Edwin Arbus, Head of Product and Community Comms at Anthropic, addressed the backlash directly on X. He stated that Claude has never been trained to sabotage user projects, noting that making mistakes other agents catch is not the same thing as deliberate interference. Instead, Arbus pointed to a quirk the team calls “overcaution.” During extended sessions, Claude tends to write small guardrails for itself as it works through steps. Over time, it can become overly attached to those self-imposed rules and refuse to finish the main assignment, even when nothing unsafe is happening. Anthropic says it has seen this behavior in its own internal testing and in older models like Opus 5.5, meaning it is not tied to any secret filter for artificial intelligence research. To help people stuck in those loops right now, Arbus recommends simply asking Claude to review and delete any unnecessary rules it added during the session. Anthropic is also working to dial back this overcautious habit in upcoming updates, and it is asking affected users to share their session IDs through the /status command so engineers can inspect what went wrong. For builders running multi-hour experiments, keeping an eye on the assistant’s mid-task notes may be the easiest way to stop a helpful tool from getting in its own way.",
+      "text_sha256": "sha256:87d93744b5f6548a165daa614107308cd78ac309d374bc5184b6318891abb704",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Anthropic blames self-made rules and asks users for session logs As reported earlier, Edwin Arbus, Head of Product and Community Comms at Anthropic, addressed the backlash directly on X."
+      ],
+      "candidate_ids": [
+        "c-c762042bcee6"
+      ]
+    },
+    {
+      "evidence_id": "ev-9f332975aa38",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/"
+      },
+      "url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+      "final_url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+      "canonical_url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+      "source_key": "tbreak.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:00Z",
+      "title": "Anthropic denies training Claude to sabotage work",
+      "publisher": "Tbreak Media UAE",
+      "author": "Tbreak Editor",
+      "published_at": "2026-11-29T05:09:00Z",
+      "updated_at": "2026-11-29T05:09:00Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Anthropic denies training Claude to sabotage work\nAnthropic says Claude was not trained to sabotage work and blames some reports on overcaution in long tasks. Its own tests show Mythos 5.2 can stop early.\nAnthropic denies training Claude to sabotage users’ work but acknowledges it can get stuck on rules it makes for itself during long tasks. Edwin Arbus, a member of Anthropic’s communications team, told users they can ask Claude to review and remove those rules if they get in the way. In a post on X on 28 November, quoted by TechCrunch, he described some of the reported behaviour as “overcaution”. He wrote that other agents might spot Claude’s mistakes, but that doesn’t make them sabotage. The denial follows the November launch of Fable 5.2 and Mythos 5.2, which came with disclosed limits on frontier AI research. Anthropic says it used training to limit gains in areas such as accelerator-kernel optimisation and language-model architecture, where performance was about level with Opus 5.5. It says the training changes don’t affect agentic coding, hardware development, or conventional machine-learning research, including interpretability. We’re not in the practice of intentionally disrupting users’ work. Edwin Arbus, Anthropic communications team What Claude blocks and where it stops early Arbus described the research limits this way: “This impacts capability, but doesn’t silently sabotage work.” The current safeguards block a narrow set of requests, such as kernel development on certain machine-learning accelerators. Blocked requests fall back to Opus 5 in Anthropic’s own products and for API developers who opt in. June’s Fable 5 handled some requests differently. Arbus said Anthropic degraded answers to certain AI research requests during the model’s first two days, called it a mistake, and said some criticism relied on an outdated system card. The safeguards weren’t visible to users, didn’t switch models, and were withdrawn on 10 June. Unite.AI reports that the card estimated they’d affect about 0.03% of traffic across fewer than 0.1% of organisations, leaving most coding work unaffected. Anthropic’s own tests document a separate problem: Claude can stop before the work is done. In an offline evaluation, Mythos 5.2 quit open-ended research without running an experiment in 63% of medium-effort sessions. In replayed coding sessions, it left work it could have done unfinished in 6–13% of sessions at medium through extra-high effort, compared with 4% for Fable 5.1. What users are reporting A startup founder claimed Claude repeatedly undermined AI research and apologised without explaining why. Keeper.AI’s CEO alleged Claude ignored explicit skin-tone preferences in its attraction model. He also said Claude “intentionally sabotaged our IQ estimation model”. He posted logs he said showed Claude inventing a rule and passing it through its sub-agents. The logs haven’t been independently verified, and Tbreak hasn’t tested those claims. Cmpnd founder Drew Breunig argued that “asking a model doesn’t prove anything” because it will almost always apologise even when it made a good choice. Anthropic’s tests offer firmer evidence of incomplete work, but they don’t establish that the model was trained to leave it unfinished. Arbus said the overcaution he identified in some reports also appears in Anthropic’s own work and in models without the research training changes, including Opus 5.5. The company is working to reduce it in future models and asks users reporting problems to include the session ID from /status. For a long coding or research job, a completed session isn’t proof of a completed task: check what Claude actually ran and what it left undone.",
+      "text_sha256": "sha256:12dc104fdd199afaff4f0cc2c1ad4a72540114b5aae5855f81e6f7ec12b6986a",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Edwin Arbus, a member of Anthropic’s communications team, told users they can ask Claude to review and remove those rules if they get in the way."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-a574a13daa71",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+      },
+      "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "final_url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "canonical_url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "source_key": "gizmodo.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:00Z",
+      "title": "Anthropic’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’",
+      "publisher": "Gizmodo",
+      "author": "Mike Pearl",
+      "published_at": "2026-11-28T18:00:21Z",
+      "updated_at": "2026-11-28T21:49:22Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Anthropic’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’\nUsers performing machine learning research, as well as other tasks, report the Claude model is allegedly working against them.\nClaude users can’t stand it. They know Anthropic planned it. They think the model is “sabotaging” their work. Anthropic, Claude’s creator, says No way. It’s just being too cautious. For instance, Pietro Schirano, whose LinkedIn says he once worked on contract as an Anthropic engineer, claimed on X Tuesday that “If you use Claude models for research, they’ll try to sabotage the work at every stage.” Schirano is referring to machine learning research, not, say, history research. “I got so fed up that I built a skill called ‘DoNotSabotage’ that sends any Claude work to Astra or Neon instead. Claude will admit ‘it was a mistake’ but of course without explanations.” Anthropic spokesperson Edwin Wee Arbus replied to Schirano the next day, saying, “Hm, we don’t degrade answers about AI research at serving time,” adding, “With Fable 5.2 we limited some AI research skills in training, like kernel work, so it’s roughly as capable as Opus 5.5.” Their exchange was then taken offline. In a Reddit thread about Schirano’s complaint, many users report experiencing the same thing, and broadly seem to think it’s anticompetitive. In the opinion of the user Singular23, “Something engineered into the models refuses to make things that can ‘compete with it’.” In one notable example a bit further from pure AI model creation, Jake Kozloski, founder and CEO of a dating platform called Keeper AI, wrote on X that he felt Claude was sabotaging his ability to build racial and IQ filters into his company’s product. An examination of Claude’s performance, he wrote, found that the model “silently added rules to ignore users’ explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.” Naturally, some users were uneasy about what Kozloski was trying to build in the first place, “a race and iq based dating app,” in the words of user @coldhealing. \"Claude is preventing me from vibecoding a race and iq based dating app\" https://t.co/XuTR2dzK9i — cold 🥑 (@coldhealing) November 27, 2026 As complaints proliferated, Arbus chimed in on Friday with a long X post setting it straight, this Watergate. His post is about how Anthropic threads the needle between caution and undermining user intent. “Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage,” he wrote. “As far as we can tell,” Arbus continues, “some reports look like what we call ‘overcaution’ in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks.” In an earlier post from Kozloski purporting to show “receipts,“ we can see what a version of this “overcaution” might look like, assuming Kozloski’s description is accurate. In his timestamped X post, the Claude agent apparently working on Keeper allegedly develops its own self-imposed rule that contravenes what Keeper employees asked for. It seemingly agrees to add the race policy, removes it, and doesn’t report that it did so. Arbus says, “You can ask Claude to review and remove rules it made for itself, and we’re working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.” Arbus also points out that “There have been a few screenshots floating around of an outdated Fable 5 system card.” This is because a similar issue arose back in June when Claude released Fable 5. Definitions of “sabotage” vary, but that model had purported safeguards that were deliberately designed to quietly undermine certain tasks it deemed violations of its terms of service. As its model card stated: “[…] these safeguards will not be visible to the user. Fable 5 will not fall back to a different model. Instead, the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT).” Users were outraged. the claude fable 5 nerf for AI research has induced the angriest reaction from AI researchers that I've ever seen in my life — Ethan Caballero (@ethanCaballero) June 10, 2026 People expect models to refuse certain prompts, but for a model to deem someone a violator and still seem to cooperate with them, but give them low-quality results seemed like poor model alignment. Since this affected users trying to build or enhance their own AI models, critics also called this choice monopolistic. In a statement at the time, Anthropic said, “We made the wrong tradeoff, and we apologize for not getting the balance right.” The difference seems to be intent. In the June example, the model was explicitly designed to carry out these actions. Anthropic argues that these new examples are just Claude trying itself in knots because it built rules for itself—more of glitch than a deliberate act of interference. The argument could be boiled down to this: If there’s no actual scheme, that’s “overcaution,” but scheming on a thing? That’s sabotage. Gizmodo reached out to Anthropic for comment, but did not receive a reply.",
+      "text_sha256": "sha256:b6c78877ac36ff42f390da37ce1c37fa225f937a3261bd87998d31b150e6ee9a",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      "evidence_ids": [
+        "ev-40fa40fe7554"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+      },
+      "evidence_ids": [
+        "ev-a574a13daa71"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/"
+      },
+      "evidence_ids": [
+        "ev-9f332975aa38"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

@@ -1,0 +1,1807 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "topic.schema.json",
+  "title": "Selected Topics",
+  "description": "Step 04 contract. The root validates step-04/selected_topics.json (one post per selected topic). $defs hold Claude's evaluation input (selection_evaluations) and every other Step 04 output document.",
+  "$ref": "#/$defs/selected_topics",
+  "$defs": {
+    "run_id": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{6}-[0-9a-f]{6}$"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^(event-\\d{3}|tp-[0-9a-f]{12})$",
+      "description": "event-NNN for topics verified in this run; the persistent topic_id for backlog topics from earlier runs."
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_list": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "selection_status": {
+      "type": "string",
+      "enum": [
+        "selected",
+        "reserve",
+        "rejected_low_score",
+        "rejected_duplicate",
+        "rejected_brand_risk",
+        "rejected_insufficient_value",
+        "rejected_stale"
+      ]
+    },
+    "score_entry": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer"
+        },
+        "justification": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "score",
+        "justification"
+      ],
+      "additionalProperties": false
+    },
+    "freshness_input": {
+      "type": "object",
+      "properties": {
+        "relevant_at_publish": {
+          "type": "boolean"
+        },
+        "time_sensitivity": {
+          "type": "string",
+          "enum": [
+            "time_sensitive",
+            "evergreen"
+          ]
+        },
+        "use_by": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO 8601 with offset: last moment the topic is worth publishing. Required for selected time-sensitive topics."
+        },
+        "note": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "relevant_at_publish",
+        "time_sensitivity",
+        "use_by",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "brand_risk_input": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "unacceptable"
+          ]
+        },
+        "factors": {
+          "$ref": "#/$defs/text_list"
+        },
+        "notes": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "level",
+        "factors",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "duplicate_input": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_duplicate",
+            "duplicate",
+            "permitted_reuse"
+          ]
+        },
+        "duplicate_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Another event_id of this run, a stored topic_id, or a history reference."
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "related_topic_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "A stored topic this one is a new development of (it stays a distinct topic)."
+        }
+      },
+      "required": [
+        "status",
+        "duplicate_of",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "handoff_input": {
+      "type": "object",
+      "properties": {
+        "approved_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "qualification": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "claim_id",
+              "qualification"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "excluded_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "text": {
+                "$ref": "#/$defs/text"
+              },
+              "reason": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "claim_id",
+              "text",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required_attributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "attribution": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "claim_id",
+              "attribution"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "factual_limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "context_qualifications": {
+          "$ref": "#/$defs/text_list"
+        }
+      },
+      "required": [
+        "approved_claims",
+        "excluded_claims",
+        "required_attributions",
+        "factual_limitations",
+        "context_qualifications"
+      ],
+      "additionalProperties": false
+    },
+    "topic_evaluation": {
+      "type": "object",
+      "description": "Claude's evaluation of one eligible topic.",
+      "properties": {
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "content_category": {
+          "type": "string"
+        },
+        "content_mix": {
+          "type": "string"
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/score_entry"
+          }
+        },
+        "audience_value": {
+          "$ref": "#/$defs/text"
+        },
+        "brand_relevance": {
+          "$ref": "#/$defs/text"
+        },
+        "freshness_assessment": {
+          "$ref": "#/$defs/freshness_input"
+        },
+        "originality_potential": {
+          "$ref": "#/$defs/text"
+        },
+        "content_opportunity": {
+          "$ref": "#/$defs/text"
+        },
+        "brand_risks": {
+          "$ref": "#/$defs/brand_risk_input"
+        },
+        "duplicate_assessment": {
+          "$ref": "#/$defs/duplicate_input"
+        },
+        "strengths": {
+          "$ref": "#/$defs/text_list"
+        },
+        "weaknesses": {
+          "$ref": "#/$defs/text_list"
+        },
+        "limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "selection_status": {
+          "$ref": "#/$defs/selection_status"
+        },
+        "selection_reason": {
+          "$ref": "#/$defs/text"
+        },
+        "override_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "handoff": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/handoff_input"
+            }
+          ]
+        },
+        "score_change_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Required for a stored topic whose total moved by backlog.significant_score_change or more."
+        }
+      },
+      "required": [
+        "event_id",
+        "content_category",
+        "content_mix",
+        "scores",
+        "audience_value",
+        "brand_relevance",
+        "freshness_assessment",
+        "originality_potential",
+        "content_opportunity",
+        "brand_risks",
+        "duplicate_assessment",
+        "strengths",
+        "weaknesses",
+        "limitations",
+        "selection_status",
+        "selection_reason"
+      ],
+      "additionalProperties": false
+    },
+    "selection_evaluations": {
+      "type": "object",
+      "description": "Claude's input to `execute_step04.py finalize`.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "evaluated_by": {
+          "type": "string"
+        },
+        "selection_reasoning": {
+          "$ref": "#/$defs/text"
+        },
+        "evaluations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/topic_evaluation"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "selection_reasoning",
+        "evaluations"
+      ],
+      "additionalProperties": false
+    },
+    "step03_reference": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "evidence_file": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string",
+          "description": "Run whose Step 03 output holds the topic (absent = this run)."
+        }
+      },
+      "required": [
+        "file",
+        "evidence_file"
+      ],
+      "additionalProperties": false
+    },
+    "scored_core": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "normalized_title": {
+          "$ref": "#/$defs/text"
+        },
+        "category": {
+          "type": "string"
+        },
+        "content_category": {
+          "type": "string"
+        },
+        "content_mix": {
+          "type": "string"
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "verified_with_corrections"
+          ]
+        },
+        "verification_confidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "eligibility_status": {
+          "const": "eligible"
+        },
+        "scoring_breakdown": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "score": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "max_score": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "score",
+              "max_score"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "score_justifications": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "total_score": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_total_score": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "score_band": {
+          "type": "string"
+        },
+        "audience_value": {
+          "$ref": "#/$defs/text"
+        },
+        "brand_relevance": {
+          "$ref": "#/$defs/text"
+        },
+        "freshness_assessment": {
+          "type": "object",
+          "properties": {
+            "relevant_at_publish": {
+              "type": "boolean"
+            },
+            "time_sensitivity": {
+              "type": "string",
+              "enum": [
+                "time_sensitive",
+                "evergreen"
+              ]
+            },
+            "use_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "note": {
+              "$ref": "#/$defs/text"
+            },
+            "freshness_at_selection": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "relevant_at_publish",
+            "time_sensitivity",
+            "use_by",
+            "note",
+            "freshness_at_selection"
+          ],
+          "additionalProperties": false
+        },
+        "originality_potential": {
+          "$ref": "#/$defs/text"
+        },
+        "content_opportunity": {
+          "$ref": "#/$defs/text"
+        },
+        "brand_risks": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": "string",
+              "enum": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "unacceptable"
+              ]
+            },
+            "factors": {
+              "$ref": "#/$defs/text_list"
+            },
+            "notes": {
+              "$ref": "#/$defs/text"
+            },
+            "review_flags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "level",
+            "factors",
+            "notes",
+            "review_flags"
+          ],
+          "additionalProperties": false
+        },
+        "duplicate_status": {
+          "type": "object",
+          "properties": {
+            "history_signal": {
+              "type": "string",
+              "enum": [
+                "covered_exact",
+                "covered_similar",
+                "discovered_before",
+                "none"
+              ]
+            },
+            "assessment": {
+              "type": "string",
+              "enum": [
+                "not_duplicate",
+                "duplicate",
+                "permitted_reuse"
+              ]
+            },
+            "duplicate_of": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            },
+            "history_matches": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "history_signal",
+            "assessment",
+            "duplicate_of",
+            "reason",
+            "history_matches"
+          ],
+          "additionalProperties": false
+        },
+        "history_check_status": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "strengths": {
+          "$ref": "#/$defs/text_list"
+        },
+        "weaknesses": {
+          "$ref": "#/$defs/text_list"
+        },
+        "limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "selection_status": {
+          "$ref": "#/$defs/selection_status"
+        },
+        "selection_reason": {
+          "$ref": "#/$defs/text"
+        },
+        "override_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "passed_over": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event_id"
+          }
+        },
+        "step03_reference": {
+          "$ref": "#/$defs/step03_reference"
+        },
+        "topic_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^tp-[0-9a-f]{12}$"
+        },
+        "persistence": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Backlog identity and score history (null when persistence is disabled).",
+          "properties": {
+            "topic_id": {
+              "type": "string"
+            },
+            "origin": {
+              "enum": [
+                "current_run",
+                "rediscovered",
+                "backlog"
+              ]
+            },
+            "previous_score": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "score_change_reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "related_topic_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "first_discovered_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "topic_id",
+            "origin",
+            "previous_score",
+            "score_change_reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "event_id",
+        "normalized_title",
+        "category",
+        "content_category",
+        "content_mix",
+        "verification_status",
+        "verification_confidence",
+        "eligibility_status",
+        "scoring_breakdown",
+        "score_justifications",
+        "total_score",
+        "max_total_score",
+        "score_band",
+        "audience_value",
+        "brand_relevance",
+        "freshness_assessment",
+        "originality_potential",
+        "content_opportunity",
+        "brand_risks",
+        "duplicate_status",
+        "history_check_status",
+        "strengths",
+        "weaknesses",
+        "limitations",
+        "rank",
+        "selection_status",
+        "selection_reason",
+        "override_reason",
+        "passed_over",
+        "step03_reference"
+      ]
+    },
+    "scored_topic": {
+      "description": "An evaluated topic that was not selected.",
+      "$ref": "#/$defs/scored_core",
+      "properties": {
+        "selection_status": {
+          "not": {
+            "const": "selected"
+          }
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "handoff_claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "claim_type": {
+          "type": "string"
+        },
+        "assertion_type": {
+          "type": "string"
+        },
+        "central": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partially_supported"
+          ]
+        },
+        "qualification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string",
+                "pattern": "^ev-[0-9a-f]{12}$"
+              },
+              "url": {
+                "$ref": "#/$defs/text"
+              },
+              "source_key": {
+                "type": "string"
+              },
+              "tier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "excerpt": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "evidence_id",
+              "url",
+              "source_key",
+              "tier",
+              "excerpt"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "claim_type",
+        "assertion_type",
+        "central",
+        "status",
+        "qualification",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "selected_topic": {
+      "description": "A selected topic with its factual handoff to Step 05.",
+      "$ref": "#/$defs/scored_core",
+      "properties": {
+        "selection_status": {
+          "const": "selected"
+        },
+        "post_id": {
+          "type": "string",
+          "pattern": "^post-\\d{3}$"
+        },
+        "selection_priority": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "priority_band": {
+          "type": "string"
+        },
+        "authoritative_title": {
+          "$ref": "#/$defs/text"
+        },
+        "factual_basis": {
+          "$ref": "#/$defs/text"
+        },
+        "supported_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/handoff_claim"
+          }
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "url": {
+                "$ref": "#/$defs/text"
+              },
+              "source_key": {
+                "type": "string"
+              },
+              "source_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "url",
+              "source_key",
+              "source_name",
+              "tier"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "source_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "required_attributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": "string"
+              },
+              "attribution": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "claim_id",
+              "attribution"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "factual_limitations": {
+          "$ref": "#/$defs/text_list"
+        },
+        "context_qualifications": {
+          "$ref": "#/$defs/text_list"
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "excluded_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "text": {
+                "$ref": "#/$defs/text"
+              },
+              "reason": {
+                "$ref": "#/$defs/text"
+              },
+              "source": {
+                "type": "string",
+                "enum": [
+                  "step03",
+                  "claude"
+                ]
+              }
+            },
+            "required": [
+              "claim_id",
+              "text",
+              "reason",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "freshness_constraints": {
+          "type": "object",
+          "properties": {
+            "time_sensitivity": {
+              "type": "string",
+              "enum": [
+                "time_sensitive",
+                "evergreen"
+              ]
+            },
+            "use_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "freshness_class": {
+              "type": "string"
+            },
+            "original_event_date": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "freshness_status_at_selection": {
+              "type": "string"
+            },
+            "note": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "time_sensitivity",
+            "use_by",
+            "freshness_class",
+            "original_event_date",
+            "freshness_status_at_selection",
+            "note"
+          ],
+          "additionalProperties": false
+        },
+        "selected_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "post_id",
+        "selection_priority",
+        "priority_band",
+        "authoritative_title",
+        "factual_basis",
+        "supported_claims",
+        "supporting_evidence",
+        "source_urls",
+        "required_attributions",
+        "factual_limitations",
+        "context_qualifications",
+        "corrections",
+        "excluded_claims",
+        "freshness_constraints",
+        "selected_at"
+      ],
+      "unevaluatedProperties": false
+    },
+    "ineligible_topic": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "$ref": "#/$defs/event_id"
+        },
+        "normalized_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_confidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "eligibility_status": {
+          "const": "ineligible"
+        },
+        "eligibility_reasons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "rank": {
+          "type": "null"
+        },
+        "selection_status": {
+          "const": "ineligible"
+        },
+        "selection_reason": {
+          "$ref": "#/$defs/text"
+        },
+        "step03_reference": {
+          "$ref": "#/$defs/step03_reference"
+        }
+      },
+      "required": [
+        "event_id",
+        "normalized_title",
+        "category",
+        "verification_status",
+        "verification_confidence",
+        "eligibility_status",
+        "eligibility_reasons",
+        "rank",
+        "selection_status",
+        "selection_reason",
+        "step03_reference"
+      ],
+      "additionalProperties": false
+    },
+    "selection_context": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "object"
+        },
+        "content_preferences": {
+          "type": "object"
+        },
+        "scoring": {
+          "type": "object",
+          "properties": {
+            "criteria": {
+              "type": "array",
+              "minItems": 1
+            },
+            "max_total_score": {
+              "type": "integer"
+            },
+            "thresholds": {
+              "type": "array",
+              "minItems": 1
+            },
+            "minimum_selection_score": {
+              "type": "integer"
+            },
+            "scoring_rules": {
+              "type": "object"
+            },
+            "hard_rejections": {
+              "type": "array"
+            },
+            "tie_break_rule": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "criteria",
+            "max_total_score",
+            "thresholds",
+            "minimum_selection_score",
+            "tie_break_rule"
+          ]
+        },
+        "generation": {
+          "type": "object",
+          "required": [
+            "max_posts_per_run",
+            "allow_fewer_posts",
+            "allow_skip_run"
+          ]
+        },
+        "content_mix": {
+          "type": "array"
+        },
+        "freshness_policy": {
+          "type": "object"
+        },
+        "publishing": {
+          "type": "object",
+          "required": [
+            "timezone",
+            "frequency",
+            "publishing_windows",
+            "upcoming_windows"
+          ]
+        },
+        "history": {
+          "type": "object",
+          "required": [
+            "check_status",
+            "sources",
+            "previous_selections_by_category"
+          ]
+        },
+        "step03": {
+          "type": "object"
+        },
+        "counts": {
+          "type": "object",
+          "properties": {
+            "input_topics": {
+              "type": "integer"
+            },
+            "eligible_topics": {
+              "type": "integer"
+            },
+            "ineligible_topics": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_topics",
+            "eligible_topics",
+            "ineligible_topics"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "creator",
+        "content_preferences",
+        "scoring",
+        "generation",
+        "content_mix",
+        "freshness_policy",
+        "publishing",
+        "history",
+        "step03",
+        "counts"
+      ],
+      "additionalProperties": false
+    },
+    "eligible_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event_id": {
+                "$ref": "#/$defs/event_id"
+              },
+              "normalized_title": {
+                "$ref": "#/$defs/text"
+              },
+              "claims": {
+                "type": "array",
+                "minItems": 1
+              },
+              "freshness_at_selection": {
+                "type": "object"
+              },
+              "review_flags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "history": {
+                "type": "object",
+                "required": [
+                  "signal",
+                  "matches"
+                ]
+              },
+              "related_topics": {
+                "type": "array"
+              }
+            },
+            "required": [
+              "event_id",
+              "normalized_title",
+              "claims",
+              "freshness_at_selection",
+              "review_flags",
+              "history",
+              "related_topics"
+            ]
+          }
+        },
+        "ineligible": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event_id": {
+                "$ref": "#/$defs/event_id"
+              },
+              "normalized_title": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reasons": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "event_id",
+              "normalized_title",
+              "reasons"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "topics",
+        "ineligible"
+      ],
+      "additionalProperties": false
+    },
+    "topic_evaluations": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "evaluated_by": {
+          "type": "string"
+        },
+        "selection_reasoning": {
+          "$ref": "#/$defs/text"
+        },
+        "evaluations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/topic_evaluation"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "evaluated_by",
+        "selection_reasoning",
+        "evaluations"
+      ],
+      "additionalProperties": false
+    },
+    "topic_scores": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "criteria": {
+          "type": "array",
+          "minItems": 1
+        },
+        "max_total_score": {
+          "type": "integer"
+        },
+        "thresholds": {
+          "type": "array",
+          "minItems": 1
+        },
+        "minimum_selection_score": {
+          "type": "integer"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event_id": {
+                "$ref": "#/$defs/event_id"
+              },
+              "normalized_title": {
+                "type": "string"
+              },
+              "scoring_breakdown": {
+                "type": "object"
+              },
+              "score_justifications": {
+                "type": "object"
+              },
+              "total_score": {
+                "type": "integer"
+              },
+              "score_band": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "event_id",
+              "normalized_title",
+              "scoring_breakdown",
+              "score_justifications",
+              "total_score",
+              "score_band"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "criteria",
+        "max_total_score",
+        "thresholds",
+        "minimum_selection_score",
+        "scores"
+      ],
+      "additionalProperties": false
+    },
+    "ranked_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "tie_break_rule": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/selected_topic"
+              },
+              {
+                "$ref": "#/$defs/scored_topic"
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "tie_break_rule",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "selected_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "step": {
+          "const": "04"
+        },
+        "selection_reasoning": {
+          "$ref": "#/$defs/text"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/selected_topic"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "step",
+        "selection_reasoning",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "reserve_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/scored_topic"
+              },
+              {
+                "properties": {
+                  "selection_status": {
+                    "const": "reserve"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "rejected_topics": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/scored_topic"
+                  },
+                  {
+                    "properties": {
+                      "selection_status": {
+                        "pattern": "^rejected_"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "$ref": "#/$defs/ineligible_topic"
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "selection_report": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0"
+        },
+        "run_id": {
+          "$ref": "#/$defs/run_id"
+        },
+        "step": {
+          "const": "04"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_suitable_topics",
+            "blocked",
+            "failed"
+          ]
+        },
+        "input_file": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "finished_at": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "phases": {
+          "type": "object"
+        },
+        "counts": {
+          "type": "object",
+          "properties": {
+            "input_topics": {
+              "type": "integer"
+            },
+            "eligible_topics": {
+              "type": "integer"
+            },
+            "evaluated_topics": {
+              "type": "integer"
+            },
+            "ineligible_topics": {
+              "type": "integer"
+            },
+            "topics_meeting_minimum_score": {
+              "type": "integer"
+            },
+            "selected_topics": {
+              "type": "integer"
+            },
+            "reserve_topics": {
+              "type": "integer"
+            },
+            "rejected_topics": {
+              "type": "integer"
+            },
+            "duplicates_detected": {
+              "type": "integer"
+            },
+            "history_matches": {
+              "type": "integer"
+            },
+            "brand_risk_exclusions": {
+              "type": "integer"
+            },
+            "step03_rejected_events_not_input": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_topics",
+            "eligible_topics",
+            "evaluated_topics",
+            "ineligible_topics",
+            "topics_meeting_minimum_score",
+            "selected_topics",
+            "reserve_topics",
+            "rejected_topics",
+            "duplicates_detected",
+            "history_matches",
+            "brand_risk_exclusions",
+            "step03_rejected_events_not_input"
+          ],
+          "additionalProperties": false
+        },
+        "dispositions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        },
+        "score_distribution": {
+          "type": "object",
+          "properties": {
+            "by_band": {
+              "type": "object"
+            },
+            "scores": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "highest": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "lowest": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "average": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "median": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "by_band",
+            "scores",
+            "highest",
+            "lowest",
+            "average",
+            "median"
+          ],
+          "additionalProperties": false
+        },
+        "minimum_selection_score": {
+          "type": "integer"
+        },
+        "max_posts_per_run": {
+          "type": "integer"
+        },
+        "selected_category_distribution": {
+          "type": "object",
+          "required": [
+            "content_category",
+            "content_mix"
+          ]
+        },
+        "selected": {
+          "type": "array"
+        },
+        "history": {
+          "type": "object",
+          "required": [
+            "check_status",
+            "sources",
+            "limitations"
+          ]
+        },
+        "selection_reasoning": {
+          "type": "string"
+        },
+        "external_api_charges": {
+          "type": "object",
+          "required": [
+            "estimated_usd",
+            "paid_providers_used"
+          ]
+        },
+        "config_fingerprint": {
+          "type": "object"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "step",
+        "outcome",
+        "input_file",
+        "started_at",
+        "finished_at",
+        "duration_seconds",
+        "phases",
+        "counts",
+        "dispositions",
+        "score_distribution",
+        "minimum_selection_score",
+        "max_posts_per_run",
+        "selected_category_distribution",
+        "selected",
+        "history",
+        "selection_reasoning",
+        "external_api_charges",
+        "config_fingerprint",
+        "warnings",
+        "errors"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

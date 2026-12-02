@@ -1,0 +1,2211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content.schema.json",
+  "title": "Post Content (Step 07)",
+  "description": "Root: content.json, the written content of one post and the creative briefs Step 08 produces assets from. $defs: content_drafts (Claude's input to finalize), draft, writing_context, writing_report.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "content_id",
+    "run_id",
+    "post_id",
+    "event_id",
+    "topic_id",
+    "strategy_id",
+    "format_decision_id",
+    "publishing_format",
+    "content_status",
+    "publishing_ready",
+    "history_check_status",
+    "persistence",
+    "created_at"
+  ],
+  "properties": {
+    "post_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "format_decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publishing_format": {
+      "enum": [
+        "text",
+        "image",
+        "multi_image",
+        "video",
+        "document",
+        "article"
+      ]
+    },
+    "content_status": {
+      "enum": [
+        "ready",
+        "blocked"
+      ]
+    },
+    "blocked_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "content_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "approach",
+        "claim_ids"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approach": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        }
+      }
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "used",
+        "text",
+        "approach"
+      ],
+      "properties": {
+        "used": {
+          "type": "boolean"
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approach": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "hashtags": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^#[A-Za-z][A-Za-z0-9]*$"
+      }
+    },
+    "source_urls": {
+      "$ref": "#/$defs/texts"
+    },
+    "source_attributions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/source_attribution"
+      }
+    },
+    "claim_content_mapping": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/mapping_entry"
+      }
+    },
+    "visual_assets": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/visual_asset"
+      }
+    },
+    "carousel": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/carousel"
+        }
+      ]
+    },
+    "video": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/video"
+        }
+      ]
+    },
+    "resource": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/resource"
+        }
+      ]
+    },
+    "creative_briefs": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/creative_brief"
+      }
+    },
+    "required_brand_assets": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/brand_asset"
+      }
+    },
+    "fallback_requirements": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/fallback_requirements"
+        }
+      ]
+    },
+    "content_quality_review": {
+      "$ref": "#/$defs/content_quality_review"
+    },
+    "history_assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topic_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "strategy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalized_topic_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "selected_format": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "creative_asset_subtype": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "approved_claim_references": {
+      "$ref": "#/$defs/claim_ids"
+    },
+    "factual_limitations": {
+      "type": "array"
+    },
+    "excluded_claims": {
+      "type": "array"
+    },
+    "required_attributions": {
+      "type": "array"
+    },
+    "required_assets": {
+      "type": "array"
+    },
+    "platform_constraints": {
+      "type": "object"
+    },
+    "outstanding_validation_requirements": {
+      "$ref": "#/$defs/texts"
+    },
+    "history_check_status": {
+      "enum": [
+        "complete",
+        "partial"
+      ]
+    },
+    "persistence": {
+      "type": "object"
+    },
+    "publishing_ready": {
+      "const": false
+    },
+    "generation_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "files": {
+      "type": "object"
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "texts": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "mapping_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segment_id",
+        "location",
+        "statement",
+        "statement_type",
+        "claim_id",
+        "evidence_ids",
+        "source_urls",
+        "attribution",
+        "attribution_text",
+        "limitation"
+      ],
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement_type": {
+          "enum": [
+            "verified_fact",
+            "reported_statement",
+            "company_statement",
+            "research_finding",
+            "benchmark",
+            "illustrative_example",
+            "technical_explanation",
+            "recommendation",
+            "interpretation",
+            "prediction",
+            "allegation"
+          ],
+          "description": "benchmark and research_finding must record their limitation (test conditions, sample, who measured); company_statement is the company's claim, attributed; illustrative_example is an explanatory example, never presented as a reported fact"
+        },
+        "claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "text_element": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "element_id",
+        "role",
+        "text",
+        "claim_ids"
+      ],
+      "properties": {
+        "element_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "role": {
+          "enum": [
+            "headline",
+            "subheading",
+            "label",
+            "body",
+            "data_label",
+            "footer",
+            "attribution",
+            "cta"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        }
+      }
+    },
+    "brand_asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "brand",
+        "asset_type",
+        "purpose",
+        "authenticity_required",
+        "preferred_source",
+        "usage_restrictions"
+      ],
+      "properties": {
+        "brand": {
+          "type": "string",
+          "minLength": 1
+        },
+        "asset_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authenticity_required": {
+          "type": "boolean"
+        },
+        "preferred_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "usage_restrictions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "image_content_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "main_subject",
+        "environment",
+        "visual_concept",
+        "objects",
+        "actions_or_relationships",
+        "audience_response",
+        "rendering",
+        "factual_restrictions",
+        "text_exclusions",
+        "brand_asset_requirements"
+      ],
+      "properties": {
+        "main_subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "environment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visual_concept": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objects": {
+          "$ref": "#/$defs/texts"
+        },
+        "actions_or_relationships": {
+          "$ref": "#/$defs/texts"
+        },
+        "audience_response": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rendering": {
+          "enum": [
+            "photorealistic",
+            "illustration",
+            "either"
+          ]
+        },
+        "factual_restrictions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "text_exclusions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "brand_asset_requirements": {
+          "$ref": "#/$defs/texts"
+        }
+      }
+    },
+    "creative_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "asset_type",
+        "expected_output",
+        "purpose",
+        "communication_objective",
+        "visual_subject",
+        "information_to_communicate",
+        "text_locations",
+        "important_labels",
+        "visual_hierarchy",
+        "relationships",
+        "diagrams",
+        "brand_assets",
+        "illustrations",
+        "authentic_source_assets",
+        "visual_references",
+        "creative_direction",
+        "factual_restrictions",
+        "accessibility",
+        "generation_constraints",
+        "image_content_brief",
+        "text_in_visual",
+        "reader_takeaway",
+        "caption_only_information",
+        "excluded_information"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "asset_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_output": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "file_format",
+            "count",
+            "notes"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "file_format": {
+              "type": "string",
+              "minLength": 1
+            },
+            "count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "communication_objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visual_subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "information_to_communicate": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "text_in_visual": {
+          "enum": [
+            "none",
+            "minimal",
+            "structured"
+          ],
+          "description": "How much text the visual carries, from the Step 06 subtype: none (an editorial image or illustration that speaks for itself), minimal (a short headline, name, date or number) or structured (the labels an infographic, diagram, chart or carousel page needs)."
+        },
+        "text_locations": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "important_labels": {
+          "$ref": "#/$defs/texts"
+        },
+        "visual_hierarchy": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "relationships": {
+          "$ref": "#/$defs/texts"
+        },
+        "diagrams": {
+          "$ref": "#/$defs/texts"
+        },
+        "brand_assets": {
+          "$ref": "#/$defs/texts"
+        },
+        "illustrations": {
+          "$ref": "#/$defs/texts"
+        },
+        "authentic_source_assets": {
+          "$ref": "#/$defs/texts"
+        },
+        "visual_references": {
+          "$ref": "#/$defs/texts"
+        },
+        "creative_direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "factual_restrictions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "accessibility": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "generation_constraints": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "route",
+            "synthetic_imagery_allowed",
+            "notes"
+          ],
+          "properties": {
+            "route": {
+              "$ref": "#/$defs/texts"
+            },
+            "synthetic_imagery_allowed": {
+              "type": "boolean"
+            },
+            "notes": {
+              "$ref": "#/$defs/texts"
+            }
+          }
+        },
+        "image_content_brief": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/image_content_brief"
+            }
+          ]
+        },
+        "reader_takeaway": {
+          "type": "string",
+          "minLength": 1,
+          "description": "what the reader should understand after seeing this asset"
+        },
+        "caption_only_information": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "supporting information that belongs in the caption, not in this asset"
+        },
+        "excluded_information": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "information deliberately left out of this asset"
+        },
+        "information_plan": {
+          "description": "Infographics only (null for other assets): the information sufficiency analysis. What a reader needs to understand the story from the image alone, where each answer goes, and the three-level structure the image is built on.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/information_plan"
+            }
+          ]
+        }
+      }
+    },
+    "visual_asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "title",
+        "purpose",
+        "independent_value",
+        "subjects",
+        "alt_text",
+        "text_elements"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independent_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjects": {
+          "$ref": "#/$defs/texts"
+        },
+        "alt_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text_elements": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text_element"
+          }
+        }
+      }
+    },
+    "carousel_page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page_number",
+        "page_role",
+        "objective",
+        "heading",
+        "supporting_text",
+        "required_data",
+        "visual_concept",
+        "illustration_or_diagram",
+        "claim_ids",
+        "authentic_assets"
+      ],
+      "properties": {
+        "page_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_role": {
+          "enum": [
+            "cover",
+            "content",
+            "close"
+          ]
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supporting_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required_data": {
+          "$ref": "#/$defs/texts"
+        },
+        "visual_concept": {
+          "type": "string",
+          "minLength": 1
+        },
+        "illustration_or_diagram": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        },
+        "authentic_assets": {
+          "$ref": "#/$defs/texts"
+        }
+      }
+    },
+    "carousel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "document_title",
+        "alt_text",
+        "pages",
+        "page_count_note"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alt_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/carousel_page"
+          }
+        },
+        "page_count_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "video_scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene_id",
+        "objective",
+        "duration_seconds",
+        "narration",
+        "on_screen_text",
+        "visual_content",
+        "motion_type",
+        "motion_description",
+        "transition",
+        "required_assets",
+        "claim_ids"
+      ],
+      "properties": {
+        "scene_id": {
+          "type": "string",
+          "pattern": "^scene-[0-9]{2}$"
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "narration": {
+          "type": "string"
+        },
+        "on_screen_text": {
+          "type": "string"
+        },
+        "visual_content": {
+          "type": "string",
+          "minLength": 1
+        },
+        "motion_type": {
+          "enum": [
+            "programmatic_motion_graphics",
+            "animated_infographic",
+            "authentic_product_demo",
+            "ai_generated_footage",
+            "sourced_footage"
+          ]
+        },
+        "motion_description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "required_assets": {
+          "$ref": "#/$defs/texts"
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/claim_ids"
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "video_title",
+        "objective",
+        "full_script",
+        "scenes",
+        "voiceover_script",
+        "subtitles",
+        "sound_direction",
+        "closing_scene",
+        "alt_text"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "video_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "full_script": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scenes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/video_scene"
+          }
+        },
+        "voiceover_script": {
+          "type": "string"
+        },
+        "subtitles": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scene_id",
+              "text"
+            ],
+            "properties": {
+              "scene_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "sound_direction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "closing_scene": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alt_text": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "resource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "title",
+        "why_it_matters",
+        "insights",
+        "takeaway"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why_it_matters": {
+          "type": "string",
+          "minLength": 1
+        },
+        "insights": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "takeaway": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "fallback_requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format_id",
+        "publishing_format",
+        "adaptation",
+        "reusable_elements",
+        "caption_revalidation_required"
+      ],
+      "properties": {
+        "format_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publishing_format": {
+          "enum": [
+            "text",
+            "image",
+            "multi_image",
+            "video",
+            "document",
+            "article"
+          ]
+        },
+        "adaptation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reusable_elements": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "caption_revalidation_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "review_aspect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "passed",
+        "note"
+      ],
+      "properties": {
+        "passed": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "content_quality_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checks",
+        "revisions_made",
+        "residual_issues"
+      ],
+      "properties": {
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "factual_accuracy",
+            "claim_attribution",
+            "originality",
+            "audience_relevance",
+            "professional_tone",
+            "readability",
+            "hook_effectiveness",
+            "message_clarity",
+            "content_structure",
+            "caption_visual_consistency",
+            "format_compatibility",
+            "unnecessary_repetition",
+            "unsupported_claims",
+            "generic_ai_patterns",
+            "creative_brief_completeness",
+            "brand_safety",
+            "why_it_matters_explained",
+            "non_technical_clarity",
+            "information_usefulness",
+            "reader_takeaway"
+          ],
+          "properties": {
+            "factual_accuracy": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "claim_attribution": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "originality": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "audience_relevance": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "professional_tone": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "readability": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "hook_effectiveness": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "message_clarity": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "content_structure": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "caption_visual_consistency": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "format_compatibility": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "unnecessary_repetition": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "unsupported_claims": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "generic_ai_patterns": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "creative_brief_completeness": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "brand_safety": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "why_it_matters_explained": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "non_technical_clarity": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "information_usefulness": {
+              "$ref": "#/$defs/review_aspect"
+            },
+            "reader_takeaway": {
+              "$ref": "#/$defs/review_aspect"
+            }
+          }
+        },
+        "revisions_made": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "issue",
+              "change"
+            ],
+            "properties": {
+              "issue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "change": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "residual_issues": {
+          "$ref": "#/$defs/texts"
+        }
+      }
+    },
+    "source_attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_id",
+        "attribution",
+        "source_name",
+        "url"
+      ],
+      "properties": {
+        "claim_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "draft": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "post_id",
+        "format_decision_id",
+        "publishing_format",
+        "content_status",
+        "blocked_reason",
+        "history_assessment"
+      ],
+      "properties": {
+        "post_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format_decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publishing_format": {
+          "enum": [
+            "text",
+            "image",
+            "multi_image",
+            "video",
+            "document",
+            "article"
+          ]
+        },
+        "content_status": {
+          "enum": [
+            "ready",
+            "blocked"
+          ]
+        },
+        "blocked_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hook": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "approach",
+            "claim_ids"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "approach": {
+              "type": "string",
+              "minLength": 1
+            },
+            "claim_ids": {
+              "$ref": "#/$defs/claim_ids"
+            }
+          }
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cta": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "used",
+            "text",
+            "approach"
+          ],
+          "properties": {
+            "used": {
+              "type": "boolean"
+            },
+            "text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "approach": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "hashtags": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "string",
+            "pattern": "^#[A-Za-z][A-Za-z0-9]*$"
+          }
+        },
+        "source_urls": {
+          "$ref": "#/$defs/texts"
+        },
+        "source_attributions": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/source_attribution"
+          }
+        },
+        "claim_content_mapping": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/mapping_entry"
+          }
+        },
+        "visual_assets": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/visual_asset"
+          }
+        },
+        "carousel": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/carousel"
+            }
+          ]
+        },
+        "video": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/video"
+            }
+          ]
+        },
+        "resource": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/resource"
+            }
+          ]
+        },
+        "creative_briefs": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/creative_brief"
+          }
+        },
+        "required_brand_assets": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/brand_asset"
+          }
+        },
+        "fallback_requirements": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/fallback_requirements"
+            }
+          ]
+        },
+        "content_quality_review": {
+          "$ref": "#/$defs/content_quality_review"
+        },
+        "history_assessment": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "text"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "maxItems": 0
+              },
+              "creative_briefs": {
+                "maxItems": 0
+              },
+              "carousel": {
+                "type": "null"
+              },
+              "video": {
+                "type": "null"
+              },
+              "resource": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "image"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "creative_briefs": {
+                "minItems": 1
+              },
+              "carousel": {
+                "type": "null"
+              },
+              "video": {
+                "type": "null"
+              },
+              "resource": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "multi_image"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "minItems": 2
+              },
+              "creative_briefs": {
+                "minItems": 2
+              },
+              "carousel": {
+                "type": "null"
+              },
+              "video": {
+                "type": "null"
+              },
+              "resource": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "document"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "maxItems": 0
+              },
+              "creative_briefs": {
+                "minItems": 1
+              },
+              "carousel": {
+                "$ref": "#/$defs/carousel"
+              },
+              "video": {
+                "type": "null"
+              },
+              "resource": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "video"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "maxItems": 0
+              },
+              "creative_briefs": {
+                "minItems": 1
+              },
+              "carousel": {
+                "type": "null"
+              },
+              "video": {
+                "$ref": "#/$defs/video"
+              },
+              "resource": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publishing_format": {
+                "const": "article"
+              },
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_assets": {
+                "maxItems": 0
+              },
+              "creative_briefs": {
+                "maxItems": 0
+              },
+              "carousel": {
+                "type": "null"
+              },
+              "video": {
+                "type": "null"
+              },
+              "resource": {
+                "$ref": "#/$defs/resource"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "content_status": {
+                "const": "blocked"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "blocked_reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "content_status": {
+                "const": "ready"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "post_id",
+              "format_decision_id",
+              "publishing_format",
+              "content_status",
+              "blocked_reason",
+              "content_title",
+              "hook",
+              "caption",
+              "cta",
+              "hashtags",
+              "source_urls",
+              "source_attributions",
+              "claim_content_mapping",
+              "visual_assets",
+              "carousel",
+              "video",
+              "resource",
+              "creative_briefs",
+              "required_brand_assets",
+              "fallback_requirements",
+              "content_quality_review",
+              "history_assessment"
+            ]
+          }
+        }
+      ]
+    },
+    "content_drafts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "run_id",
+        "written_by",
+        "drafts"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "written_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "drafts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/draft"
+          }
+        }
+      }
+    },
+    "writing_context": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "run_id",
+        "generated_at",
+        "writing_policy",
+        "platform_constraints",
+        "history",
+        "posts",
+        "not_processed",
+        "limits"
+      ]
+    },
+    "writing_report": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "run_id",
+        "step",
+        "outcome",
+        "started_at",
+        "finished_at",
+        "duration_seconds",
+        "counts",
+        "posts",
+        "not_processed",
+        "history_check_status",
+        "external_api_charges",
+        "warnings",
+        "errors"
+      ],
+      "properties": {
+        "outcome": {
+          "enum": [
+            "success",
+            "success_with_warnings",
+            "no_work",
+            "no_content_written",
+            "failed"
+          ]
+        },
+        "counts": {
+          "type": "object",
+          "required": [
+            "prepared_posts",
+            "written",
+            "blocked",
+            "not_processed"
+          ]
+        }
+      }
+    },
+    "information_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "story_type",
+        "central_message",
+        "questions",
+        "structure",
+        "standalone_test"
+      ],
+      "properties": {
+        "story_type": {
+          "type": "string",
+          "minLength": 3,
+          "description": "the kind of story, in words (e.g. security incident, product launch, research finding); it drives the structure, not a template"
+        },
+        "central_message": {
+          "type": "string",
+          "minLength": 10
+        },
+        "questions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "what",
+            "why",
+            "how",
+            "who",
+            "impact",
+            "action",
+            "evidence"
+          ],
+          "properties": {
+            "what": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "why": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "how": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "who": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "impact": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "action": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            },
+            "evidence": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "relevant",
+                "placement",
+                "answer",
+                "text_locations",
+                "reason"
+              ],
+              "properties": {
+                "relevant": {
+                  "type": "boolean",
+                  "description": "does this question matter for this topic"
+                },
+                "placement": {
+                  "enum": [
+                    "visual",
+                    "caption",
+                    "omitted"
+                  ]
+                },
+                "answer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "the answer, from approved claims only"
+                },
+                "text_locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "the asset's text locations that carry the answer (placement visual)"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "why it goes there, or why it is left out"
+                }
+              }
+            }
+          }
+        },
+        "structure": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "level",
+              "section",
+              "purpose",
+              "visual",
+              "text_locations"
+            ],
+            "properties": {
+              "level": {
+                "enum": [
+                  "primary",
+                  "secondary",
+                  "supporting"
+                ]
+              },
+              "section": {
+                "type": "string",
+                "minLength": 2
+              },
+              "purpose": {
+                "type": "string",
+                "minLength": 10,
+                "description": "what this section makes the reader understand"
+              },
+              "visual": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "the diagram, chart, comparison or illustration and what it explains; null when the section is text only"
+              },
+              "text_locations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "standalone_test": {
+          "type": "string",
+          "minLength": 20,
+          "description": "what a reader understands from the image alone, without the caption"
+        }
+      }
+    }
+  }
+}

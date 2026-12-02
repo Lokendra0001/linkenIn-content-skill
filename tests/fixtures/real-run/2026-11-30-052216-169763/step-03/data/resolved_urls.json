@@ -1,0 +1,1137 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:01:43Z",
+  "updated_at": "2026-11-30T06:08:06Z",
+  "candidates": [
+    {
+      "candidate_id": "c-82b0ec896d53",
+      "title": "Tanium launches AgentSight to boost visibility and control of AI agents",
+      "source_name": "디지털투데이",
+      "publisher_url": "https://www.digitaltoday.co.kr",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVVEdFVQWVlodXFmWnRZVklMRzVYQWJYZEhHdmJYbHBjblNNcEthclZxS0VYTm1SWGJqY1NBM0FmYjBWTzEyZloyQ2JaQ1Y0Yk1FdGJEVGFRblNmWDVfMU0weVlWaFlCT2ZYOFB1c1BpVVdUa1IzNF8zM0RRcGR4X2VUNVFJZ0xTTG9FVk9mT2dXQlB0ekJpWnFoam9OOEU3RG9pMlJGWUZtV2x4RTlTcm9DTHplSFcz?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "error",
+          "url": "https://www.digitaltoday.co.kr",
+          "detail": "feed discovery inconclusive (network)"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "error",
+          "url": "https://www.digitaltoday.co.kr/?s=Tanium+launches+AgentSight+to+boost+visibility+and+control+of+AI+agents&feed=rss2",
+          "detail": "http_error HTTP 403"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://www.digitaltoday.co.kr",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Tanium+launches+AgentSight+to+boost+visibility+and+control+of+AI+agents&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-1ae6fd8728ae",
+      "title": "Google Unveils Ask AdMob, Agent Skills, and MCP Server: Securing Agentic App Monetization Pipelines + Video",
+      "source_name": "Howl.Link",
+      "publisher_url": "https://t.co",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90Tmc1NEFqOW1DZEl4SnMxbW5KNVQwN0xsRU5tNXBkaUppeUVWZ25LVjI5eFRjT3A5Mks4?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Google+Unveils+Ask+AdMob%2C+Agent+Skills%2C+and+MCP+Server%3A+Securing+Agentic+App+Monetization+Pipelines+%2B+Video&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": [
+        "publisher URL is missing or a link shortener: publisher site unknown"
+      ]
+    },
+    {
+      "candidate_id": "c-d3b6945b3779",
+      "title": "MCP Servers Now Carry Their Own Playbooks, and That Changes How Agents Use Tools",
+      "source_name": "DevOps.com",
+      "publisher_url": "https://devops.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzN3UEwzLXl0Q2M4S01uTUZCTUs0bGVLdExweUdQUF9VejB6dmZ0dDRjbzJ0WkZySEkyN3Vlczl0bFlPXzBiNmJSN25rclhkMFFjb1JSY1RmV2RkaHR1ZVFZY3NYdmZhZUFEWlhhTDBYa29tdDNVV3FCU18ySnFvMW9SZ2dSZUlucUE3ZW50X1VmcFpQMUtMbHIxUWJ6NzQ?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://devops.com/mcp-servers-now-carry-their-own-playbooks-and-that-changes-how-agents-use-tools",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_feed",
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "matched",
+          "url": "https://devops.com/feed.xml",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-f6ece461d8d1",
+      "title": "Google DeepMind Chief Says Recent AI Performance Gains Were Achieved by AI Itself",
+      "source_name": "BigGo Finance",
+      "publisher_url": "https://finance.biggo.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://finance.biggo.com",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://finance.biggo.com/?s=Google+DeepMind+Chief+Says+Recent+AI+Performance+Gains+Were+Achieved+by+AI+Itself&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://finance.biggo.com",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Google+DeepMind+Chief+Says+Recent+AI+Performance+Gains+Were+Achieved+by+AI+Itself&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-bcd21b08b504",
+      "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+      "source_name": "shattered.io",
+      "publisher_url": "https://shattered.io",
+      "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "canonical_url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "final_url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_news_sitemap",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "disallowed_by_robots",
+          "url": "https://shattered.io",
+          "detail": "robots.txt disallows fetching"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "disallowed_by_robots",
+          "url": "https://shattered.io/?s=DeepMind+Credits+Self-Improving+AI+for+4+Gemini+Releases&feed=rss2",
+          "detail": "robots.txt disallows fetching"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "matched",
+          "url": "https://shattered.io",
+          "detail": "news:title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-44658ce82e92",
+      "title": "DeepMind Says AI Self-Improvement Helped Accelerate Gemini's Rapid Progress",
+      "source_name": "Dawan Africa",
+      "publisher_url": "https://www.dawan.africa",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0N6X01WckdRQVk2eERicFAyR3hYVk9PUENsMERRRjhGbDBSelVEVnhLRjEwNUtqYWhEWWMzdUd6clpILWVzbVJVbGQteUFEQ09uaXhDMFZHOWh2TXFPcnFaOEV3NkhjME41alAwcHhCdXV4MnJxX2ZyU0NWbTlvM0JIM1g0UTJpNkdXbnN6VUxmZ1NRcVNqWlFSdmkyYUdkUzVsX0N2Yw?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "canonical_url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "final_url": "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_feed",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "matched",
+          "url": "https://www.dawan.africa/rss.xml",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-c762042bcee6",
+      "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+      "source_name": "The Mac Observer",
+      "publisher_url": "https://www.macobserver.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "canonical_url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "final_url": "https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_feed",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "matched",
+          "url": "https://www.macobserver.com/feed/",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-9a450f542f11",
+      "title": "Tech Insight: Gemini's recent performance leap driven by AI self-improvement",
+      "source_name": "디지털투데이",
+      "publisher_url": "https://www.digitaltoday.co.kr",
+      "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3cxRW85VDlxdi1DZnJYNHFHa1Mtd2xwSjZFUy12M0ZqelhncEQzOEpqT3k2NmlZcjBURDBsbl9wQ1lqVzNuaUJicFJqOGpQaHlBcTljbGF1b2llRU9UUDcwSjJ4dmJ2QlpvS1YtQ0JFTUNqOXR0RUVEQVpfeTRsSTN3ZHJfVnd1QnQ2LVBmLXNETnUxeHlHdDRFbC15a01Zd1dqRHRPTUhQLU5tcHdKbDJLNThqLUIzVHg2Ng?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "error",
+          "url": "https://www.digitaltoday.co.kr",
+          "detail": "feed discovery inconclusive (network)"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "error",
+          "url": "https://www.digitaltoday.co.kr/?s=Tech+Insight%3A+Gemini%27s+recent+performance+leap+driven+by+AI+self-improvement&feed=rss2",
+          "detail": "http_error HTTP 403"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://www.digitaltoday.co.kr",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Tech+Insight%3A+Gemini%27s+recent+performance+leap+driven+by+AI+self-improvement&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-6f97050d8025",
+      "title": "Google Antigravity’s Free Tier Drops From 5 Models to 1",
+      "source_name": "FourWeekMBA",
+      "publisher_url": "https://fourweekmba.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJxM0V2Y1ViMHNpNGYzSUUyZUhVMDdnWERqcWYtYTU5aFNaUnFVUE80V040ZTMtUXdibnIxaDR5UmZHcDNMbGJDNnFIZGF2S2RWdElXYUx4ZkRXVjkydG9nSzY3bzRIcEl2Mk9qeVEyLTJTUGZKNEM1VWNqRVZ0aGp2Y0QtR2xySnc?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "error",
+          "url": "https://fourweekmba.com",
+          "detail": "feed discovery inconclusive (network)"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "error",
+          "url": "https://fourweekmba.com/?s=Google+Antigravity%E2%80%99s+Free+Tier+Drops+From+5+Models+to+1&feed=rss2",
+          "detail": "http_error HTTP 403"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://fourweekmba.com",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Google+Antigravity%E2%80%99s+Free+Tier+Drops+From+5+Models+to+1&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-f51d6676cc4e",
+      "title": "Which AI coding agents send your data by default and how to opt out",
+      "source_name": "Pasquale Pillitteri",
+      "publisher_url": "https://pasqualepillitteri.it",
+      "discovery_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0oydGpocTZfWW50T2VnZ3RZeExEWmJmWHNYLVluSUVhcjJZX1JNOTRVQXdyWlpIRG9oVUE3YXZpcm1QTlE0enRHbnpyTVN0ZV9ucFNjTEN6SC1NNVdqNC00M1F1Z04yNkt5a3dlbGZlOV80OGJpRjVla0RBNUdNTlppOFlocGZsMlJvTTN0V2tQMDA?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://pasqualepillitteri.it/en/news/37782/ai-coding-agents-send-data-by-default-opt-out",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_news_sitemap",
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://pasqualepillitteri.it",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://pasqualepillitteri.it/?s=Which+AI+coding+agents+send+your+data+by+default+and+how+to+opt+out&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "matched",
+          "url": "https://pasqualepillitteri.it",
+          "detail": "news:title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-be5bf30687e2",
+      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+      "source_name": "The Verge",
+      "publisher_url": "https://www.theverge.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://www.theverge.com/rss/index.xml",
+          "detail": "best title match 0.409 of 10 entries"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://www.theverge.com/?s=Nvidia+CEO+Jensen+Huang+is+back.+What+happens+next%3F&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://www.theverge.com",
+          "detail": "41 entries; best title 0.345, best slug 0.0"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Nvidia+CEO+Jensen+Huang+is+back.+What+happens+next%3F&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-adbfc97189ce",
+      "title": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete'",
+      "source_name": "BigGo Finance",
+      "publisher_url": "https://finance.biggo.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUjhoVkQzSDBCVlJTQzl5bm40ZkFKa0RDb2ZJcl8tN2Y3Z2JqbzVyNU5pdld0YXlLMFRlWXBFS1FrNlZqM2Y3bUE3ZWFsc0JiamFPdVJFWEJYZElUUWpET1gycWIyckdQeHdMbW9LUUFfZlhJSUE?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://finance.biggo.com",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://finance.biggo.com/?s=Trump+Says+Nvidia+to+Unveil+Two+New+AI+Chips%2C+Warns+Blackwell+Will+Be+%27Obsolete%27&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://finance.biggo.com",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Trump+Says+Nvidia+to+Unveil+Two+New+AI+Chips%2C+Warns+Blackwell+Will+Be+%27Obsolete%27&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-712e4f5af05a",
+      "title": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers",
+      "source_name": "Superpower Daily",
+      "publisher_url": "https://superpowerdaily.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOam1YUWFPemh5N0RzNlhvbXVFbnNfQVdFMFBqV2htaEpJMkNZWTZyRWliTnBIaW93NXpOVTZydFpaN25IMGlOaE85YkFQUENUNGRQVTl5TVNDSWluU1Z1MlNidFBtNzQwUE1UZXZfZnByWm5OSVE5aGhrUFlwR2t3b09LOGtlS3BmYzFNYm40ZW9acF9hMkoxd0J4TGNpY3JTbGlvY1N6dHhoekFGOTd5UUVORm52WGpaNnA1NHJxZm56a3JfU1pDcQ?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "canonical_url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "final_url": "https://superpowerdaily.com/posts/hassett-urges-tighter-ai-chip-controls-if-china-has-gained-access-through-overseas-data-centers",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_feed",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "matched",
+          "url": "https://superpowerdaily.com/rss.xml",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-6e9f9fc38d1e",
+      "title": "US Congress to question Nvidia chief on China-linked espionage allegations",
+      "source_name": "Malay Mail",
+      "publisher_url": "https://www.malaymail.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjZubm5QQW1PVUtNbUlhR3B6S1FHbW52U1pZSkZkME5XVDlNTXc0NUwxc19IYmdVaUF4dGtPNU9qcGdMVzJERXYwR0NoNFplcmhjel8ydENUVTIwYzRlRjlDVGV0OGlwWjlJcFRweDJUQmh3bEFVY2NXd2JuTWRTaHZpU0gyQWlYRjNwdzZReG0wTkxMSDczbTA3blJaZXFVVUE4T1oxQXFfSkladHllWFh5dGVlcUwxUjVOQmRXMkJLTlRWVlU2UNIBzgFBVV95cUxQejZHY1FMTFIwVTZNeVRmVDVGSUowYjdTMGJGX2l0dmpfRHlQTk1kZ3hqQTdZY3VtMmdjNldjUnQ1UWg1OEJ3WjA4OXVRMndtbkJXU3VLVVpzNC1aQ0luMVF0OXB1M0lYaVF4TWFoOURIUlJEV0kweUc0UEhoc0t1UlpzVlo0MmhiNnJZcUdINzdydlRyVk9Vbm9Tb1JOWE9qVFVNNHVDYWZQQVBQZEZWQTdYV2NueW9BbmhGbno2dWQ5WjVIZDYwLXdIUWpOdw?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://www.malaymail.com",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://www.malaymail.com/?s=US+Congress+to+question+Nvidia+chief+on+China-linked+espionage+allegations&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://www.malaymail.com",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=US+Congress+to+question+Nvidia+chief+on+China-linked+espionage+allegations&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-3ac99e922608",
+      "title": "Rocket.new is shutting down and users have until December 5 to keep building",
+      "source_name": "Startup Fortune",
+      "publisher_url": "https://startupfortune.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjZPVUVOXzhJUnBEUlo4V1JUTzF5ZHZDWHhwZDFyWEhWejgxbjh6QmNxZTV6VHdoWm1OYVRzUTFhRlBtUWRWdThHMU5JZWRzLTZGY0w2YzZsSXNUTnpESWcwa2UwYWRJdDB0NzZBUzhibnVCbnZCRG5JMGpuWkpIblA0M3lIVTdGNEcwYnBmc0l5MGZvWTEtRUtmdHRwbkwwaUp0S3BB?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "canonical_url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "final_url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_site_search",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://startupfortune.com/feed/",
+          "detail": "best title match 0.343 of 10 entries"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "matched",
+          "url": "https://startupfortune.com/?s=Rocket.new+is+shutting+down+and+users+have+until+December+5+to+keep+building&feed=rss2",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-dcb50968e41e",
+      "title": "ElevenLabs weighs raising new funding at a valuation of up to $33 billion",
+      "source_name": "jawlah.co",
+      "publisher_url": "https://jawlah.co",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Gby1VWWxjbE1JbzJjV3J2dkFLM1dhOGNlSXJsd3c5ZHdYemo3ZGRvRm1IZXVsZWRHZkNTWTQ2OA?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://jawlah.co",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "error",
+          "url": "https://jawlah.co/?s=ElevenLabs+weighs+raising+new+funding+at+a+valuation+of+up+to+%2433+billion&feed=rss2",
+          "detail": "http_error HTTP 403"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://jawlah.co",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=ElevenLabs+weighs+raising+new+funding+at+a+valuation+of+up+to+%2433+billion&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        },
+        {
+          "method": "claude_url_hint",
+          "status": "rejected",
+          "url": "https://jawlah.co/en/68814",
+          "detail": "page title 'شركة ElevenLabs تدرس جمع تمويل جديد بتقييم يصل إلى 33 مليار دولار | Jawlah' does not match (score 0.39)"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-281e75cafb75",
+      "title": "Nigeria’s Omata AI turns WhatsApp into a business operating system for SMEs",
+      "source_name": "- Disrupt Africa",
+      "publisher_url": "https://disruptafrica.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXBORUFhQ1hTTEdfNGpIV0liMnhEMUVVVFQwR2c4Tk5BX0w3TUNieGRLejFCRHBhbGtpUUVqNC1ial9BV3Z4SW9VNlAxTDhwajFsYkNlSDZlTnR3U1JvdjVCWVFZSmZMZV80RUlqZVItZGh1dEk1akl2Nng4NXRaSzViODl1ekZmSkI2bE5LM25JU04tM3JFSFFwT3RTajRCQlplU01rZ3pDMXh6NG92bTJn?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+      "canonical_url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/",
+      "final_url": "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/?utm_source=rss&utm_medium=rss&utm_campaign=nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_feed",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "matched",
+          "url": "https://disruptafrica.com/feed/",
+          "detail": "title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-36cca2138fab",
+      "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
+      "source_name": "Business Standard",
+      "publisher_url": "https://www.business-standard.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5",
+      "original_url_initial": null,
+      "resolved_url": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
+      "canonical_url": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
+      "final_url": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
+      "resolution_status": "resolved",
+      "resolution_method": "publisher_news_sitemap",
+      "page_title_match": 1.0,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://www.business-standard.com",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://www.business-standard.com/?s=India%27s+AI%2C+startup+boom+still+in+early+stages%2C+says+Peak+XV%27s+Anandan&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "matched",
+          "url": "https://www.business-standard.com",
+          "detail": "news:title match 1.0"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-762fe5bcf327",
+      "title": "GenUI SDK for Flutter Orchestrates Real-Time Agentic Interfaces While Introducing New UI-State Attack Surfaces + Video",
+      "source_name": "Howl.Link",
+      "publisher_url": "https://t.co",
+      "discovery_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qcGhfZkRDRGZhWlZreEZXa25QTk9tc1RBT0xYaXFxUmRwX1NOeUx4dDBabGF0QU9TeHQ0?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=GenUI+SDK+for+Flutter+Orchestrates+Real-Time+Agentic+Interfaces+While+Introducing+New+UI-State+Attack+Surfaces+%2B+Video&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": [
+        "publisher URL is missing or a link shortener: publisher site unknown"
+      ]
+    },
+    {
+      "candidate_id": "c-d8b48ab56a7a",
+      "title": "Ghost launches Core, an AI computer without a screen",
+      "source_name": "Denkstrom",
+      "publisher_url": "https://denkstrom.org",
+      "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVW5YTzFyTEJiMHhNTV9CNXZ5ZFV4X0VaRXhyT3V0YWZwTkpIWW9kdnNiVnQ2X3Z2UFQ0al9tWVl3d21LYTdrN245aUxTUTFxOUhkelpfN0VjdFRhWk5TRXo0VkdMcEYyZVhtYTFqcVNjb2p6ZkhCUlRTT2dIOU9EelhCSQ?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "error",
+          "url": "https://denkstrom.org",
+          "detail": "feed discovery inconclusive (too_large)"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://denkstrom.org/?s=Ghost+launches+Core%2C+an+AI+computer+without+a+screen&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://denkstrom.org",
+          "detail": "no news sitemap declared in robots.txt"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Ghost+launches+Core%2C+an+AI+computer+without+a+screen&tags=story&hitsPerPage=5",
+          "detail": "1 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-0f328468d696",
+      "title": "Agrani Labs eyes 2028 launch for homegrown AI chip",
+      "source_name": "The Times of India",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRWSmZmMTFWUlRuVGVfdFpNWV9NTWRwNWd5NG02aHg2TWp0ZGg3TEhLQkFuUlRmdk9pX0FCcDJZMEZSTjgyUWNuamtRVXdWLXJzUUhqQmFfVmh6VFNqTGlqUWI4UFJPY1N1TTJiQmFsRGowYzcycEpiYWJNY25xb0VOX0hqeE5mb1JObkFCQWJXSmVJZ3ZOY2E2bzQwTEpZc1FXMjd3Rk9JeC1nYnpmb2p0b0dzeWtFY0V0aERGUEhGVW9MNUJKQ0xyU3JvVGxrcVHSAdcBQVVfeXFMTzhLQkNaZVYwcGRmSGNaNHZQUFlBdnNhS1FlbDZKOWRWc29QQ0Vab2lGc1pmRTlGN25WdzNQSHIySVk3ZDFDZ1NvMDNFX0k4MTFJTE5tZElCLTZJSHdmZldGengwcWVrMGR3VDZMV2NGdHdMdmJuNzZBMVEzMUxZejBEa1NhUDZpZWxPRjRHRjhKQk96Y3pwMkJFNkNfWWdpWEJkQXAzajNDY29wTmtRWjFSdXZ3bE5uUWstYVViQnJkamJSUmx4RWVkd09td19GWHAxTTJMMW8?oc=5",
+      "original_url_initial": null,
+      "resolved_url": null,
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "unresolved",
+      "resolution_method": null,
+      "page_title_match": null,
+      "attempts": [
+        {
+          "method": "google_news_id_decode",
+          "status": "no_match",
+          "url": null,
+          "detail": "opaque article ID"
+        },
+        {
+          "method": "publisher_feed",
+          "status": "no_match",
+          "url": "https://timesofindia.indiatimes.com",
+          "detail": "no RSS/Atom feed found"
+        },
+        {
+          "method": "publisher_site_search",
+          "status": "no_match",
+          "url": "https://timesofindia.indiatimes.com/?s=Agrani+Labs+eyes+2028+launch+for+homegrown+AI+chip&feed=rss2",
+          "detail": "0 results; best title match 0.0"
+        },
+        {
+          "method": "publisher_news_sitemap",
+          "status": "no_match",
+          "url": "https://timesofindia.indiatimes.com",
+          "detail": "801 entries; best title 0.407, best slug 0.143"
+        },
+        {
+          "method": "hacker_news_title_search",
+          "status": "no_match",
+          "url": "https://hn.algolia.com/api/v1/search?query=Agrani+Labs+eyes+2028+launch+for+homegrown+AI+chip&tags=story&hitsPerPage=5",
+          "detail": "0 hits, none on the publisher's site with a matching title"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-71aaba6a84d7",
+      "title": "How Fault Tolerance Supports Reliable AI Workflows",
+      "source_name": "n8n",
+      "publisher_url": null,
+      "discovery_url": "https://blog.n8n.io/rss/",
+      "original_url_initial": "https://blog.n8n.io/fault-tolerance/",
+      "resolved_url": "https://blog.n8n.io/fault-tolerance/",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-d6b638cdc8d6",
+      "title": "Architectural Patterns for Deterministic AI Pipelines",
+      "source_name": "n8n",
+      "publisher_url": null,
+      "discovery_url": "https://blog.n8n.io/rss/",
+      "original_url_initial": "https://blog.n8n.io/deterministic-ai/",
+      "resolved_url": "https://blog.n8n.io/deterministic-ai/",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-c2d584155c95",
+      "title": "A $600M Vibe-Coding Platform Plans to Survive the SaaS Apocalypse",
+      "source_name": "finance.biggo.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50681997",
+      "original_url_initial": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "resolved_url": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "canonical_url": "https://finance.biggo.com/news/9daf6651f27739a2",
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-41c3bf0584f4",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "source_name": "ft.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50685253",
+      "original_url_initial": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "resolved_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "canonical_url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-f841ff528259",
+      "title": "The Tao of Coding with Agent Harnesses",
+      "source_name": "vivekchopra.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50687907",
+      "original_url_initial": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "resolved_url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "canonical_url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-2cfd70f26eee",
+      "title": "Show HN: Teaching agents your secure development practices over MCP",
+      "source_name": "zeroquarry.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50694644",
+      "original_url_initial": "https://zeroquarry.com/research/skills-over-mcp/",
+      "resolved_url": "https://zeroquarry.com/research/skills-over-mcp/",
+      "canonical_url": "https://zeroquarry.com/research/skills-over-mcp",
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-dc0e4e07dfd2",
+      "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+      "source_name": "github.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50691099",
+      "original_url_initial": "https://github.com/onlychaos420/Evolve-guardian",
+      "resolved_url": "https://github.com/onlychaos420/Evolve-guardian",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-1506d3739e3b",
+      "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+      "source_name": "marginalintelligence.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50694793",
+      "original_url_initial": "https://www.marginalintelligence.com/posts/malama-model",
+      "resolved_url": "https://www.marginalintelligence.com/posts/malama-model",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-10a94d836d71",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "source_name": "github.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50682897",
+      "original_url_initial": "https://github.com/Zabaca/peat",
+      "resolved_url": "https://github.com/Zabaca/peat",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-152a66ba122a",
+      "title": "Npflared – Serverless NPM registry on top of Cloudflare",
+      "source_name": "github.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50676204",
+      "original_url_initial": "https://github.com/Thomascogez/npflared",
+      "resolved_url": "https://github.com/Thomascogez/npflared",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-cbeee488bb4e",
+      "title": "Post-quantum encryption adoption",
+      "source_name": "radar.cloudflare.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50693569",
+      "original_url_initial": "https://radar.cloudflare.com/post-quantum",
+      "resolved_url": "https://radar.cloudflare.com/post-quantum",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-581ec8bd9824",
+      "title": "If you want failover to work well, use it often",
+      "source_name": "bencane.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50689816",
+      "original_url_initial": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "resolved_url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-2476e19607ab",
+      "title": "Self-hosted software development factory",
+      "source_name": "kudmitry.com",
+      "publisher_url": null,
+      "discovery_url": "https://news.ycombinator.com/item?id=50693617",
+      "original_url_initial": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "resolved_url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-2821ee324547",
+      "title": "vercel/next.js v16.5.0-rc.0",
+      "source_name": "vercel/next.js",
+      "publisher_url": null,
+      "discovery_url": "https://api.github.com/repos/vercel/next.js/releases?per_page=5",
+      "original_url_initial": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "resolved_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-58a36ebe594c",
+      "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+      "source_name": "arXiv",
+      "publisher_url": null,
+      "discovery_url": "https://export.arxiv.org/api/query?search_query=all%3ALLM+AND+all%3Aagents+AND+all%3Atool+AND+all%3Ause&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "original_url_initial": "https://arxiv.org/abs/2611.37071v1",
+      "resolved_url": "https://arxiv.org/abs/2611.37071v1",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-8485bbc3d0b1",
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "source_name": "arXiv",
+      "publisher_url": null,
+      "discovery_url": "https://export.arxiv.org/api/query?search_query=all%3ALLM+AND+all%3Aagents+AND+all%3Atool+AND+all%3Ause&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "original_url_initial": "https://arxiv.org/abs/2611.36530v1",
+      "resolved_url": "https://arxiv.org/abs/2611.36530v1",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-536c805492a0",
+      "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+      "source_name": "arXiv",
+      "publisher_url": null,
+      "discovery_url": "https://export.arxiv.org/api/query?search_query=all%3ALLM+AND+all%3Aagents+AND+all%3Atool+AND+all%3Ause&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "original_url_initial": "https://arxiv.org/abs/2611.36134v1",
+      "resolved_url": "https://arxiv.org/abs/2611.36134v1",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    },
+    {
+      "candidate_id": "c-fd4837e78275",
+      "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+      "source_name": "arXiv",
+      "publisher_url": null,
+      "discovery_url": "https://export.arxiv.org/api/query?search_query=all%3ALLM+AND+all%3Aagents+AND+all%3Atool+AND+all%3Ause&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "original_url_initial": "https://arxiv.org/abs/2611.35727v1",
+      "resolved_url": "https://arxiv.org/abs/2611.35727v1",
+      "canonical_url": null,
+      "final_url": null,
+      "resolution_status": "original_available",
+      "resolution_method": "provided_by_step02",
+      "page_title_match": null,
+      "attempts": [],
+      "errors": []
+    }
+  ]
+}

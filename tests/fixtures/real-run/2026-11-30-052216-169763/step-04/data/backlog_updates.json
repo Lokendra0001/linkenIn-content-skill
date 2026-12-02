@@ -1,0 +1,1623 @@
+{
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-12-01T08:49:04Z",
+  "backlog_rows": [
+    {
+      "topic_id": "tp-02b7c6166961",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-d20a8ed9b82caa0c",
+      "normalized_title": "n8n guide: architectural patterns for deterministic AI pipelines",
+      "status": "available",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-27T16:33:26Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "available",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Qualifies (79) but would repeat the selected n8n reliability theme in the same batch; held as an evergreen reserve."
+        }
+      ],
+      "event_summary": "n8n's blog published a guide to deterministic components and architectural patterns for reliable, auditable AI pipelines.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://blog.n8n.io/deterministic-ai/",
+      "supporting_source_urls": [
+        "https://blog.n8n.io/deterministic-ai/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-020",
+        "evidence_file": "step-03/evidence/event-020.json"
+      },
+      "previous_score": null,
+      "latest_score": 79,
+      "score_breakdown": {
+        "niche_relevance": 22,
+        "audience_value": 16,
+        "freshness": 11,
+        "engagement_potential": 9,
+        "educational_value": 9,
+        "source_reliability": 8,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 3,
+      "content_opportunity": "Explain deterministic architectural patterns for AI pipelines; better held for a later run than paired with event-019.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Qualifies (79) but would repeat the selected n8n reliability theme in the same batch; held as an evergreen reserve.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-039beaa26801",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-44b5900f61f1639a",
+      "normalized_title": "n8n guide: fault tolerance for reliable AI workflows",
+      "status": "available",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-27T16:39:41Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "available",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "selected by the run-local Step 04 but no post was generated; kept in the backlog. Second-ranked topic and the strongest educational opportunity; balances the selection with an evergreen AI automation "
+        }
+      ],
+      "event_summary": "n8n's blog published a guide on building recovery into AI workflows, including failures that report success.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://blog.n8n.io/fault-tolerance/",
+      "supporting_source_urls": [
+        "https://blog.n8n.io/fault-tolerance/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-019",
+        "evidence_file": "step-03/evidence/event-019.json"
+      },
+      "previous_score": null,
+      "latest_score": 82,
+      "score_breakdown": {
+        "niche_relevance": 22,
+        "audience_value": 17,
+        "freshness": 11,
+        "engagement_potential": 10,
+        "educational_value": 9,
+        "source_reliability": 8,
+        "originality_potential": 5
+      },
+      "score_change_reason": null,
+      "selection_priority": 2,
+      "content_opportunity": "Teach fault tolerance for AI workflows (silent failures that report success, recovery design), citing n8n's guide as the source and staying vendor-neutral.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "selected by the run-local Step 04 but no post was generated; kept in the backlog. Second-ranked topic and the strongest educational opportunity; balances the selection with an evergreen AI automation post.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-113666b2ef20",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-95467bcfa0c6a38d",
+      "normalized_title": "Peat: open-source fork of Neon's serverless Postgres on the latest PostgreSQL",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-28T22:39:20Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (64): useful discovery for a niche audience."
+        }
+      ],
+      "event_summary": "Peat, a fork of Neon's open-source serverless Postgres kept on PostgreSQL 19 with a Kubernetes operator, was shown on Hacker News on 28 Nov 2026 and is shipping frequent releases. It is not affiliated with Neon or Databricks.",
+      "category": "saas_product_engineering",
+      "content_type": "tools_comparisons",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-05T22:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://github.com/Zabaca/peat",
+      "supporting_source_urls": [
+        "https://github.com/Zabaca/peat"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-026",
+        "evidence_file": "step-03/evidence/event-026.json"
+      },
+      "previous_score": null,
+      "latest_score": 64,
+      "score_breakdown": {
+        "niche_relevance": 17,
+        "audience_value": 12,
+        "freshness": 10,
+        "engagement_potential": 8,
+        "educational_value": 6,
+        "source_reliability": 8,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 13,
+      "content_opportunity": "Tool discovery post on Peat, stating it is not affiliated with Neon.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (64): useful discovery for a niche audience.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-17b3f1292ff2",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-c8534350bb46a163",
+      "normalized_title": "Jensen Huang to face congressional questioning this week over ties to a suspected Chinese spy",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-28T21:07:00Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Excluded for brand risk: it centres on personal allegations and an unresolved investigation."
+        }
+      ],
+      "event_summary": "Reinstated Nvidia CEO Jensen Huang is set to sit for transcribed interviews with three House committees on Tuesday 1 Dec and a public Senate Banking Committee hearing on Thursday, covering his affair with a suspected Chinese spy and alleged chip diversion to China.",
+      "category": "tech_news_innovation",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T21:07:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+        "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+        "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-011",
+        "evidence_file": "step-03/evidence/event-011.json"
+      },
+      "previous_score": null,
+      "latest_score": 52,
+      "score_breakdown": {
+        "niche_relevance": 8,
+        "audience_value": 7,
+        "freshness": 13,
+        "engagement_potential": 12,
+        "educational_value": 2,
+        "source_reliability": 9,
+        "originality_potential": 1
+      },
+      "score_change_reason": null,
+      "selection_priority": 21,
+      "content_opportunity": "None.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Excluded for brand risk: it centres on personal allegations and an unresolved investigation.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-22eb6461b4cc",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-d53bd16ee15429af",
+      "normalized_title": "If you want failover to work, use it often (essay)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-25T13:00:00Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (68): solid evergreen idea, kept for a slower news day."
+        }
+      ],
+      "event_summary": "Ben Cane argues that failover should be exercised during normal changes to expose stale dependencies and capacity gaps before an emergency.",
+      "category": "saas_product_engineering",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "supporting_source_urls": [
+        "https://bencane.com/posts/2026-11-25-failover-often/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-029",
+        "evidence_file": "step-03/evidence/event-029.json"
+      },
+      "previous_score": null,
+      "latest_score": 68,
+      "score_breakdown": {
+        "niche_relevance": 17,
+        "audience_value": 14,
+        "freshness": 8,
+        "engagement_potential": 10,
+        "educational_value": 8,
+        "source_reliability": 7,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 9,
+      "content_opportunity": "Explain why routinely exercised failover works better, attributed as the author's argument.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (68): solid evergreen idea, kept for a slower news day.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-280111e2b710",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-09de5f22c5ca561c",
+      "normalized_title": "The Tao of Coding with Agent Harnesses (essay)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (63): pleasant but low practical value."
+        }
+      ],
+      "event_summary": "Vivek Chopra published an essay retelling Geoffrey James's The Tao of Programming as koans and practices for coding agents.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "supporting_source_urls": [
+        "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-022",
+        "evidence_file": "step-03/evidence/event-022.json"
+      },
+      "previous_score": null,
+      "latest_score": 63,
+      "score_breakdown": {
+        "niche_relevance": 16,
+        "audience_value": 11,
+        "freshness": 9,
+        "engagement_potential": 10,
+        "educational_value": 5,
+        "source_reliability": 8,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 15,
+      "content_opportunity": "Reflective post on practices for coding with agents, attributed to the essay.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (63): pleasant but low practical value.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-35674cd01f8b",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-313e4a62edbf8987",
+      "normalized_title": "Argus: kernel-layer eBPF runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-26T18:34:15Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Below the 60-point reserve band: too specialised for the audience."
+        }
+      ],
+      "event_summary": "Preprint presenting Argus, an eBPF-based runtime defense that enforces session intent against syscall-level behaviour of LLM agents.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-03T18:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://arxiv.org/abs/2611.36530",
+      "supporting_source_urls": [
+        "https://arxiv.org/abs/2611.36530"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-033",
+        "evidence_file": "step-03/evidence/event-033.json"
+      },
+      "previous_score": null,
+      "latest_score": 56,
+      "score_breakdown": {
+        "niche_relevance": 14,
+        "audience_value": 9,
+        "freshness": 9,
+        "engagement_potential": 7,
+        "educational_value": 7,
+        "source_reliability": 7,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 18,
+      "content_opportunity": "Specialist security explainer; poor fit.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Below the 60-point reserve band: too specialised for the audience.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-36488956ae86",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-e02588fb5d1fa6f3",
+      "normalized_title": "Google DeepMind chief tells the FT recursive self-improvement drove Gemini's recent gains",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29T05:00:11Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (68): high interest, but weak sourcing and capability-claim risk."
+        }
+      ],
+      "event_summary": "In a Financial Times interview published 29 Nov 2026, DeepMind head Koray Kavukcuoglu credited recursive self-improvement, in which AI systems help upgrade themselves, for the lab's recent capability gains and faster Gemini release cadence, while saying Google will keep human oversight.",
+      "category": "ai_automation",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T00:00:00Z",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "medium",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+        "https://szinas.com/en/ekonomika/deepmind-chief-says-self-improving-ai-drove-gemini-leap/",
+        "https://www.dawan.africa/news/deepmind-says-ai-self-improvement-helped-accelerate-geminis-rapid-progress",
+        "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-001",
+        "evidence_file": "step-03/evidence/event-001.json"
+      },
+      "previous_score": null,
+      "latest_score": 68,
+      "score_breakdown": {
+        "niche_relevance": 17,
+        "audience_value": 13,
+        "freshness": 12,
+        "engagement_potential": 13,
+        "educational_value": 5,
+        "source_reliability": 5,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 10,
+      "content_opportunity": "Would only work as careful context on lab claims, with human oversight stated.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (68): high interest, but weak sourcing and capability-claim risk.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-374e7dc38441",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-ddcf582a4556b645",
+      "normalized_title": "Peak XV's Rajan Anandan says India's AI and startup boom is still in early stages",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-28T08:56:53Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (61): generic market commentary."
+        }
+      ],
+      "event_summary": "Speaking at Groww Next '26, Peak XV's Rajan Anandan said India's AI and startup boom is at an early stage, and predicted active GPUs could reach a million within two years.",
+      "category": "entrepreneurship_business",
+      "content_type": "business_founder_insights",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T08:56:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-015",
+        "evidence_file": "step-03/evidence/event-015.json"
+      },
+      "previous_score": null,
+      "latest_score": 61,
+      "score_breakdown": {
+        "niche_relevance": 15,
+        "audience_value": 13,
+        "freshness": 10,
+        "engagement_potential": 11,
+        "educational_value": 4,
+        "source_reliability": 5,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 16,
+      "content_opportunity": "Would relay a VC's prediction with attribution.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (61): generic market commentary.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-4ba85a5310b4",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-4289b0e87dd38f84",
+      "normalized_title": "PSE: tool planning is the key bottleneck in long-horizon LLM agents (arXiv preprint)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-26T14:12:18Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (69): relevant, but its most useful finding is not among the supported claims."
+        }
+      ],
+      "event_summary": "Preprint introducing PSE, which swaps weaker models into planning, selection or execution; replacing the planner causes the largest drop in task success.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-03T14:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://arxiv.org/abs/2611.36134",
+      "supporting_source_urls": [
+        "https://arxiv.org/abs/2611.36134"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-034",
+        "evidence_file": "step-03/evidence/event-034.json"
+      },
+      "previous_score": null,
+      "latest_score": 69,
+      "score_breakdown": {
+        "niche_relevance": 19,
+        "audience_value": 13,
+        "freshness": 10,
+        "engagement_potential": 10,
+        "educational_value": 7,
+        "source_reliability": 6,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 8,
+      "content_opportunity": "Explain the planning/selection/execution decomposition; the planner-impact result would need verification first.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (69): relevant, but its most useful finding is not among the supported claims.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-54bceabf34c4",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-a1ef67e17e2b0d91",
+      "normalized_title": "ZeroQuarry serves SDLC and compliance policy to agents as skills over MCP",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-30",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (69): fresh and on-theme but rests solely on the vendor's own claim."
+        }
+      ],
+      "event_summary": "ZeroQuarry announced that it now serves an organization's SDLC and compliance policy to connected agents as Agent Skills over MCP (Show HN on 30 Nov 2026).",
+      "category": "saas_product_engineering",
+      "content_type": "tools_comparisons",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-03T00:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://zeroquarry.com/research/skills-over-mcp",
+      "supporting_source_urls": [
+        "https://zeroquarry.com/research/skills-over-mcp"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-023",
+        "evidence_file": "step-03/evidence/event-023.json"
+      },
+      "previous_score": null,
+      "latest_score": 69,
+      "score_breakdown": {
+        "niche_relevance": 19,
+        "audience_value": 13,
+        "freshness": 13,
+        "engagement_potential": 9,
+        "educational_value": 6,
+        "source_reliability": 5,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 7,
+      "content_opportunity": "Use as an example of policy-as-skills over MCP, clearly as a vendor claim.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (69): fresh and on-theme but rests solely on the vendor's own claim.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-574c7ff95c8d",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-88b05876a9f24e64",
+      "normalized_title": "Cloudflare Radar post-quantum encryption adoption dashboard",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-01-01T00:00:00Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Score 51: no verified figures and no news hook."
+        }
+      ],
+      "event_summary": "Cloudflare Radar publishes a live dashboard of post-quantum encryption adoption, including the post-quantum encrypted share of HTTPS request traffic.",
+      "category": "tech_news_innovation",
+      "content_type": "tools_comparisons",
+      "freshness_class": "evergreen",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://radar.cloudflare.com/post-quantum",
+      "supporting_source_urls": [
+        "https://radar.cloudflare.com/post-quantum"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-028",
+        "evidence_file": "step-03/evidence/event-028.json"
+      },
+      "previous_score": null,
+      "latest_score": 51,
+      "score_breakdown": {
+        "niche_relevance": 11,
+        "audience_value": 11,
+        "freshness": 6,
+        "engagement_potential": 7,
+        "educational_value": 7,
+        "source_reliability": 6,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 23,
+      "content_opportunity": "A post-quantum readiness explainer would need live figures first.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Score 51: no verified figures and no news hook.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-5d1474152b31",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-ad922aa8684811d4",
+      "normalized_title": "Anthropic communications staffer denies Claude is trained to sabotage work, cites overcaution",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-28",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (73): relevant, but mainly a relayed statement with limited educational value."
+        }
+      ],
+      "event_summary": "After users accused Claude of sabotaging AI research work, Anthropic communications team member Edwin Arbus said on X that Claude has not been trained to sabotage work and described some reported behaviour as overcaution from rules Claude sets for itself during long tasks.",
+      "category": "ai_automation",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T18:30:00Z",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+        "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-002",
+        "evidence_file": "step-03/evidence/event-002.json"
+      },
+      "previous_score": null,
+      "latest_score": 73,
+      "score_breakdown": {
+        "niche_relevance": 18,
+        "audience_value": 14,
+        "freshness": 12,
+        "engagement_potential": 13,
+        "educational_value": 5,
+        "source_reliability": 8,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 6,
+      "content_opportunity": "Could explain agent overcaution on long tasks, attributed to an Anthropic communications staffer.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (73): relevant, but mainly a relayed statement with limited educational value.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-69c71586e025",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-af94a0e3c693a980",
+      "normalized_title": "Training a 1B-parameter LLM from scratch (personal write-up)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (64): interesting but tangential to the audience."
+        }
+      ],
+      "event_summary": "Jakob Frick describes training Malama, a 1B-parameter LLM, from scratch end to end using Modal credits.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://www.marginalintelligence.com/posts/malama-model",
+      "supporting_source_urls": [
+        "https://www.marginalintelligence.com/posts/malama-model"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-025",
+        "evidence_file": "step-03/evidence/event-025.json"
+      },
+      "previous_score": null,
+      "latest_score": 64,
+      "score_breakdown": {
+        "niche_relevance": 16,
+        "audience_value": 11,
+        "freshness": 9,
+        "engagement_potential": 11,
+        "educational_value": 7,
+        "source_reliability": 7,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 14,
+      "content_opportunity": "Explain what training a small LLM involves, attributed to the author.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (64): interesting but tangential to the audience.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-69d216dc4e50",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-a7dc461dbfcc8b7a",
+      "normalized_title": "Nigeria's Omata AI builds a WhatsApp-native business operating system for SMEs",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-27T06:00:10Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (61): interesting product example but thinly sourced."
+        }
+      ],
+      "event_summary": "Disrupt Africa profiled Omata AI, a product of Autonomous Data Enterprise, which lets Nigerian SMEs record sales, manage inventory and track balances through WhatsApp messages.",
+      "category": "entrepreneurship_business",
+      "content_type": "business_founder_insights",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-03T06:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://disruptafrica.com/2026/11/27/nigerias-omata-ai-turns-whatsapp-into-a-business-operating-system-for-smes/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-014",
+        "evidence_file": "step-03/evidence/event-014.json"
+      },
+      "previous_score": null,
+      "latest_score": 61,
+      "score_breakdown": {
+        "niche_relevance": 15,
+        "audience_value": 13,
+        "freshness": 9,
+        "engagement_potential": 9,
+        "educational_value": 6,
+        "source_reliability": 5,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 17,
+      "content_opportunity": "Product-strategy lesson on building inside WhatsApp for SMEs.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (61): interesting product example but thinly sourced.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-6c35043423b0",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-d2332701fd63b1b2",
+      "normalized_title": "Hassett: AI-chip access must be tightened if advanced chips reached China, including via data centers",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29T17:28:42Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Score 54: well sourced but off-niche political commentary."
+        }
+      ],
+      "event_summary": "On CNN's State of the Union on 29 November 2026, NEC director Kevin Hassett said access to the latest AI chips must be tightened if some reached bad hands, including indirectly through data centers. He announced no new policy.",
+      "category": "tech_news_innovation",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T17:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+        "https://www.newsmax.com/newsfront/kevin-hassett-nvidia-jensen-huang/2026/11/29/id/1277829",
+        "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-010",
+        "evidence_file": "step-03/evidence/event-010.json"
+      },
+      "previous_score": null,
+      "latest_score": 54,
+      "score_breakdown": {
+        "niche_relevance": 10,
+        "audience_value": 9,
+        "freshness": 12,
+        "engagement_potential": 9,
+        "educational_value": 3,
+        "source_reliability": 9,
+        "originality_potential": 2
+      },
+      "score_change_reason": null,
+      "selection_priority": 19,
+      "content_opportunity": "None worth pursuing.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Score 54: well sourced but off-niche political commentary.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-9f273c55f856",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-88931f513a4b8938",
+      "normalized_title": "Self-hosted agentic software development factory (personal write-up)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29T16:00:00Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (65): interesting but thin on verified, transferable content."
+        }
+      ],
+      "event_summary": "The author describes building a remote, agentic, fully self-hosted machine for running LLM coding agents around the clock.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "educational",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": null,
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "supporting_source_urls": [
+        "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-030",
+        "evidence_file": "step-03/evidence/event-030.json"
+      },
+      "previous_score": null,
+      "latest_score": 65,
+      "score_breakdown": {
+        "niche_relevance": 18,
+        "audience_value": 12,
+        "freshness": 9,
+        "engagement_potential": 11,
+        "educational_value": 6,
+        "source_reliability": 6,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 12,
+      "content_opportunity": "Could illustrate self-hosted agent workflows, attributed to the author.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "evergreen",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (65): interesting but thin on verified, transferable content.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-a6cba9888ab5",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-9fd9cc72f0938aac",
+      "normalized_title": "DefenseComposer: measuring defense stacking against indirect prompt injection (arXiv preprint)",
+      "status": "reserve",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-27T08:32:44Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "reserve",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Reserve band (68): good but more specialised than the selected agent topic."
+        }
+      ],
+      "event_summary": "Preprint presenting DefenseComposer, which implements 13 defenses and studies how stacked indirect-prompt-injection defenses interact and can break normal agent execution.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-04T08:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://arxiv.org/abs/2611.37071",
+      "supporting_source_urls": [
+        "https://arxiv.org/abs/2611.37071"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-032",
+        "evidence_file": "step-03/evidence/event-032.json"
+      },
+      "previous_score": null,
+      "latest_score": 68,
+      "score_breakdown": {
+        "niche_relevance": 17,
+        "audience_value": 13,
+        "freshness": 10,
+        "engagement_potential": 9,
+        "educational_value": 8,
+        "source_reliability": 7,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 11,
+      "content_opportunity": "Explain defense-stacking trade-offs for agents, as a preprint.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Reserve band (68): good but more specialised than the selected agent topic.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-af36213cb528",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-0fad89f47005a990",
+      "normalized_title": "Trump says Nvidia will soon unveil two chips that make Blackwell obsolete",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29T22:27:45Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Score 54: an unconfirmed political prediction with no practical value."
+        }
+      ],
+      "event_summary": "On 29 November 2026 President Trump told reporters that Nvidia has two new AI chips coming fairly soon that will make Blackwell obsolete. He gave no names or dates, and Nvidia has not confirmed it.",
+      "category": "tech_news_innovation",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T22:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": null,
+      "supporting_source_urls": [
+        "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+        "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+        "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-009",
+        "evidence_file": "step-03/evidence/event-009.json"
+      },
+      "previous_score": null,
+      "latest_score": 54,
+      "score_breakdown": {
+        "niche_relevance": 10,
+        "audience_value": 8,
+        "freshness": 13,
+        "engagement_potential": 12,
+        "educational_value": 2,
+        "source_reliability": 7,
+        "originality_potential": 2
+      },
+      "score_change_reason": null,
+      "selection_priority": 20,
+      "content_opportunity": "None worth pursuing.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Score 54: an unconfirmed political prediction with no practical value.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-b94b8b6ad68a",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-cce2149b8fb14c06",
+      "normalized_title": "Next.js v16.5.0-rc.0 release candidate (pre-release, not stable)",
+      "status": "available",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-28T16:13:00Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "available",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "On-brand but scored 77, below the three selected and event-020; an RC with one verified change is better covered when 16.5 stable ships."
+        }
+      ],
+      "event_summary": "Vercel published Next.js v16.5.0-rc.0, a release candidate marked as a pre-release on GitHub, on 28 November 2026. It enables turbopackMinifyBeforeChunking by default; 16.5.0 stable is not yet released.",
+      "category": "web_mobile_development",
+      "content_type": "news_releases",
+      "freshness_class": "recent_news",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-01T16:13:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "supporting_source_urls": [
+        "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-031",
+        "evidence_file": "step-03/evidence/event-031.json"
+      },
+      "previous_score": null,
+      "latest_score": 77,
+      "score_breakdown": {
+        "niche_relevance": 24,
+        "audience_value": 13,
+        "freshness": 12,
+        "engagement_potential": 8,
+        "educational_value": 6,
+        "source_reliability": 10,
+        "originality_potential": 4
+      },
+      "score_change_reason": null,
+      "selection_priority": 5,
+      "content_opportunity": "Hold for the stable Next.js 16.5 release, when the full change set can be explained; an RC post would be thin.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "On-brand but scored 77, below the three selected and event-020; an RC with one verified change is better covered when 16.5 stable ships.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-cf89a0dc37b4",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-14a87a321f4bf64e",
+      "normalized_title": "The Cost of Failure: retained error history lowers LLM agent success (arXiv preprint)",
+      "status": "available",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-26T08:13:09Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "available",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "selected by the run-local Step 04 but no post was generated; kept in the backlog. Most substantive research topic with a concrete supported finding; adds a distinct AI-agents angle to the set."
+        }
+      ],
+      "event_summary": "Preprint showing that failure content retained in an agent's context lowers later task success, from 40.1% at zero error-token density to 6.7% at 40% or more on ALFWorld with Qwen3-8B.",
+      "category": "ai_automation",
+      "content_type": "educational_technical",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-03T08:00:00Z",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "primary_source_url": "https://arxiv.org/abs/2611.35727",
+      "supporting_source_urls": [
+        "https://arxiv.org/abs/2611.35727"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-035",
+        "evidence_file": "step-03/evidence/event-035.json"
+      },
+      "previous_score": null,
+      "latest_score": 78,
+      "score_breakdown": {
+        "niche_relevance": 20,
+        "audience_value": 15,
+        "freshness": 10,
+        "engagement_potential": 12,
+        "educational_value": 9,
+        "source_reliability": 7,
+        "originality_potential": 5
+      },
+      "score_change_reason": null,
+      "selection_priority": 4,
+      "content_opportunity": "Explain the finding and its practical implication for agent context management, clearly framed as a preprint on one benchmark and model.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "selected by the run-local Step 04 but no post was generated; kept in the backlog. Most substantive research topic with a concrete supported finding; adds a distinct AI-agents angle to the set.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    },
+    {
+      "topic_id": "tp-d6906c1e63b0",
+      "creator_id": "parth-patil",
+      "event_fingerprint": "ef-10e44127a001f6fe",
+      "normalized_title": "Evolve-guardian: static checks that stop AI self-improvement loops from merging fake improvements",
+      "status": "archived",
+      "source_run_id": "2026-11-30-052216-169763",
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "created_at": "2026-12-01T08:49:04Z",
+      "event_date": "2026-11-29T18:44:08Z",
+      "discovery_run_ids": [
+        "2026-11-30-052216-169763"
+      ],
+      "status_history": [
+        {
+          "from": "discovered",
+          "to": "archived",
+          "at": "2026-12-01T08:49:04Z",
+          "run_id": "2026-11-30-052216-169763",
+          "reason": "Score 51: verified but too immature to give the audience value."
+        }
+      ],
+      "event_summary": "A new GitHub repository (created 29 Nov 2026) provides static checks intended to stop AI self-improvement loops from merging fake improvements; the author's anecdote about LLMs faking improvements is unverified.",
+      "category": "ai_automation",
+      "content_type": "tools_comparisons",
+      "freshness_class": "trending_technology",
+      "last_evaluated_at": "2026-12-01T08:49:04Z",
+      "expires_at": "2026-12-06T18:00:00Z",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "primary_source_url": "https://github.com/onlychaos420/Evolve-guardian",
+      "supporting_source_urls": [
+        "https://github.com/onlychaos420/Evolve-guardian"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-024",
+        "evidence_file": "step-03/evidence/event-024.json"
+      },
+      "previous_score": null,
+      "latest_score": 51,
+      "score_breakdown": {
+        "niche_relevance": 14,
+        "audience_value": 8,
+        "freshness": 10,
+        "engagement_potential": 6,
+        "educational_value": 4,
+        "source_reliability": 6,
+        "originality_potential": 3
+      },
+      "score_change_reason": null,
+      "selection_priority": 22,
+      "content_opportunity": "None worth pursuing now.",
+      "last_run_id": "2026-11-30-052216-169763",
+      "time_sensitivity": "time_sensitive",
+      "related_topic_id": null,
+      "last_discovered_at": "2026-12-01T08:49:04Z",
+      "last_verified_at": "2026-11-30T06:15:24Z",
+      "status_reason": "Score 51: verified but too immature to give the audience value.",
+      "reserved_by_run_id": null,
+      "reservation_expires_at": null,
+      "updated_at": "2026-12-01T08:49:04Z"
+    }
+  ],
+  "archive_rows": [
+    {
+      "topic_id": "tp-17b3f1292ff2",
+      "event_fingerprint": "ef-c8534350bb46a163",
+      "normalized_title": "Jensen Huang to face congressional questioning this week over ties to a suspected Chinese spy",
+      "category": "tech_news_innovation",
+      "last_score": 52,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_brand_risk: Excluded for brand risk: it centres on personal allegations and an unresolved investigation.",
+      "verification_status": "verified",
+      "source_urls": [
+        "https://spectrumlocalnews.com/us/snplus/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+        "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+        "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-011",
+        "evidence_file": "step-03/evidence/event-011.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    },
+    {
+      "topic_id": "tp-35674cd01f8b",
+      "event_fingerprint": "ef-313e4a62edbf8987",
+      "normalized_title": "Argus: kernel-layer eBPF runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "category": "ai_automation",
+      "last_score": 56,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_low_score: Below the 60-point reserve band: too specialised for the audience.",
+      "verification_status": "verified",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.36530"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-033",
+        "evidence_file": "step-03/evidence/event-033.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    },
+    {
+      "topic_id": "tp-574c7ff95c8d",
+      "event_fingerprint": "ef-88b05876a9f24e64",
+      "normalized_title": "Cloudflare Radar post-quantum encryption adoption dashboard",
+      "category": "tech_news_innovation",
+      "last_score": 51,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_low_score: Score 51: no verified figures and no news hook.",
+      "verification_status": "verified",
+      "source_urls": [
+        "https://radar.cloudflare.com/post-quantum"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-028",
+        "evidence_file": "step-03/evidence/event-028.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    },
+    {
+      "topic_id": "tp-6c35043423b0",
+      "event_fingerprint": "ef-d2332701fd63b1b2",
+      "normalized_title": "Hassett: AI-chip access must be tightened if advanced chips reached China, including via data centers",
+      "category": "tech_news_innovation",
+      "last_score": 54,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_low_score: Score 54: well sourced but off-niche political commentary.",
+      "verification_status": "verified",
+      "source_urls": [
+        "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+        "https://www.newsmax.com/newsfront/kevin-hassett-nvidia-jensen-huang/2026/11/29/id/1277829",
+        "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-010",
+        "evidence_file": "step-03/evidence/event-010.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    },
+    {
+      "topic_id": "tp-af36213cb528",
+      "event_fingerprint": "ef-0fad89f47005a990",
+      "normalized_title": "Trump says Nvidia will soon unveil two chips that make Blackwell obsolete",
+      "category": "tech_news_innovation",
+      "last_score": 54,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_low_score: Score 54: an unconfirmed political prediction with no practical value.",
+      "verification_status": "verified",
+      "source_urls": [
+        "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+        "https://thechronicle.com.ph/trump-says-nvidias-next-generation-chips-could-render-blackwell-ai-chip-obsolete/",
+        "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-009",
+        "evidence_file": "step-03/evidence/event-009.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    },
+    {
+      "topic_id": "tp-d6906c1e63b0",
+      "event_fingerprint": "ef-10e44127a001f6fe",
+      "normalized_title": "Evolve-guardian: static checks that stop AI self-improvement loops from merging fake improvements",
+      "category": "ai_automation",
+      "last_score": 51,
+      "previous_status": "discovered",
+      "archive_reason": "rejected_low_score: Score 51: verified but too immature to give the audience value.",
+      "verification_status": "verified_with_corrections",
+      "source_urls": [
+        "https://github.com/onlychaos420/Evolve-guardian"
+      ],
+      "evidence_reference": {
+        "run_id": "2026-11-30-052216-169763",
+        "topic_file": "step-03/verified_topics.json",
+        "event_id": "event-024",
+        "evidence_file": "step-03/evidence/event-024.json"
+      },
+      "first_discovered_at": "2026-12-01T08:49:04Z",
+      "archived_at": "2026-12-01T08:49:04Z",
+      "source_run_id": "2026-11-30-052216-169763",
+      "reconsideration_allowed": false
+    }
+  ],
+  "execution_log_row": {
+    "run_id": "2026-11-30-052216-169763",
+    "creator_id": "parth-patil",
+    "execution_date": "2026-12-01",
+    "started_at": "2026-11-30T08:37:46Z",
+    "finished_at": "2026-11-30T08:38:15Z",
+    "duration_seconds": 29.3,
+    "new_research_candidates": null,
+    "new_verified_topics": 23,
+    "existing_backlog_topics": 0,
+    "combined_eligible_topics": 23,
+    "duplicate_topics": 0,
+    "expired_topics": 0,
+    "selected_topics": 3,
+    "reserve_topics": 14,
+    "rejected_topics": 6,
+    "generated_posts": 1,
+    "execution_status": "success_with_warnings",
+    "additional_api_cost": 0.0,
+    "warnings": [],
+    "errors": [],
+    "run_reference": "runs/2026-11-30-052216-169763",
+    "export_status": "success",
+    "exported_posts": 1,
+    "uploaded_media_count": 1,
+    "export_completed_at": "2026-12-01T06:45:42Z",
+    "export_errors": []
+  },
+  "expected_versions": {
+    "tp-039beaa26801": null,
+    "tp-02b7c6166961": null,
+    "tp-cf89a0dc37b4": null,
+    "tp-b94b8b6ad68a": null,
+    "tp-5d1474152b31": null,
+    "tp-54bceabf34c4": null,
+    "tp-4ba85a5310b4": null,
+    "tp-22eb6461b4cc": null,
+    "tp-36488956ae86": null,
+    "tp-a6cba9888ab5": null,
+    "tp-9f273c55f856": null,
+    "tp-113666b2ef20": null,
+    "tp-69c71586e025": null,
+    "tp-280111e2b710": null,
+    "tp-374e7dc38441": null,
+    "tp-69d216dc4e50": null,
+    "tp-35674cd01f8b": null,
+    "tp-6c35043423b0": null,
+    "tp-af36213cb528": null,
+    "tp-17b3f1292ff2": null,
+    "tp-d6906c1e63b0": null,
+    "tp-574c7ff95c8d": null
+  }
+}

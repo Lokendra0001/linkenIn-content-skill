@@ -1,0 +1,2617 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T08:38:14Z",
+  "tie_break_rule": "total_score desc, then niche_relevance desc, audience_value desc, freshness desc, engagement_potential desc, educational_value desc, source_reliability desc, originality_potential desc, then verification_confidence (high > medium > low), then event_id asc",
+  "topics": [
+    {
+      "event_id": "event-012",
+      "normalized_title": "Rocket.new shutting down: building ends 5 Dec, platform closes 31 Dec 2026",
+      "category": "entrepreneurship_business",
+      "content_category": "entrepreneurship_business",
+      "content_mix": "business_founder_insights",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 21,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 18,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 13,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 8,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 5,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Vibe-coding platforms and AI app builders sit squarely in the creator's AI coding tools, SaaS and startup interests; an Indian founder-led product shutting down is close to home.",
+        "audience_value": "Founders and businesses that built on Rocket.new face a concrete deadline (building stops 5 Dec); everyone relying on AI app builders gets a live lesson in platform and code-ownership risk.",
+        "freshness": "News dated 28 Nov, but the 5 Dec build cut-off and 31 Dec closure keep it actionable through this week's publishing windows.",
+        "engagement_potential": "Platform-dependency and 'who owns your code' questions reliably start practitioner discussion and saves without needing sensationalism.",
+        "educational_value": "Supports practical guidance: export, portability and choosing builders with exit paths; the evidence covers dates, not export mechanics.",
+        "source_reliability": "Three independent outlets, two credible, report the same dates; no official Rocket.new page was fetched, so not maximum.",
+        "originality_potential": "A software product engineer can add a genuine perspective on vendor lock-in and generated-code ownership without inventing experience."
+      },
+      "total_score": 86,
+      "max_total_score": 100,
+      "score_band": "high_priority",
+      "audience_value": "Founders and SMB owners using AI app builders, CTOs evaluating them, and developers: understand the shutdown timeline and the general lesson about portability and owning generated code.",
+      "brand_relevance": "Reinforces the creator as a product-engineering founder who thinks about build-vs-platform risk for clients; relevant to attracting software-development clients.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T23:59:00+05:30",
+        "note": "The 5 Dec build cut-off makes it time-sensitive; it must go out before then, ideally first.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 32.6,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date (date only; counted from end of day)"
+        }
+      },
+      "originality_potential": "High: angle on platform risk and code ownership for teams using AI builders, grounded only in the verified dates.",
+      "content_opportunity": "Use the shutdown as a business lesson: what teams relying on AI app builders should check (exit paths, code export, deadlines), without speculating about why it closed.",
+      "brand_risks": {
+        "level": "low",
+        "factors": [
+          "Reported fundraising allegation (revenue discrepancies) must not be repeated",
+          "Shutdown of a named Indian startup: avoid mockery or speculation"
+        ],
+        "notes": "Usable as a respectful lesson on platform dependency; the allegation is excluded from the handoff.",
+        "review_flags": [
+          "contains an allegation"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Concrete, verified dates",
+        "Directly useful to founders and AI-builder users",
+        "Strong product-engineering angle"
+      ],
+      "weaknesses": [
+        "No official company announcement fetched",
+        "Cause of shutdown unverified"
+      ],
+      "limitations": [
+        "Reasons for the shutdown are not verified"
+      ],
+      "rank": 1,
+      "selection_status": "selected",
+      "selection_reason": "Highest-scoring topic: verified, time-bound and practically useful to the creator's core founder audience, with a natural product-engineering lesson.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-012.json"
+      },
+      "post_id": "post-001",
+      "selection_priority": 1,
+      "priority_band": "high_priority",
+      "authoritative_title": "Rocket.new shutting down: building ends 5 Dec, platform closes 31 Dec 2026",
+      "factual_basis": "Use only supported_claims, with their attributions, qualifications and factual_limitations. The original headlines and excluded_claims are not authoritative sources.",
+      "supported_claims": [
+        {
+          "claim_id": "event-012-c1",
+          "text": "Rocket.new is shutting down and the platform closes on December 31, 2026",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "qualification": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-28300df12080",
+              "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+              "source_key": "startupfortune.com",
+              "tier": "credible_secondary",
+              "excerpt": "the platform closes for good on December 31"
+            },
+            {
+              "evidence_id": "ev-b0e30354ef41",
+              "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+              "source_key": "theopenpress.in",
+              "tier": "community",
+              "excerpt": "The platform will close on December 31, 2026,\" the company said in the email"
+            },
+            {
+              "evidence_id": "ev-24cd3c943a7d",
+              "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+              "source_key": "inshorts.com",
+              "tier": "credible_secondary",
+              "excerpt": "will shut down abruptly by the end of this year"
+            }
+          ]
+        },
+        {
+          "claim_id": "event-012-c2",
+          "text": "Rocket.new users can keep building until December 5",
+          "claim_type": "shutdown",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "qualification": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-28300df12080",
+              "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+              "source_key": "startupfortune.com",
+              "tier": "credible_secondary",
+              "excerpt": "Building on Rocket.new ends after Saturday, December 5"
+            },
+            {
+              "evidence_id": "ev-b0e30354ef41",
+              "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+              "source_key": "theopenpress.in",
+              "tier": "community",
+              "excerpt": "Users can continue building and using the platform until December 5"
+            }
+          ]
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "evidence_id": "ev-28300df12080",
+          "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+          "source_key": "startupfortune.com",
+          "source_name": "Startup Fortune",
+          "tier": "credible_secondary"
+        },
+        {
+          "evidence_id": "ev-b0e30354ef41",
+          "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+          "source_key": "theopenpress.in",
+          "source_name": "The Open Press",
+          "tier": "community"
+        },
+        {
+          "evidence_id": "ev-24cd3c943a7d",
+          "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+          "source_key": "inshorts.com",
+          "source_name": "Inshorts",
+          "tier": "credible_secondary"
+        }
+      ],
+      "source_urls": [
+        "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+        "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      ],
+      "required_attributions": [],
+      "factual_limitations": [
+        "No official Rocket.new page was fetched; mlq.ai returned 403.",
+        "Dates come from the shutdown email as reported by media; no official Rocket.new page was fetched.",
+        "The reasons for the shutdown are not verified; do not speculate."
+      ],
+      "context_qualifications": [
+        "Rocket.new was formerly DhiWise and is Surat-based, per the Step 03 event summary.",
+        "Refunds for unused time were reported; check the evidence before stating specifics."
+      ],
+      "corrections": [],
+      "excluded_claims": [
+        {
+          "claim_id": "event-012-c3",
+          "text": "Rocket's fundraise collapsed after due diligence reportedly found revenue discrepancies",
+          "reason": "Unconfirmed allegation about a named company; not to be repeated or hinted at.",
+          "source": "claude"
+        }
+      ],
+      "freshness_constraints": {
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T23:59:00+05:30",
+        "freshness_class": "recent_news",
+        "original_event_date": "2026-11-28",
+        "freshness_status_at_selection": "current",
+        "note": "The 5 Dec build cut-off makes it time-sensitive; it must go out before then, ideally first."
+      },
+      "selected_at": "2026-11-30T08:38:14Z"
+    },
+    {
+      "event_id": "event-019",
+      "normalized_title": "n8n guide: fault tolerance for reliable AI workflows",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 22,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 17,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 11,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 10,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 9,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 5,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "AI workflow reliability is core to the creator's AI automation and business-automation focus.",
+        "audience_value": "Teams putting AI automations into production need recovery patterns, especially for failures that report success; useful to CTOs and builders.",
+        "freshness": "An evergreen guide published 27 Nov; recent enough to reference, and not dependent on a news window.",
+        "engagement_potential": "Practical reliability topics earn saves among builders, though they are less discussion-driving than news.",
+        "educational_value": "Highly educational: fault tolerance, retries and silent-failure detection are transferable engineering concepts.",
+        "source_reliability": "Primary source (n8n's own blog), but only the guide's existence and topic are claim-verified, and it is a vendor post.",
+        "originality_potential": "Strong room for the creator's own engineering framing of reliability as a general principle, beyond restating n8n."
+      },
+      "total_score": 82,
+      "max_total_score": 100,
+      "score_band": "suitable",
+      "audience_value": "Builders and technical leaders shipping AI automations learn why AI steps fail silently and how to design recovery into workflows.",
+      "brand_relevance": "Fits the 'hands-on founder who builds reliable AI automation' positioning; educational rather than promotional.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen educational topic; remains useful at any publishing window this week.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 64.0,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "High: can generalise from the guide to vendor-neutral reliability principles for AI workflows.",
+      "content_opportunity": "Teach fault tolerance for AI workflows (silent failures that report success, recovery design), citing n8n's guide as the source and staying vendor-neutral.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Evergreen and practical",
+        "Core AI automation theme",
+        "Primary source"
+      ],
+      "weaknesses": [
+        "Vendor blog",
+        "Only the guide's existence is claim-level verified"
+      ],
+      "limitations": [
+        "Specific techniques must be taken from the guide itself and attributed"
+      ],
+      "rank": 2,
+      "selection_status": "selected",
+      "selection_reason": "Second-ranked topic and the strongest educational opportunity; balances the selection with an evergreen AI automation post.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-019.json"
+      },
+      "post_id": "post-002",
+      "selection_priority": 2,
+      "priority_band": "suitable",
+      "authoritative_title": "n8n guide: fault tolerance for reliable AI workflows",
+      "factual_basis": "Use only supported_claims, with their attributions, qualifications and factual_limitations. The original headlines and excluded_claims are not authoritative sources.",
+      "supported_claims": [
+        {
+          "claim_id": "event-019-c1",
+          "text": "n8n published a guide on using fault tolerance to make AI workflows reliable",
+          "claim_type": "other",
+          "assertion_type": "fact",
+          "central": true,
+          "status": "supported",
+          "qualification": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-051e907018e6",
+              "url": "https://blog.n8n.io/fault-tolerance/",
+              "source_key": "blog.n8n.io",
+              "tier": "primary",
+              "excerpt": "In this guide, we’ll explore how to build recovery into AI workflows and catch failures that don’t announce themselves."
+            }
+          ]
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "evidence_id": "ev-051e907018e6",
+          "url": "https://blog.n8n.io/fault-tolerance/",
+          "source_key": "blog.n8n.io",
+          "source_name": "n8n Blog",
+          "tier": "primary"
+        }
+      ],
+      "source_urls": [
+        "https://blog.n8n.io/fault-tolerance/"
+      ],
+      "required_attributions": [
+        {
+          "claim_id": "event-019-c1",
+          "attribution": "n8n blog: 'fault tolerance' guide (blog.n8n.io/fault-tolerance)"
+        }
+      ],
+      "factual_limitations": [
+        "Only the guide's publication and topic are verified; any specific technique or statistic must be read from the guide and attributed to n8n.",
+        "n8n is a vendor; the guide promotes its own product."
+      ],
+      "context_qualifications": [
+        "General fault-tolerance concepts may be explained as common engineering knowledge, not as n8n findings."
+      ],
+      "corrections": [],
+      "excluded_claims": [],
+      "freshness_constraints": {
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "freshness_class": "educational",
+        "original_event_date": "2026-11-27T16:39:41Z",
+        "freshness_status_at_selection": "evergreen",
+        "note": "Evergreen educational topic; remains useful at any publishing window this week."
+      },
+      "selected_at": "2026-11-30T08:38:14Z"
+    },
+    {
+      "event_id": "event-020",
+      "normalized_title": "n8n guide: architectural patterns for deterministic AI pipelines",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 22,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 16,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 11,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 9,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Deterministic AI pipelines are core to the creator's AI automation and software-architecture interests.",
+        "audience_value": "Useful to teams that need auditable AI pipelines, though more architectural and less immediately actionable than fault tolerance.",
+        "freshness": "Evergreen guide from 27 Nov; not tied to a news window.",
+        "engagement_potential": "Architecture content earns saves but limited discussion.",
+        "educational_value": "Educational patterns for mixing deterministic components with LLM steps.",
+        "source_reliability": "Primary vendor blog; only the guide's existence and topic are claim-verified.",
+        "originality_potential": "Some room for vendor-neutral framing, but close to event-019's angle."
+      },
+      "total_score": 79,
+      "max_total_score": 100,
+      "score_band": "suitable",
+      "audience_value": "Architects and builders learn patterns for making AI pipelines predictable and auditable.",
+      "brand_relevance": "Fits AI automation positioning; strongly overlaps event-019.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen; can be used in a later run.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 64.1,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate: overlaps the fault-tolerance angle already selected.",
+      "content_opportunity": "Explain deterministic architectural patterns for AI pipelines; better held for a later run than paired with event-019.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "A distinct guide, but same vendor, same day and same reliability theme as event-019; treated as overlap, not duplicate.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Evergreen",
+        "Core theme"
+      ],
+      "weaknesses": [
+        "Overlaps the selected event-019",
+        "Vendor blog"
+      ],
+      "limitations": [],
+      "rank": 3,
+      "selection_status": "reserve",
+      "selection_reason": "Qualifies (79) but would repeat the selected n8n reliability theme in the same batch; held as an evergreen reserve.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-020.json"
+      }
+    },
+    {
+      "event_id": "event-035",
+      "normalized_title": "The Cost of Failure: retained error history lowers LLM agent success (arXiv preprint)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 20,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 15,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 12,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 9,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 5,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Agent context management is directly relevant to the creator's AI agents and agentic-workflow interests.",
+        "audience_value": "Teams building agents get a concrete, testable design lesson: failure history left in context can sharply reduce success.",
+        "freshness": "Submitted 26 Nov; current within the trending-technology window until about 3 Dec.",
+        "engagement_potential": "A striking, specific result (40.1% to 6.7%) invites discussion among agent builders without exaggeration.",
+        "educational_value": "Actionable implication for context hygiene in agent design, with clear numbers.",
+        "source_reliability": "Primary arXiv record with a supported quantitative claim, but a preprint on one benchmark and one model.",
+        "originality_potential": "Room to translate the finding into practical agent-design guidance while stating its limits."
+      },
+      "total_score": 78,
+      "max_total_score": 100,
+      "score_band": "suitable",
+      "audience_value": "Developers and CTOs building LLM agents learn that retaining failure content in context can sharply lower task success, which informs how they manage agent memory.",
+      "brand_relevance": "Shows the creator follows agent research and translates it into practical engineering guidance.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T08:00:00Z",
+        "note": "Trending-technology window from 26 Nov submission ends around 3 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 96.4,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "High: interpret what the finding could mean for agent design, clearly labelled as preliminary.",
+      "content_opportunity": "Explain the finding and its practical implication for agent context management, clearly framed as a preprint on one benchmark and model.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Concrete supported numbers",
+        "Practical for agent builders",
+        "Distinct from the other selections"
+      ],
+      "weaknesses": [
+        "Preprint",
+        "Single benchmark and model"
+      ],
+      "limitations": [
+        "Not peer reviewed; generalisation unknown"
+      ],
+      "rank": 4,
+      "selection_status": "selected",
+      "selection_reason": "Most substantive research topic with a concrete supported finding; adds a distinct AI-agents angle to the set.",
+      "override_reason": "Selected over event-020 (n8n deterministic-pipelines guide, 79), which ranks higher but comes from the same vendor on the same day and covers the same AI-workflow-reliability theme as the selected event-019; event-035 adds a distinct, evidence-backed agent-design topic.",
+      "passed_over": [
+        "event-020"
+      ],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-035.json"
+      },
+      "post_id": "post-003",
+      "selection_priority": 3,
+      "priority_band": "suitable",
+      "authoritative_title": "The Cost of Failure: retained error history lowers LLM agent success (arXiv preprint)",
+      "factual_basis": "Use only supported_claims, with their attributions, qualifications and factual_limitations. The original headlines and excluded_claims are not authoritative sources.",
+      "supported_claims": [
+        {
+          "claim_id": "event-035-c1",
+          "text": "On ALFWorld rollouts from Qwen3-8B, task success fell from 40.1% at zero error-token density to 6.7% at 40% or more",
+          "claim_type": "research_finding",
+          "assertion_type": "research_finding",
+          "central": true,
+          "status": "supported",
+          "qualification": null,
+          "evidence": [
+            {
+              "evidence_id": "ev-f1e958f3afeb",
+              "url": "https://arxiv.org/abs/2611.35727",
+              "source_key": "arxiv.org",
+              "tier": "primary",
+              "excerpt": "On natural ALFWorld rollouts from Qwen3-8B, success is 40.1% at zero ETD and 6.7% when ETD is at least 40%."
+            },
+            {
+              "evidence_id": "ev-f1e958f3afeb",
+              "url": "https://arxiv.org/abs/2611.35727",
+              "source_key": "arxiv.org",
+              "tier": "primary",
+              "excerpt": "Peer review status: preprint (no journal reference on arXiv)"
+            }
+          ]
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "evidence_id": "ev-f1e958f3afeb",
+          "url": "https://arxiv.org/abs/2611.35727",
+          "source_key": "arxiv.org",
+          "source_name": "arXiv",
+          "tier": "primary"
+        }
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2611.35727"
+      ],
+      "required_attributions": [
+        {
+          "claim_id": "event-035-c1",
+          "attribution": "arXiv preprint 'The Cost of Failure' (arxiv.org/abs/2611.35727)"
+        }
+      ],
+      "factual_limitations": [
+        "Preprint; not peer reviewed.",
+        "Single benchmark (ALFWorld) and single model (Qwen3-8B); do not generalise to all agents or models."
+      ],
+      "context_qualifications": [
+        "Present as a preliminary research result, not established practice."
+      ],
+      "corrections": [],
+      "excluded_claims": [],
+      "freshness_constraints": {
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T08:00:00Z",
+        "freshness_class": "trending_technology",
+        "original_event_date": "2026-11-26T08:13:09Z",
+        "freshness_status_at_selection": "current",
+        "note": "Trending-technology window from 26 Nov submission ends around 3 Dec."
+      },
+      "selected_at": "2026-11-30T08:38:14Z"
+    },
+    {
+      "event_id": "event-031",
+      "normalized_title": "Next.js v16.5.0-rc.0 release candidate (pre-release, not stable)",
+      "category": "web_mobile_development",
+      "content_category": "web_mobile_development",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 24,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 12,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 8,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 6,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 10,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Next.js is in the creator's verified expertise; Next.js release news is maximally on-brand.",
+        "audience_value": "Useful to Next.js teams planning upgrades, but an RC with one confirmed change gives limited value to founders and non-Next.js readers.",
+        "freshness": "Published 28 Nov; current, though an RC's news value peaks when the stable release ships.",
+        "engagement_potential": "Release-candidate notes attract developer interest but modest discussion.",
+        "educational_value": "Only one feature change (turbopackMinifyBeforeChunking default) is verified, limiting what can be taught.",
+        "source_reliability": "Primary source: the GitHub release itself.",
+        "originality_potential": "The creator's hands-on Next.js expertise allows a credible upgrade-planning perspective."
+      },
+      "total_score": 77,
+      "max_total_score": 100,
+      "score_band": "suitable",
+      "audience_value": "Next.js developers learn that 16.5 is in RC with one confirmed default change, useful for upgrade testing.",
+      "brand_relevance": "Strongly on-brand (verified expertise), but thin content for the broader founder audience.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T16:13:00Z",
+        "note": "Recent-news window from the 28 Nov RC; the stable 16.5.0 release would be the stronger moment.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 40.4,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate: upgrade-planning advice for an RC.",
+      "content_opportunity": "Hold for the stable Next.js 16.5 release, when the full change set can be explained; an RC post would be thin.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Verified expertise",
+        "Primary source"
+      ],
+      "weaknesses": [
+        "Release candidate only",
+        "One verified change"
+      ],
+      "limitations": [],
+      "rank": 5,
+      "selection_status": "reserve",
+      "selection_reason": "On-brand but scored 77, below the three selected and event-020; an RC with one verified change is better covered when 16.5 stable ships.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-031.json"
+      }
+    },
+    {
+      "event_id": "event-002",
+      "normalized_title": "Anthropic communications staffer denies Claude is trained to sabotage work, cites overcaution",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "news_releases",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 18,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 14,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 12,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 13,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 5,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "AI coding agents are a core interest; agent overcaution on long tasks matters to developers using Claude.",
+        "audience_value": "Developers using coding agents learn the vendor's explanation for stalls, a modest practical takeaway.",
+        "freshness": "28 Nov; current for the next couple of days.",
+        "engagement_potential": "Agent-behaviour controversies attract discussion.",
+        "educational_value": "Limited teachable content beyond the vendor's explanation.",
+        "source_reliability": "Two independent credible origins, but the denial is a staffer's X posts, not a formal statement.",
+        "originality_potential": "Little room beyond relaying the statement without commentary on Anthropic."
+      },
+      "total_score": 73,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Developers using AI coding agents learn Anthropic's explanation for reported stalls during long tasks.",
+      "brand_relevance": "Relevant but risks positioning the creator as amplifying vendor controversy.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T18:30:00Z",
+        "note": "Recent news; fades after about 72 hours.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 32.6,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date (date only; counted from end of day)"
+        }
+      },
+      "originality_potential": "Low: mostly relaying a statement.",
+      "content_opportunity": "Could explain agent overcaution on long tasks, attributed to an Anthropic communications staffer.",
+      "brand_risks": {
+        "level": "low",
+        "factors": [
+          "Vendor controversy framed by user accusations"
+        ],
+        "notes": "Usable only with exact attribution; not a priority.",
+        "review_flags": [
+          "Step 03 corrected the original reporting"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Verified, two origins",
+        "Relevant to AI coding tools"
+      ],
+      "weaknesses": [
+        "Statement-driven",
+        "Controversy framing"
+      ],
+      "limitations": [],
+      "rank": 6,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (73): relevant, but mainly a relayed statement with limited educational value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-002.json"
+      }
+    },
+    {
+      "event_id": "event-023",
+      "normalized_title": "ZeroQuarry serves SDLC and compliance policy to agents as skills over MCP",
+      "category": "saas_product_engineering",
+      "content_category": "saas_product_engineering",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 19,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 6,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 5,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "MCP, agent skills and SDLC policy sit in the creator's MCP and developer-tools interests.",
+        "audience_value": "Engineering leaders may find policy-as-skills interesting, but it is one vendor's product.",
+        "freshness": "Announced 30 Nov; very fresh.",
+        "engagement_potential": "Niche developer-tool news with moderate interest.",
+        "educational_value": "Some concept value (policy delivered to agents over MCP).",
+        "source_reliability": "Vendor's own claim with no independent coverage.",
+        "originality_potential": "Could discuss the pattern rather than the product."
+      },
+      "total_score": 69,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Engineering leaders see an example of delivering governance policy to coding agents via MCP.",
+      "brand_relevance": "On-theme, but promoting an unknown vendor's claim is weak for credibility.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T00:00:00Z",
+        "note": "Very fresh; Show HN interest fades within days.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 0.0,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date (date only; counted from end of day)"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Use as an example of policy-as-skills over MCP, clearly as a vendor claim.",
+      "brand_risks": {
+        "level": "low",
+        "factors": [
+          "Unverified vendor capability claims"
+        ],
+        "notes": "Would need clear attribution as the vendor's claim.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Fresh",
+        "MCP theme"
+      ],
+      "weaknesses": [
+        "Vendor-only claim",
+        "No independent coverage"
+      ],
+      "limitations": [],
+      "rank": 7,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (69): fresh and on-theme but rests solely on the vendor's own claim.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-023.json"
+      }
+    },
+    {
+      "event_id": "event-034",
+      "normalized_title": "PSE: tool planning is the key bottleneck in long-horizon LLM agents (arXiv preprint)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 19,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 10,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Agent tool-use evaluation is directly relevant to agentic workflows.",
+        "audience_value": "The practical takeaway (the planner matters most) is in the summary, not a supported claim, which limits usable value.",
+        "freshness": "Submitted 26 Nov; within the trending window until about 3 Dec.",
+        "engagement_potential": "Agent-architecture findings interest builders.",
+        "educational_value": "The framework idea is educational, but the key result is not claim-verified.",
+        "source_reliability": "Preprint; only the framework's existence is a supported claim.",
+        "originality_potential": "Room to discuss model allocation in agents, but limited by what is verified."
+      },
+      "total_score": 69,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Agent builders learn about decomposing tool use into planning, selection and execution.",
+      "brand_relevance": "On-brand research interest.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T14:00:00Z",
+        "note": "Trending window ends around 3 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 90.4,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Explain the planning/selection/execution decomposition; the planner-impact result would need verification first.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Relevant",
+        "Primary arXiv"
+      ],
+      "weaknesses": [
+        "Key finding not a supported claim",
+        "Preprint"
+      ],
+      "limitations": [],
+      "rank": 8,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (69): relevant, but its most useful finding is not among the supported claims.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-034.json"
+      }
+    },
+    {
+      "event_id": "event-029",
+      "normalized_title": "If you want failover to work, use it often (essay)",
+      "category": "saas_product_engineering",
+      "content_category": "saas_product_engineering",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 17,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 14,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 8,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 10,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 8,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Reliability engineering is relevant to SaaS and product engineering.",
+        "audience_value": "CTOs and engineers get a sound operational principle.",
+        "freshness": "Evergreen essay from 25 Nov; no news urgency.",
+        "engagement_potential": "Operational-practice posts earn moderate engagement.",
+        "educational_value": "Clear, actionable principle (exercise failover routinely).",
+        "source_reliability": "A single author's opinion essay; the principle is widely held but not evidence.",
+        "originality_potential": "The creator could relate it to product reliability."
+      },
+      "total_score": 68,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Technical leaders get a practical reminder to exercise failover during normal changes.",
+      "brand_relevance": "Fits product engineering, but generic SRE advice.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 115.6,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Explain why routinely exercised failover works better, attributed as the author's argument.",
+      "brand_risks": {
+        "level": "low",
+        "factors": [
+          "Opinion piece"
+        ],
+        "notes": "Must be attributed as the author's argument.",
+        "review_flags": [
+          "contains an opinion"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Evergreen",
+        "Actionable"
+      ],
+      "weaknesses": [
+        "Opinion",
+        "Generic"
+      ],
+      "limitations": [],
+      "rank": 9,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (68): solid evergreen idea, kept for a slower news day.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-029.json"
+      }
+    },
+    {
+      "event_id": "event-001",
+      "normalized_title": "Google DeepMind chief tells the FT recursive self-improvement drove Gemini's recent gains",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "news_releases",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "medium",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 17,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 12,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 13,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 5,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 5,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Frontier AI development is a research interest, though not the creator's hands-on expertise.",
+        "audience_value": "Interesting context for the audience but with no practical action.",
+        "freshness": "Dated 29 Nov; still current at the next publishing windows.",
+        "engagement_potential": "Self-improving AI is a high-interest topic.",
+        "educational_value": "Little teachable substance; no quantitative evidence was published.",
+        "source_reliability": "One medium-confidence secondary rewrite of a paywalled FT interview.",
+        "originality_potential": "Hard to add insight without speculation."
+      },
+      "total_score": 68,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Readers get context on how a frontier lab describes its progress.",
+      "brand_relevance": "Risk of amplifying an overstated AI capability claim; low practical alignment.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T00:00:00Z",
+        "note": "Recent news; fades within 72 hours.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 27.6,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Would only work as careful context on lab claims, with human oversight stated.",
+      "brand_risks": {
+        "level": "medium",
+        "factors": [
+          "Misleading AI capability claim risk ('AI did it itself')"
+        ],
+        "notes": "Step 03 already corrected an overstated headline.",
+        "review_flags": [
+          "Step 03 corrected the original reporting"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "High interest"
+      ],
+      "weaknesses": [
+        "Weak sourcing",
+        "Capability-claim risk"
+      ],
+      "limitations": [],
+      "rank": 10,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (68): high interest, but weak sourcing and capability-claim risk.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-001.json"
+      }
+    },
+    {
+      "event_id": "event-032",
+      "normalized_title": "DefenseComposer: measuring defense stacking against indirect prompt injection (arXiv preprint)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 17,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 8,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Agent security is relevant to AI agents and MCP interests.",
+        "audience_value": "Agent builders learn that stacked defenses can interact and break normal execution.",
+        "freshness": "Submitted 27 Nov; in the trending window until about 4 Dec.",
+        "engagement_potential": "Security research interests a technical subset.",
+        "educational_value": "Educational on defense-in-depth trade-offs.",
+        "source_reliability": "Preprint; supported claim covers the study's scope.",
+        "originality_potential": "Room for practical security framing."
+      },
+      "total_score": 68,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Agent builders learn about trade-offs when stacking prompt-injection defenses.",
+      "brand_relevance": "On-theme research.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-04T08:00:00Z",
+        "note": "Trending window ends around 4 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 72.1,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Explain defense-stacking trade-offs for agents, as a preprint.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "Related to event-033 (prompt-injection defenses) but a different study.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Relevant security topic"
+      ],
+      "weaknesses": [
+        "Preprint",
+        "Overlaps event-033's theme"
+      ],
+      "limitations": [],
+      "rank": 11,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (68): good but more specialised than the selected agent topic.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-032.json"
+      }
+    },
+    {
+      "event_id": "event-030",
+      "normalized_title": "Self-hosted agentic software development factory (personal write-up)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 18,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 12,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 11,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 6,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Running coding agents on self-hosted infrastructure fits AI coding tools and DevOps interests.",
+        "audience_value": "Interesting to developers; less relevant to founders.",
+        "freshness": "Evergreen personal write-up from 29 Nov.",
+        "engagement_potential": "Agent-setup posts attract developer curiosity.",
+        "educational_value": "Only the fact that the author built it is verified; details must come from the post.",
+        "source_reliability": "Personal blog; single source.",
+        "originality_potential": "Limited original angle without the creator's own setup."
+      },
+      "total_score": 65,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Developers see one person's approach to round-the-clock coding agents.",
+      "brand_relevance": "On-theme but someone else's personal project.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 16.6,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low to moderate.",
+      "content_opportunity": "Could illustrate self-hosted agent workflows, attributed to the author.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "On-theme"
+      ],
+      "weaknesses": [
+        "Single personal source",
+        "Thin verified content"
+      ],
+      "limitations": [],
+      "rank": 12,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (65): interesting but thin on verified, transferable content.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-030.json"
+      }
+    },
+    {
+      "event_id": "event-026",
+      "normalized_title": "Peat: open-source fork of Neon's serverless Postgres on the latest PostgreSQL",
+      "category": "saas_product_engineering",
+      "content_category": "saas_product_engineering",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 17,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 12,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 8,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 6,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Open-source serverless Postgres is relevant to SaaS infrastructure and open-source interests.",
+        "audience_value": "Useful to infrastructure-minded CTOs; niche for founders.",
+        "freshness": "Show HN on 28 Nov; within the trending window.",
+        "engagement_potential": "Niche infrastructure news.",
+        "educational_value": "Some educational value about forks and serverless Postgres.",
+        "source_reliability": "Primary repository source.",
+        "originality_potential": "Limited original angle."
+      },
+      "total_score": 64,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Infrastructure teams learn about a new open-source serverless Postgres fork.",
+      "brand_relevance": "On-theme tool discovery.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-05T22:00:00Z",
+        "note": "Trending window ends around 5 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 34.0,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Tool discovery post on Peat, stating it is not affiliated with Neon.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Primary source"
+      ],
+      "weaknesses": [
+        "Very new project",
+        "Niche"
+      ],
+      "limitations": [],
+      "rank": 13,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (64): useful discovery for a niche audience.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-026.json"
+      }
+    },
+    {
+      "event_id": "event-025",
+      "normalized_title": "Training a 1B-parameter LLM from scratch (personal write-up)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 16,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 11,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 11,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "LLM training is a research interest, not the creator's expertise.",
+        "audience_value": "Curious developers benefit; little for founders or clients.",
+        "freshness": "Evergreen write-up from 29 Nov.",
+        "engagement_potential": "From-scratch LLM stories attract curiosity.",
+        "educational_value": "Educational in principle, but only the fact that he trained it is verified.",
+        "source_reliability": "Primary personal write-up.",
+        "originality_potential": "Hard to add a perspective without first-hand experience."
+      },
+      "total_score": 64,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Developers learn that training a 1B model from scratch is feasible for an individual.",
+      "brand_relevance": "Tangential to the founder positioning.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 8.6,
+          "max_age_hours": null,
+          "reference": "original_event_date (date only; counted from end of day)"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Explain what training a small LLM involves, attributed to the author.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Interesting"
+      ],
+      "weaknesses": [
+        "Tangential",
+        "Thin verified details"
+      ],
+      "limitations": [],
+      "rank": 14,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (64): interesting but tangential to the audience.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-025.json"
+      }
+    },
+    {
+      "event_id": "event-022",
+      "normalized_title": "The Tao of Coding with Agent Harnesses (essay)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 16,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 11,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 10,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 5,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 8,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Coding with agents is on-theme.",
+        "audience_value": "Light, reflective value for developers.",
+        "freshness": "Evergreen essay from 29 Nov.",
+        "engagement_potential": "Playful format can attract some engagement.",
+        "educational_value": "More philosophical than practical.",
+        "source_reliability": "Primary source for its own existence.",
+        "originality_potential": "Room for reflection, but subjective."
+      },
+      "total_score": 63,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Developers get reflective framing on working with coding agents.",
+      "brand_relevance": "On-theme, light.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "educational",
+          "age_hours_min": 8.6,
+          "max_age_hours": null,
+          "reference": "original_event_date (date only; counted from end of day)"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Reflective post on practices for coding with agents, attributed to the essay.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Evergreen"
+      ],
+      "weaknesses": [
+        "Low practical value"
+      ],
+      "limitations": [],
+      "rank": 15,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (63): pleasant but low practical value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-022.json"
+      }
+    },
+    {
+      "event_id": "event-015",
+      "normalized_title": "Peak XV's Rajan Anandan says India's AI and startup boom is still in early stages",
+      "category": "entrepreneurship_business",
+      "content_category": "entrepreneurship_business",
+      "content_mix": "business_founder_insights",
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 15,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 11,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 4,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 5,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "India's startup ecosystem is relevant to a founder, but this is a general market view.",
+        "audience_value": "Founders get a VC's market perspective.",
+        "freshness": "28 Nov; about 50 hours old at the next window, near the end of its 72-hour window.",
+        "engagement_potential": "Market-optimism posts attract engagement.",
+        "educational_value": "Little actionable content.",
+        "source_reliability": "Single medium-confidence source.",
+        "originality_potential": "Hard to add insight without personal opinions."
+      },
+      "total_score": 61,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Founders hear a leading VC's view of India's AI market.",
+      "brand_relevance": "Relevant to an Indian founder, but generic.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T08:56:00Z",
+        "note": "Recent news; fades after about 72 hours.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 47.7,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Would relay a VC's prediction with attribution.",
+      "brand_risks": {
+        "level": "low",
+        "factors": [
+          "Prediction (a million GPUs) must be attributed"
+        ],
+        "notes": "Low risk with attribution.",
+        "review_flags": [
+          "contains a prediction"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Relevant ecosystem"
+      ],
+      "weaknesses": [
+        "Single source",
+        "Generic"
+      ],
+      "limitations": [],
+      "rank": 16,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (61): generic market commentary.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-015.json"
+      }
+    },
+    {
+      "event_id": "event-014",
+      "normalized_title": "Nigeria's Omata AI builds a WhatsApp-native business operating system for SMEs",
+      "category": "entrepreneurship_business",
+      "content_category": "entrepreneurship_business",
+      "content_mix": "business_founder_insights",
+      "verification_status": "verified",
+      "verification_confidence": "medium",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 15,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 13,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 6,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 5,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 4,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "A messaging-native SaaS for SMEs touches startups and product engineering.",
+        "audience_value": "Founders see an example of building for the channel customers already use.",
+        "freshness": "A profile with no clear launch date; mildly current.",
+        "engagement_potential": "Moderate interest among founders; not a discussion driver.",
+        "educational_value": "Some product-strategy lesson.",
+        "source_reliability": "Single medium-confidence source.",
+        "originality_potential": "Product-strategy angle possible."
+      },
+      "total_score": 61,
+      "max_total_score": 100,
+      "score_band": "reserve",
+      "audience_value": "Founders see a channel-first product approach for SMEs.",
+      "brand_relevance": "Fits product thinking.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T06:00:00Z",
+        "note": "Trending window until about 4 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 74.6,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Moderate.",
+      "content_opportunity": "Product-strategy lesson on building inside WhatsApp for SMEs.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Product lesson"
+      ],
+      "weaknesses": [
+        "Single source",
+        "Launch date unknown"
+      ],
+      "limitations": [],
+      "rank": 17,
+      "selection_status": "reserve",
+      "selection_reason": "Reserve band (61): interesting product example but thinly sourced.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-014.json"
+      }
+    },
+    {
+      "event_id": "event-033",
+      "normalized_title": "Argus: kernel-layer eBPF runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 14,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 9,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 7,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Agent security is relevant, but kernel and eBPF internals are far from the creator's stack.",
+        "audience_value": "Too low-level for most of the audience.",
+        "freshness": "Submitted 26 Nov; in the trending window.",
+        "engagement_potential": "Specialist interest.",
+        "educational_value": "Educational for security engineers.",
+        "source_reliability": "Primary arXiv record, but a preprint that is not peer reviewed.",
+        "originality_potential": "Little room for the creator to add perspective."
+      },
+      "total_score": 56,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Security engineers learn about kernel-layer agent defenses.",
+      "brand_relevance": "Off-centre for the audience.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T18:00:00Z",
+        "note": "Trending window ends around 3 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 86.1,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Specialist security explainer; poor fit.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "Related to event-032 but a different study.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Novel"
+      ],
+      "weaknesses": [
+        "Too specialised"
+      ],
+      "limitations": [],
+      "rank": 18,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Below the 60-point reserve band: too specialised for the audience.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-033.json"
+      }
+    },
+    {
+      "event_id": "event-010",
+      "normalized_title": "Hassett: AI-chip access must be tightened if advanced chips reached China, including via data centers",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 10,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 9,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 12,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 3,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 9,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 2,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Export-control policy is industry context, not the creator's niche.",
+        "audience_value": "Little actionable value for the audience.",
+        "freshness": "Dated 29 Nov; still current at the next publishing windows.",
+        "engagement_potential": "Moderate, politically charged interest.",
+        "educational_value": "Little to teach; no policy was announced.",
+        "source_reliability": "Three credible outlets.",
+        "originality_potential": "Little room for insight."
+      },
+      "total_score": 54,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal for builders and founders.",
+      "brand_relevance": "Political or regulatory; weak fit.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T17:00:00Z",
+        "note": "Recent news.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 15.2,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Very low.",
+      "content_opportunity": "None worth pursuing.",
+      "brand_risks": {
+        "level": "medium",
+        "factors": [
+          "Political or regulatory topic"
+        ],
+        "notes": "Only usable for a business-consequence angle, which the evidence lacks.",
+        "review_flags": [
+          "policy, regulation or political matter"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Well sourced"
+      ],
+      "weaknesses": [
+        "Off-niche",
+        "No new policy"
+      ],
+      "limitations": [],
+      "rank": 19,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 54: well sourced but off-niche political commentary.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-010.json"
+      }
+    },
+    {
+      "event_id": "event-009",
+      "normalized_title": "Trump says Nvidia will soon unveil two chips that make Blackwell obsolete",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 10,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 8,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 12,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 2,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 2,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "AI chips matter to the industry, but chip politics is far from the creator's expertise.",
+        "audience_value": "No actionable value; an unconfirmed political statement.",
+        "freshness": "Very fresh (29 Nov).",
+        "engagement_potential": "Political statements drive engagement, which should not be rewarded.",
+        "educational_value": "Nothing to teach: no names, specs or dates.",
+        "source_reliability": "The statement is verified; its content is an unconfirmed prediction.",
+        "originality_potential": "Little room for honest insight."
+      },
+      "total_score": 54,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal: an unconfirmed prediction by a politician.",
+      "brand_relevance": "Political framing is a poor fit for a founder brand.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T22:00:00Z",
+        "note": "Recent news.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 10.2,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Very low.",
+      "content_opportunity": "None worth pursuing.",
+      "brand_risks": {
+        "level": "medium",
+        "factors": [
+          "Political statement",
+          "Unconfirmed product prediction"
+        ],
+        "notes": "Would need heavy attribution and adds little.",
+        "review_flags": [
+          "contains a prediction"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Fresh"
+      ],
+      "weaknesses": [
+        "Unconfirmed",
+        "Political",
+        "Low value"
+      ],
+      "limitations": [],
+      "rank": 20,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 54: an unconfirmed political prediction with no practical value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-009.json"
+      }
+    },
+    {
+      "event_id": "event-011",
+      "normalized_title": "Jensen Huang to face congressional questioning this week over ties to a suspected Chinese spy",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 8,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 7,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 12,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 2,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 9,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 1,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "A CEO's congressional questioning over personal ties is not the creator's niche.",
+        "audience_value": "No practical value to the audience.",
+        "freshness": "Scheduled this week; fresh.",
+        "engagement_potential": "Scandal drives engagement, which must not be rewarded.",
+        "educational_value": "Nothing educational.",
+        "source_reliability": "Three credible outlets.",
+        "originality_potential": "No legitimate original angle."
+      },
+      "total_score": 52,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "None of value: a personal and legal scandal.",
+      "brand_relevance": "Personal allegations and espionage suspicion are unacceptable engagement bait for a founder brand.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T18:00:00Z",
+        "note": "Hearings this week.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 35.5,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "None.",
+      "content_opportunity": "None.",
+      "brand_risks": {
+        "level": "high",
+        "factors": [
+          "Personal allegations (suspected spy)",
+          "Unresolved legal matter",
+          "Political controversy"
+        ],
+        "notes": "Excluded regardless of score.",
+        "review_flags": [
+          "contains an allegation",
+          "legal or investigative matter"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Well sourced"
+      ],
+      "weaknesses": [
+        "Scandal",
+        "Off-niche"
+      ],
+      "limitations": [],
+      "rank": 21,
+      "selection_status": "rejected_brand_risk",
+      "selection_reason": "Excluded for brand risk: it centres on personal allegations and an unresolved investigation.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-011.json"
+      }
+    },
+    {
+      "event_id": "event-024",
+      "normalized_title": "Evolve-guardian: static checks that stop AI self-improvement loops from merging fake improvements",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 14,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 8,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 6,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 4,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Guarding AI self-improvement loops is an AI-tooling topic.",
+        "audience_value": "A one-star new repository with little proven value to the audience.",
+        "freshness": "Repository created 29 Nov; inside the trending window.",
+        "engagement_potential": "Low interest: a brand-new one-star repository draws little attention.",
+        "educational_value": "Little to teach from the verified claim.",
+        "source_reliability": "The repository exists; its usefulness is unproven.",
+        "originality_potential": "Limited room to add perspective on an unproven tool."
+      },
+      "total_score": 51,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal: an unproven new repository.",
+      "brand_relevance": "Neutral.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-06T18:00:00Z",
+        "note": "Trending window.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 13.9,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "None worth pursuing now.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": [
+          "Step 03 corrected the original reporting"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Primary source"
+      ],
+      "weaknesses": [
+        "Unproven",
+        "Tiny project"
+      ],
+      "limitations": [],
+      "rank": 22,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 51: verified but too immature to give the audience value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-024.json"
+      }
+    },
+    {
+      "event_id": "event-028",
+      "normalized_title": "Cloudflare Radar post-quantum encryption adoption dashboard",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 11,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 11,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 6,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 7,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Post-quantum encryption is a technology trend, but adjacent to the niche.",
+        "audience_value": "Some awareness value for technical leaders.",
+        "freshness": "A standing dashboard, not news.",
+        "engagement_potential": "Low engagement without figures.",
+        "educational_value": "Educational topic in principle.",
+        "source_reliability": "The page text had no figures; numbers would need to be read live.",
+        "originality_potential": "Limited room without live adoption figures to interpret."
+      },
+      "total_score": 51,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Technical leaders learn that adoption data exists.",
+      "brand_relevance": "Neutral.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen dashboard.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "evergreen",
+          "age_hours_min": 8000.6,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "A post-quantum readiness explainer would need live figures first.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Primary source"
+      ],
+      "weaknesses": [
+        "No figures",
+        "Not news"
+      ],
+      "limitations": [],
+      "rank": 23,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 51: no verified figures and no news hook.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-028.json"
+      }
+    }
+  ]
+}

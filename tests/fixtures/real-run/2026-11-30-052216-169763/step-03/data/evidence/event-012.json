@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-012",
+  "working_title": "Rocket.new shutting down: building ends Dec 5, platform closes Dec 31",
+  "candidate_ids": [
+    "c-3ac99e922608"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-012-c1",
+      "text": "Rocket.new is shutting down and the platform closes on December 31, 2026",
+      "claim_type": "shutdown",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-3ac99e922608"
+    },
+    {
+      "claim_id": "event-012-c2",
+      "text": "Rocket.new users can keep building until December 5",
+      "claim_type": "shutdown",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-3ac99e922608"
+    },
+    {
+      "claim_id": "event-012-c3",
+      "text": "Rocket's fundraise collapsed after due diligence reportedly found revenue discrepancies",
+      "claim_type": "funding",
+      "assertion_type": "allegation",
+      "central": false,
+      "from_candidate_id": "c-3ac99e922608"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-24cd3c943a7d",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      },
+      "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+      "final_url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+      "canonical_url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698",
+      "source_key": "inshorts.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Rocket New, one of India's first vibe-coding startups, to abruptly shut down | Rocket to refund users for unused credits | Inshorts",
+      "publisher": "Inshorts",
+      "author": "Ashley Paul",
+      "published_at": "2026-11-29T12:25:51Z",
+      "updated_at": "2026-11-29T12:25:51Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Rocket New, one of India's first vibe-coding startups, to abruptly shut down | Rocket to refund users for unused credits | Inshorts\nSuratbased Rocket New, one of India's first vibecoding startups, will shut down abruptly by the end of this year, 18 months after it was launched. The decision came as Rocket's proposed 4050 million fundraise at a 500million valuation fell through when EY reportedly uncovered significant discrepancies in its financials. The startup, formerly called DhiWise, has already paused new signups.\nRocket New, one of India's first vibe-coding startups, to abruptly shut down Surat-based Rocket New, one of India's first vibe-coding startups, will shut down abruptly by the end of this year, 18 months after it was launched. The decision came as Rocket's proposed $40-50 million fundraise at a $500-million valuation fell through when EY reportedly uncovered significant discrepancies in its financials. The startup, formerly called DhiWise, has already paused new sign-ups. read more at Moneycontrol",
+      "text_sha256": "sha256:2d58b2cc06eb00a026c1d64ac545ffb6be87b22d162f2d559938edefe9ceb63f",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-28300df12080",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+        "purpose": "resolved publisher article"
+      },
+      "url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "final_url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "canonical_url": "https://startupfortune.com/rocketnew-is-shutting-down-and-users-have-until-december-5-to-keep-building/",
+      "source_key": "startupfortune.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:02:09Z",
+      "title": "Rocket.new is shutting down and users have until December 5 to keep building",
+      "publisher": "Startup Fortune",
+      "author": "Walter Schulze",
+      "published_at": "2026-11-29T09:51:12Z",
+      "updated_at": "2026-11-29T09:51:12Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Rocket.new is shutting down and users have until December 5 to keep building\nSurat vibe coding startup Rocket.new, formerly DhiWise, will close on December 31, 2026. See export deadlines, refund terms and the disputed claims.\nMove your code first and argue about the company later. If your business relies on anything made or hosted on Rocket.new, getting it out is now a job with a hard date attached. Building on Rocket.new ends after Saturday, December 5, and the platform closes for good on December 31. So yes, Rocket.new is shutting down. The Surat startup, formerly known as DhiWise, told users by email on November 28. \"After careful consideration, we have decided to wind down Rocket,\" reads the message, which The Open Press says was shared on social media by Gaurav Dixit, chief executive of Skillops. Until the first deadline, you can keep using whatever tokens or credits you have left. From December 6, anything that consumes credits is switched off. The Open Press and Lapaas Voice report that project downloads, publishing, custom domains, GitHub sync and Android APK downloads will stay available until closure. After that, accounts, projects and data can't be reached, and hosted sites go offline. New sign-ups, subscriptions, renewals, plan changes and top-ups have already stopped. If you've paid for subscription time beyond the building cutoff, the unused part is due back to your original payment method, with processing expected before the platform closes. Those two reports don't mention refunds for credits bought separately, so ask about yours in writing. Free users have the most reason to check early. OpenAI's reported /goal command for Codex CLI moves developer tooling from prompt-and-response assistance toward persistent autonomous operation, a transition that is establishing long-running agent sessions as a market default faster than most startup engineering teams have updated their workflows, QA practices, or security posture to... - how to prepare startups for autonomous coding agents - autonomous developer tools changing startup engineering workflows Rocket's help pages, which describe its normal rules, put code downloads and GitHub pushes behind a paid plan. New subscriptions are paused, and the shutdown reports don't say whether that restriction has been lifted. If you're on the free tier, contact support now and get a clear answer on how you'll export. The Open Press reports that support will remain available during the transition. If you can export, do it twice. Download the ZIP from Code view in a web browser, then push the project to GitHub. Two-way sync only covers Next.js TypeScript projects, and it sends changes to a branch called rocket-update with a pull request into main. Merge that request, or your main branch may be behind. Other frameworks need a manual push. Don't expect your live keys in the download. Rocket's documentation says the ZIP carries environment variable templates with placeholder values, so you'll have to fill in your staging and production settings yourself. If you connected your own Supabase project, make sure you can log in to it directly. If you take payments through Stripe, update any webhook address that changes in the move. Next, deploy somewhere else and test the parts that earn you money, starting with sign-up and checkout. Custom domains are connected through Rocket's Vercel account, according to its help pages, and DNS changes can take up to 48 hours to spread. Switch in mid-December and leave yourself room to fix what breaks. Hold off on deleting your Rocket account too, because the company's FAQ says account data is then permanently removed within 48 hours. Why is Rocket.new closing? Lapaas Voice links the decision to funding that was no longer available and continuing uncertainty over leadership. Rocket had been in advanced talks to raise $40 million to $50 million at a valuation of about $500 million, with 360 One and Avataar involved. The Open Press reports that due diligence by EY allegedly found annual recurring revenue, claimed at about $60 million, was really in the single-digit millions. Inconsistencies in marketing spend, invoices and vendor payments were allegedly flagged as well. Moneycontrol reported the concerns on November 18. Rocket disputes the allegations. Its spokesperson told Moneycontrol that diligence wasn't concluded because of co-founder Vishal Virani's health and the postponement of the round, and denied any mismatch in reported revenue. Lapaas Voice cautions that no full EY report is public and that the concerns shouldn't be treated as proof of fraud. The company had well-known backers. In September 2025, TechCrunch reported a $15 million seed round led by Salesforce Ventures, joined by Accel and Together Fund. Virani then put annual recurring revenue at $4.5 million, counted more than 10,000 paid subscribers and set a target of $60 million to $70 million by June 2026. A target tells you nothing about what was later achieved. By April, the company was reporting more than 1.5 million users and annualized average revenue per user in the $4,000 range, while TechCrunch noted that paying customer numbers weren't disclosed in detail. Content creator Derrick Downey Jr. built DualShot Recorder, an iPhone app that captures vertical and horizontal video simultaneously, using ChatGPT, Claude, and Google Antigravity without writing any code himself. The app launched at $6.99, hit number one on Apple's paid App Store chart within twelve hours, and held the position for eight days... - how to build iPhone app without coding experience - AI tools for app development for non-programmers Frankly, if you're investing in an AI startup, an ARR figure on its own shouldn't get your money. Ask which month or quarter was multiplied out to a year, and how much of it came from top-ups or one-time charges that may never repeat. You need the paying customer count next to the average each customer pays. Then trace a sample of invoices to bank receipts, go through refunds and cancellations, and check the marketing bills behind the growth. A big user total answers none of those questions. Founders can save weeks by having those records ready before anyone asks. At Rocket, Lapaas Voice reports, a full transition plan for employees hadn't been disclosed. Also read: India's Finance Ministry flags more inflation risk days before RBI rate call • DoorDash's Instacart deal could cost gig workers a rival bidder for their time • Swiggy Instamart is reportedly cutting 340 jobs after a ₹895 crore loss This article is posted in Startup News, check it out for more related stories. Join the discussion Open in the community → Almost there. Sign in and your reply posts straight away.",
+      "text_sha256": "sha256:b62e522a3e61b76c6fea59b7b6626dea186cafd0c4fbdb18dfa5f483ad91eeee",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "The Surat startup, formerly known as DhiWise, told users by email on November 28.",
+        "Custom domains are connected through Rocket's Vercel account, according to its help pages, and DNS changes can take up to 48 hours to spread.",
+        "Its spokesperson told Moneycontrol that diligence wasn't concluded because of co-founder Vishal Virani's health and the postponement of the round, and denied any mismatch in reported revenue."
+      ],
+      "candidate_ids": [
+        "c-3ac99e922608"
+      ]
+    },
+    {
+      "evidence_id": "ev-62a5e83ce06d",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://mlq.ai/news/vibe-coding-startup-rocket-to-shut-down-dec-31-as-investors-lose-faith/"
+      },
+      "url": "https://mlq.ai/news/vibe-coding-startup-rocket-to-shut-down-dec-31-as-investors-lose-faith/",
+      "final_url": null,
+      "canonical_url": null,
+      "source_key": "mlq.ai",
+      "fetch_status": "access_restricted",
+      "notes": "HTTP 403; not bypassed",
+      "http_status": 403,
+      "retrieved_at": "2026-11-30T06:08:03Z",
+      "title": null,
+      "publisher": null,
+      "author": null,
+      "published_at": null,
+      "updated_at": null,
+      "date_sources": {},
+      "text": "",
+      "text_sha256": null,
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-b0e30354ef41",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+      },
+      "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+      "final_url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+      "canonical_url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31",
+      "source_key": "theopenpress.in",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:03Z",
+      "title": "Rocket New Shutdown: AI Vibe Coding Startup to Close on December 31 After Fundraise Collapse",
+      "publisher": "The Open Press",
+      "author": "Business Desk",
+      "published_at": "2026-11-29T08:11:00Z",
+      "updated_at": "2026-11-30T06:04:00Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Rocket New Shutdown: AI Vibe Coding Startup to Close on December 31 After Fundraise Collapse\nRocket New shutdown: the Surat AI vibe coding startup closes on December 31, 2026, after its $40-50 million fundraise collapsed amid EY due diligence findings.\nAI vibe coding startup Rocket New is shutting down its platform by the end of this year. The Surat-based company told users in an email sent on November 28 that the service will close on December 31, 2026, leaving them just over a month to export their projects and move websites hosted on the platform to another service. \"After careful consideration, we have decided to wind down Rocket. The platform will close on December 31, 2026,\" the company said in the email, which was shared on social media by Gaurav Dixit, chief executive of Skillops. The shutdown comes days after it was reported that Rocket New was considering a complete closure of its operations. A phased shutdown for users The wind down will happen in stages so that users get time to move their work. Users can continue building and using the platform until December 5, using the tokens or credits left in their accounts. From December 6, building and other features that consume credits will be disabled, while access to project downloads, website publishing, custom domains, Github synchronisation and APK downloads will remain. All accounts, projects and data will become inaccessible after December 31, and websites hosted on the platform, including those running on custom domains, will also go offline. The company has asked users to download their projects and data well ahead of the shutdown, and said its support team will remain available through the transition to help users export their work. As part of the shutdown, Rocket New has already paused new sign-ups, subscriptions, renewals, plan changes and token top-ups. Existing subscribers will not be charged for renewals, the company said. It has also said it will refund users who paid for subscription periods extending beyond December 5. Refunds will cover the unused period after that date, will be credited to the original payment method, and processing is expected to be completed before December 31. Fundraise collapse behind the closure The shutdown follows the collapse of Rocket New's proposed $40-50 million fundraise at a valuation of around $500 million, after financial due diligence by EY reportedly uncovered significant discrepancies in its financials. The Surat-based startup had told prospective investors it was clocking around $60 million in annual recurring revenue, but the review found the actual figure was in the single-digit millions. EY also flagged inconsistencies involving marketing spending, invoices and vendor payments, according to people familiar with the process. Rocket New disputed the allegations, attributing the postponement of the round to the health situation of co-founder Vishal Virani. The funding talks had involved investors 360 One and Avataar, but the process fell through amid the due diligence concerns and uncertainty around the founder's availability. It was reported on November 18 that a complete shutdown was among the options being considered by the company and its existing investors, and in such cases investors typically write off their investments. A breakout startup that ran out of road Rocket New, formerly known as DhiWise, had been viewed as one of India's breakout AI startups after pivoting to vibe coding, and had raised capital from investors including Accel, Salesforce Ventures, Together Fund and India Quotient. Its founders are Rahul Shingala, Vishal Virani and Deepak Dhanak. The shutdown marks an abrupt end to Rocket New's attempt to capitalise on the global boom in AI-powered coding tools, a space that has drawn significant investor interest as startups race to make software development accessible through natural-language prompts. With the platform set to go offline by December 31, users will now have just over a month to migrate their projects and find alternative tools to continue building. Key dates in the shutdown Frequently Asked Questions When will Rocket New shut down? Rocket New will close its platform on December 31, 2026. Users can keep building until December 5, after which building features will be disabled, and all accounts, projects and data will become inaccessible after December 31. Why is Rocket New shutting down? The shutdown follows the collapse of its proposed $40-50 million fundraise at a valuation of around $500 million, after EY due diligence reportedly found significant discrepancies, including annual recurring revenue in the single-digit millions against a claimed $60 million. Will Rocket New users get a refund? Yes. The company said it will refund users who paid for subscription periods extending beyond December 5, covering the unused period after that date, credited to the original payment method before December 31. Read More: Air India Turnaround: Board Determined to See Revamp Through Despite Rs 22,000 Crore Loss Read More: India Market Surge: November Rally Tops 11% as Options Traders Hedge Heavily",
+      "text_sha256": "sha256:ea32bacc945959b5d67af4c14ea8cc351e293b5528830db00fe5f9ce8373746e",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "The Surat-based company told users in an email sent on November 28 that the service will close on December 31, 2026, leaving them just over a month to export their projects and move websites hosted on the platform to another service.",
+        "The Surat-based startup had told prospective investors it was clocking around $60 million in annual recurring revenue, but the review found the actual figure was in the single-digit millions.",
+        "EY also flagged inconsistencies involving marketing spending, invoices and vendor payments, according to people familiar with the process."
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-c511bcafefa7",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi"
+      },
+      "url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi",
+      "final_url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi",
+      "canonical_url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi",
+      "source_key": "dev.to",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:02Z",
+      "title": "Rocket New is shutting down: how to get your app out before December 31",
+      "publisher": "DEV Community",
+      "author": "Veer Solanki",
+      "published_at": "2026-11-29T10:16:45Z",
+      "updated_at": "2026-11-29T10:16:45Z",
+      "date_sources": {
+        "published_at": "article_json_ld",
+        "updated_at": "article_meta"
+      },
+      "text": "Rocket New is shutting down: how to get your app out before December 31\nRocket New, the Surat-based AI vibe coding platform, emailed users on November 28 to say it is... Tagged with webdev, ai, programming, startup.\nRocket New, the Surat-based AI vibe coding platform, emailed users on November 28 to say it is winding down. The platform closes on December 31, 2026. If you built an app or a website on it, you have less time than that date suggests. Here's the timeline, and a practical way to move your work out without surprises. The timeline | When | What happens | |---|---| | Already | New sign-ups, subscriptions, renewals, plan changes and token top-ups are paused | | Until Dec 5 | You can keep building with the tokens or credits left in your account | | From Dec 6 | Features that consume credits are disabled. Project downloads, website publishing, custom domains, GitHub sync and APK downloads still work | | Dec 31 | All accounts, projects and data become inaccessible. Hosted websites go offline, including those on custom domains | Rocket says users who paid for subscription periods beyond December 5 will be refunded for the unused time, credited to the original payment method before December 31. So the practical deadline for changing anything with Rocket's AI is December 5. After that, you can only take what you have. Step 1: Inventory everything Before you download anything, list what you actually have: - Every project, including drafts and old experiments - Which ones are live, and on which domains - Any mobile builds you might need an APK for - Environment variables, API keys and third-party services each project talks to (auth, database, payments, analytics) That last item is the one people forget. The code is only half the app. The other half is configuration that lived in the platform's settings. Step 2: Get the code into a repo you own Use GitHub sync if you can, since it gives you history and a remote copy in one step. Also download the project files directly. Two copies in two places is cheap insurance. git clone https://github.com/ / .git cd git log --oneline | head If the history looks right, you're in good shape. Step 3: Run it outside the platform This is the step that matters most. Code that has only ever run inside a builder can depend on things you can't see: preview environment variables, hosted assets, platform-specific config. Open the project's README or config files to find how it builds, install dependencies, and run it locally. Note every error. Common ones: - Missing environment variables - Hardcoded URLs pointing at the old hosting - Assets (images, fonts) that were served from the platform rather than bundled Fix these now, while the old version is still live for comparison. Step 4: Move hosting and DNS early Pick a host that suits the stack, deploy, and test the new URL. Then update your domain's DNS records to point at the new host. DNS changes can take time to spread, so don't leave this to December 30. If you have users, tell them about any downtime window before you switch. Step 5: Do the same for mobile If you shipped Android builds, download the APKs while you still can, and make sure you have the source and signing setup needed to build future updates yourself. The lesson for everyone else AI builders are a great way to go from idea to working app quickly. But a builder is a dependency like any other, and dependencies can disappear. Before you put real work into one, check three things: - Can I export the full source code? - Does the export run without the platform? - Can I host it anywhere I like? If the answer to any of those is no, you're renting your app, not owning it. That's part of why I like open source tools. Mirage, the sketch-to-code builder I'm working on, is MIT licensed, so whatever happens to the project, the code stays with you. If you were building on Rocket New, what are you moving to? I'm Veer, I write about AI, tech and society at SpaceRock. More of my work: veersolanki.in",
+      "text_sha256": "sha256:71b47bf55c7bd277f90b62c8589c3ea429f2c8552fe0dd8038c5f090e0aafe46",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://inshorts.com/en/news/rocket-new--one-of-india-s-first-vibe-coding-startups--to-abruptly-shut-down-1795955151698"
+      },
+      "evidence_ids": [
+        "ev-24cd3c943a7d"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://theopenpress.in/article/rocket-new-shutdown-ai-vibe-coding-startup-closes-december-31"
+      },
+      "evidence_ids": [
+        "ev-b0e30354ef41"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://dev.to/imveersolanki/rocket-new-is-shutting-down-how-to-get-your-app-out-before-december-31-48oi"
+      },
+      "evidence_ids": [
+        "ev-c511bcafefa7"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://mlq.ai/news/vibe-coding-startup-rocket-to-shut-down-dec-31-as-investors-lose-faith/"
+      },
+      "evidence_ids": [
+        "ev-62a5e83ce06d"
+      ],
+      "fetch_status": [
+        "access_restricted"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

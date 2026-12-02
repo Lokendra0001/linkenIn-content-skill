@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- Source of the infographic footer strip (light and dark). Build: see SOURCES.md. Layout follows the T01 footer
+     of transcript-to-visual: 1398 x 117, grey top rule, portrait + name on the left, brand mark + wordmark on the right. -->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0;background:transparent}
+  .band{width:1398px;height:117px;position:relative;box-sizing:border-box;font-family:-apple-system,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+        display:flex;align-items:center;justify-content:space-between;padding:8px 52px 0 57px}
+  .band::before{content:"";position:absolute;left:0;right:0;top:1px;height:7px;background:#CBC7C4}
+  .light{background:#FFFFFF;color:#111111} .dark{background:#000000;color:#FFFFFF}
+  .who{display:flex;align-items:center;gap:15px}
+  .who img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 2px var(--ring)}
+  .light .who img{--ring:#111111} .dark .who img{--ring:rgba(255,255,255,.35)}
+  .name{font-size:25px;font-weight:700;letter-spacing:-.2px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{height:46px} .word{height:38px}
+  .dark .mark,.dark .word{filter:brightness(0) invert(1)}
+  .sep{width:1.5px;height:34px;margin:0 6px;background:currentColor;opacity:.25}
+  .url{font-size:22px;font-weight:600;letter-spacing:-.1px}
+</style></head><body>
+<div class="band TONE">
+  <div class="who"><img src="parth-patil-portrait.png" alt=""><span class="name">Parth Patil</span></div>
+  <div class="brand"><img class="mark" src="techsamrajya-mark.svg" alt=""><img class="word" src="techsamrajya-wordmark.svg" alt="">
+    <span class="sep"></span><span class="url">techsamrajya.com</span></div>
+</div></body></html>

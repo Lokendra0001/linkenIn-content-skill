@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T08:38:14Z",
+  "topics": [
+    {
+      "event_id": "event-033",
+      "normalized_title": "Argus: kernel-layer eBPF runtime defense for LLM agents against indirect prompt injection (arXiv preprint)",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "educational_technical",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 14,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 9,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 9,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 7,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Agent security is relevant, but kernel and eBPF internals are far from the creator's stack.",
+        "audience_value": "Too low-level for most of the audience.",
+        "freshness": "Submitted 26 Nov; in the trending window.",
+        "engagement_potential": "Specialist interest.",
+        "educational_value": "Educational for security engineers.",
+        "source_reliability": "Primary arXiv record, but a preprint that is not peer reviewed.",
+        "originality_potential": "Little room for the creator to add perspective."
+      },
+      "total_score": 56,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Security engineers learn about kernel-layer agent defenses.",
+      "brand_relevance": "Off-centre for the audience.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T18:00:00Z",
+        "note": "Trending window ends around 3 Dec.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 86.1,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "Specialist security explainer; poor fit.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "Related to event-032 but a different study.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Novel"
+      ],
+      "weaknesses": [
+        "Too specialised"
+      ],
+      "limitations": [],
+      "rank": 18,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Below the 60-point reserve band: too specialised for the audience.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-033.json"
+      }
+    },
+    {
+      "event_id": "event-010",
+      "normalized_title": "Hassett: AI-chip access must be tightened if advanced chips reached China, including via data centers",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 10,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 9,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 12,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 9,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 3,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 9,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 2,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Export-control policy is industry context, not the creator's niche.",
+        "audience_value": "Little actionable value for the audience.",
+        "freshness": "Dated 29 Nov; still current at the next publishing windows.",
+        "engagement_potential": "Moderate, politically charged interest.",
+        "educational_value": "Little to teach; no policy was announced.",
+        "source_reliability": "Three credible outlets.",
+        "originality_potential": "Little room for insight."
+      },
+      "total_score": 54,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal for builders and founders.",
+      "brand_relevance": "Political or regulatory; weak fit.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T17:00:00Z",
+        "note": "Recent news.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 15.2,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Very low.",
+      "content_opportunity": "None worth pursuing.",
+      "brand_risks": {
+        "level": "medium",
+        "factors": [
+          "Political or regulatory topic"
+        ],
+        "notes": "Only usable for a business-consequence angle, which the evidence lacks.",
+        "review_flags": [
+          "policy, regulation or political matter"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Well sourced"
+      ],
+      "weaknesses": [
+        "Off-niche",
+        "No new policy"
+      ],
+      "limitations": [],
+      "rank": 19,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 54: well sourced but off-niche political commentary.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-010.json"
+      }
+    },
+    {
+      "event_id": "event-009",
+      "normalized_title": "Trump says Nvidia will soon unveil two chips that make Blackwell obsolete",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 10,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 8,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 12,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 2,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 7,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 2,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "AI chips matter to the industry, but chip politics is far from the creator's expertise.",
+        "audience_value": "No actionable value; an unconfirmed political statement.",
+        "freshness": "Very fresh (29 Nov).",
+        "engagement_potential": "Political statements drive engagement, which should not be rewarded.",
+        "educational_value": "Nothing to teach: no names, specs or dates.",
+        "source_reliability": "The statement is verified; its content is an unconfirmed prediction.",
+        "originality_potential": "Little room for honest insight."
+      },
+      "total_score": 54,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal: an unconfirmed prediction by a politician.",
+      "brand_relevance": "Political framing is a poor fit for a founder brand.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-01T22:00:00Z",
+        "note": "Recent news.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 10.2,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Very low.",
+      "content_opportunity": "None worth pursuing.",
+      "brand_risks": {
+        "level": "medium",
+        "factors": [
+          "Political statement",
+          "Unconfirmed product prediction"
+        ],
+        "notes": "Would need heavy attribution and adds little.",
+        "review_flags": [
+          "contains a prediction"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Fresh"
+      ],
+      "weaknesses": [
+        "Unconfirmed",
+        "Political",
+        "Low value"
+      ],
+      "limitations": [],
+      "rank": 20,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 54: an unconfirmed political prediction with no practical value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-009.json"
+      }
+    },
+    {
+      "event_id": "event-011",
+      "normalized_title": "Jensen Huang to face congressional questioning this week over ties to a suspected Chinese spy",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "news_releases",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 8,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 7,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 13,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 12,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 2,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 9,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 1,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "A CEO's congressional questioning over personal ties is not the creator's niche.",
+        "audience_value": "No practical value to the audience.",
+        "freshness": "Scheduled this week; fresh.",
+        "engagement_potential": "Scandal drives engagement, which must not be rewarded.",
+        "educational_value": "Nothing educational.",
+        "source_reliability": "Three credible outlets.",
+        "originality_potential": "No legitimate original angle."
+      },
+      "total_score": 52,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "None of value: a personal and legal scandal.",
+      "brand_relevance": "Personal allegations and espionage suspicion are unacceptable engagement bait for a founder brand.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-03T18:00:00Z",
+        "note": "Hearings this week.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "recent_news",
+          "age_hours_min": 35.5,
+          "max_age_hours": 72.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "None.",
+      "content_opportunity": "None.",
+      "brand_risks": {
+        "level": "high",
+        "factors": [
+          "Personal allegations (suspected spy)",
+          "Unresolved legal matter",
+          "Political controversy"
+        ],
+        "notes": "Excluded regardless of score.",
+        "review_flags": [
+          "contains an allegation",
+          "legal or investigative matter"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Well sourced"
+      ],
+      "weaknesses": [
+        "Scandal",
+        "Off-niche"
+      ],
+      "limitations": [],
+      "rank": 21,
+      "selection_status": "rejected_brand_risk",
+      "selection_reason": "Excluded for brand risk: it centres on personal allegations and an unresolved investigation.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-011.json"
+      }
+    },
+    {
+      "event_id": "event-024",
+      "normalized_title": "Evolve-guardian: static checks that stop AI self-improvement loops from merging fake improvements",
+      "category": "ai_automation",
+      "content_category": "ai_automation",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified_with_corrections",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 14,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 8,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 10,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 6,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 4,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Guarding AI self-improvement loops is an AI-tooling topic.",
+        "audience_value": "A one-star new repository with little proven value to the audience.",
+        "freshness": "Repository created 29 Nov; inside the trending window.",
+        "engagement_potential": "Low interest: a brand-new one-star repository draws little attention.",
+        "educational_value": "Little to teach from the verified claim.",
+        "source_reliability": "The repository exists; its usefulness is unproven.",
+        "originality_potential": "Limited room to add perspective on an unproven tool."
+      },
+      "total_score": 51,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Minimal: an unproven new repository.",
+      "brand_relevance": "Neutral.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "time_sensitive",
+        "use_by": "2026-12-06T18:00:00Z",
+        "note": "Trending window.",
+        "freshness_at_selection": {
+          "status": "current",
+          "freshness_class": "trending_technology",
+          "age_hours_min": 13.9,
+          "max_age_hours": 168.0,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "None worth pursuing now.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": [
+          "Step 03 corrected the original reporting"
+        ]
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Primary source"
+      ],
+      "weaknesses": [
+        "Unproven",
+        "Tiny project"
+      ],
+      "limitations": [],
+      "rank": 22,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 51: verified but too immature to give the audience value.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-024.json"
+      }
+    },
+    {
+      "event_id": "event-028",
+      "normalized_title": "Cloudflare Radar post-quantum encryption adoption dashboard",
+      "category": "tech_news_innovation",
+      "content_category": "tech_news_innovation",
+      "content_mix": "tools_comparisons",
+      "verification_status": "verified",
+      "verification_confidence": "high",
+      "eligibility_status": "eligible",
+      "scoring_breakdown": {
+        "niche_relevance": {
+          "score": 11,
+          "max_score": 25
+        },
+        "audience_value": {
+          "score": 11,
+          "max_score": 20
+        },
+        "freshness": {
+          "score": 6,
+          "max_score": 15
+        },
+        "engagement_potential": {
+          "score": 7,
+          "max_score": 15
+        },
+        "educational_value": {
+          "score": 7,
+          "max_score": 10
+        },
+        "source_reliability": {
+          "score": 6,
+          "max_score": 10
+        },
+        "originality_potential": {
+          "score": 3,
+          "max_score": 5
+        }
+      },
+      "score_justifications": {
+        "niche_relevance": "Post-quantum encryption is a technology trend, but adjacent to the niche.",
+        "audience_value": "Some awareness value for technical leaders.",
+        "freshness": "A standing dashboard, not news.",
+        "engagement_potential": "Low engagement without figures.",
+        "educational_value": "Educational topic in principle.",
+        "source_reliability": "The page text had no figures; numbers would need to be read live.",
+        "originality_potential": "Limited room without live adoption figures to interpret."
+      },
+      "total_score": 51,
+      "max_total_score": 100,
+      "score_band": "reject",
+      "audience_value": "Technical leaders learn that adoption data exists.",
+      "brand_relevance": "Neutral.",
+      "freshness_assessment": {
+        "relevant_at_publish": true,
+        "time_sensitivity": "evergreen",
+        "use_by": null,
+        "note": "Evergreen dashboard.",
+        "freshness_at_selection": {
+          "status": "evergreen",
+          "freshness_class": "evergreen",
+          "age_hours_min": 8000.6,
+          "max_age_hours": null,
+          "reference": "original_event_date"
+        }
+      },
+      "originality_potential": "Low.",
+      "content_opportunity": "A post-quantum readiness explainer would need live figures first.",
+      "brand_risks": {
+        "level": "none",
+        "factors": [],
+        "notes": "Factual technical topic with no reputational sensitivity.",
+        "review_flags": []
+      },
+      "duplicate_status": {
+        "history_signal": "none",
+        "assessment": "not_duplicate",
+        "duplicate_of": null,
+        "reason": "No earlier selection or publication matches; history covers local runs only.",
+        "history_matches": []
+      },
+      "history_check_status": "partial",
+      "strengths": [
+        "Primary source"
+      ],
+      "weaknesses": [
+        "No figures",
+        "Not news"
+      ],
+      "limitations": [],
+      "rank": 23,
+      "selection_status": "rejected_low_score",
+      "selection_reason": "Score 51: no verified figures and no news hook.",
+      "override_reason": null,
+      "passed_over": [],
+      "step03_reference": {
+        "file": "step-03/verified_topics.json",
+        "evidence_file": "step-03/evidence/event-028.json"
+      }
+    }
+  ]
+}

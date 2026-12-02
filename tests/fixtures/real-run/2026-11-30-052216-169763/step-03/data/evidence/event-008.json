@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "event_id": "event-008",
+  "working_title": "Jensen Huang reinstated as Nvidia CEO (The Verge: what happens next)",
+  "candidate_ids": [
+    "c-be5bf30687e2"
+  ],
+  "generated_at": "2026-11-30T06:08:06Z",
+  "claims": [
+    {
+      "claim_id": "event-008-c1",
+      "text": "Nvidia's board reinstated Jensen Huang as CEO",
+      "claim_type": "other",
+      "assertion_type": "fact",
+      "central": true,
+      "from_candidate_id": "c-be5bf30687e2"
+    }
+  ],
+  "documents": [
+    {
+      "evidence_id": "ev-03f268fcf43c",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman"
+      },
+      "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+      "final_url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+      "canonical_url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman",
+      "source_key": "pbs.org",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Nvidia board unanimously reinstates Jensen Huang as CEO and chairman",
+      "publisher": "PBS News",
+      "author": null,
+      "published_at": "2026-11-23T14:10:52Z",
+      "updated_at": "2026-11-23T19:50:17Z",
+      "date_sources": {
+        "published_at": "article_meta:article:published_time",
+        "updated_at": "article_meta"
+      },
+      "text": "Nvidia board unanimously reinstates Jensen Huang as CEO and chairman\nTrump, who has a close personal relationship with Huang, called for the reinstatement as recently as Sunday night and took credit for the board's decision in an interview Monday with CNBC.\nIn a surprise move, Nvidia's board on Monday reinstated CEO Jensen Huang, apparently at the behest of President Donald Trump, just days after rejecting Huang's offer to return to the chipmaker where he was a leading evangelist for artificial intelligence. The sudden reversal was the latest twist in the fallout from Huang's admission that he had an affair with a woman suspected of being a Chinese spy. \"The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,\" board Chairman Harvey C. Jones said in a statement. Trump, who has a close personal relationship with Huang, called for the reinstatement as recently as Sunday night and took credit for the board's decision in an interview Monday with CNBC. READ MORE: What Trump told PBS News about Jensen Huang before Nvidia reinstatement \"I believe my intervention was very important,\" Trump said. The president said he spoke to Huang about the reinstatement Sunday, and the CEO assured him that he would work harder than before his fall. Trump also said his administration assured Nvidia that there were no national security concerns about Huang's return. \"The board decided to do what we wanted them to do,\" the president said. Trump declined to say whether he called into the board meeting, though he said, \"Basically, I was represented at the board.\" Vice President JD Vance stepped up his involvement over the weekend in making Trump's case to the Nvidia board, according to a person familiar with the matter. Stand with free and independent journalism. Join Press Pass from PBS News The person, who was not authorized to comment publicly and spoke on the condition of anonymity, said the White House believed that Vance, who worked in Silicon Valley before jumping into politics, had the stature to serve as an effective emissary in helping Nvidia board members overcome reservations about rehiring Huang. Nvidia plays a crucial role in the AI industry, dominating the market for computer chips used to train and run AI models. It also has many partnerships and investments in companies that purchase its chips. Huang still faces scrutiny The reinstatement does not clear Huang of further scrutiny, including several congressional investigations, over the affair and the suspected diversion of Nvidia's advanced chips to China. Huang is scheduled to sit for an interview next week with three House committees investigating the scandal's implications for national security. Senate Democratic Leader Chuck Schumer said the administration's rush to reinstate Huang \"underscores the need for Congress to act.\" \"Democrats will wield their full power to investigate any wrongdoing\" by the administration, Huang, other Nvidia executives and \"anyone selling out our national security for financial gain,\" Schumer said in a statement. WATCH: Trump says he would love former Nvidia CEO Jensen Huang to 'be given a second chance' Huang, who will also serve as Nvidia president, said in a statement that he was \"honored\" to return to the company and that he resumes the responsibility \"with the greatest humility and renewed commitment.\" He thanked Jones and interim CEO Colette Kress, who will return to her role as chief financial officer, as well as Nvidia's executive staff for their leadership during the brief period of disorder. \"I am also deeply thankful to our employees, shareholders, leaders across the industry and partners around the world for their extraordinary support,\" Huang's statement said. \"Above all, I am grateful for the love and support of my family. I can't wait to get back to work.\" Huang returned Monday to Nvidia headquarters in Silicon Valley, and employees gathered in the building's atrium loudly cheered him on, as shown on an employee video broadcast on CNBC. \"I am going to be a better CEO the second time around,\" Huang said. Nvidia leads a rally on Wall Street Shares of Nvidia soared 33% to $165.57 at the opening bell Monday, moments after Huang's return was announced. That price was far below the all-time high of $239.24 that the stock reached just last month. That helped end a seven-day losing streak that had dragged the S&P 500 into correction territory. Wall Street delivered a tremendous rally, with the S&P surging 4.8%, the Nasdaq climbing 6.6% and the Dow Jones Industrial Average rising 3.2% in early afternoon trading. Trump, in the CNBC interview, acknowledged that the stock market's declines last week — one of the worst weeks since the 2008 financial crisis — \"probably\" impacted his thinking on Huang. The president said Attorney General Todd Blanche confirmed that the government \"does not possess evidence that he has engaged in any unlawful conduct.\" Trump called the reinstatement the \"correct and proper decision,\" writing on social media Monday that the country \"needs Jensen's leadership\" at the company \"in order to ensure the Success and Prosperity of not only the Company, but the American Economy.\" He also called for Nvidia to continue its internal investigation. Trump also posted a fake photo of Huang, modeled off images of the president defiantly raising his fist after surviving an assassination attempt, with the tech mogul grasping a red bra in his clenched hand. Announcement follows a whirlwind month for Nvidia The company has had a whirlwind month after Huang admitted to at least one extramarital affair, including one with Chinese businesswoman Alice Huang, a suspected spy for the country. Nvidia stock was at the center of market volatility in the wake of the admission and its downstream effects in Washington. Blanche told reporters at an unrelated news conference this month that the Justice Department had not reached any conclusion about whether Alice Huang was a Chinese spy. \"All that I think I will say is that of course DOJ is investigating or looking at it,\" Blanche said. The Justice Department is conducting a criminal investigation involving potential export control violations at Megaspeed, the Singapore-based cloud computing firm where Alice Huang was an executive. Jensen Huang's reinstatement came after days of speculation about whether he would return. Supporters set up an online petition calling for him to get his job back that drew many signatures from current and former Nvidia staff, investors and other Silicon Valley supporters, including Elon Musk. Huang posted an online message last week saying he would be \"honored\" to return if the company asked him. But the board responded then that it did not intend to reinstate him. It's not the first time a tech industry leader has been fired because of transparency concerns and then quickly rehired after an outpouring of support from staff and investors. Three years ago, OpenAI co-founder Sam Altman was ousted as CEO after a chaotic power struggle and then reinstated days later after employees revolted. Associated Press writers Kelvin Chan and Eric Tucker contributed. Support trusted journalism and civil dialogue.",
+      "text_sha256": "sha256:53e58950e6a69387c2be62fce8d901426c96a4083dde3345df66d03afc9d2454",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "Jones said in a statement.",
+        "READ MORE: What Trump told PBS News about Jensen Huang before Nvidia reinstatement \"I believe my intervention was very important,\" Trump said.",
+        "Trump declined to say whether he called into the board meeting, though he said, \"Basically, I was represented at the board.\" Vice President JD Vance stepped up his involvement over the weekend in making Trump's case to the Nvidia board, according to…",
+        "Senate Democratic Leader Chuck Schumer said the administration's rush to reinstate Huang \"underscores the need for Congress to act.\" \"Democrats will wield their full power to investigate any wrongdoing\" by the administration, Huang, other Nvidia exe…",
+        "WATCH: Trump says he would love former Nvidia CEO Jensen Huang to 'be given a second chance' Huang, who will also serve as Nvidia president, said in a statement that he was \"honored\" to return to the company and that he resumes the responsibility \"w…"
+      ],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-4fd9c7e1279b",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+      },
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "final_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "source_key": "nvidianews.nvidia.com",
+      "fetch_status": "success",
+      "notes": "found: published_at, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:02Z",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+      "publisher": "NVIDIA Newsroom",
+      "author": null,
+      "published_at": "2026-11-23T00:00:00Z",
+      "updated_at": null,
+      "date_sources": {
+        "published_at": "trafilatura_heuristic"
+      },
+      "text": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director\nNVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.\nNVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk. “The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,” said Harvey C. Jones, Chair of the Board. “We have every confidence in Jensen and look forward to working with him as he resumes his leadership of the Company. We are grateful to Colette Kress for her outstanding service as interim CEO, in addition to her continuing responsibilities as NVIDIA’s Chief Financial Officer.” Harvey Jones will remain as Board chair. “I am honored to return to NVIDIA and lead one of the most consequential technology companies in the world at the beginning of a new industrial revolution,” said Jensen Huang. “I take this responsibility with the greatest humility and renewed commitment. I want to thank the NVIDIA Board for its confidence and deliberation through this process. I am especially grateful to Harvey Jones for his leadership as Chair, and to Colette Kress and our executive staff for leading NVIDIA during this period. I am also deeply thankful to our employees, shareholders, leaders across the industry and partners around the world for their extraordinary support. Above all, I am grateful for the love and support of my family. I can’t wait to get back to work.” As previously announced, in light of recent reporting that Mr. Huang has been the target of a foreign intelligence effort, the Board formed a committee comprised solely of independent directors to investigate, and the committee retained independent counsel to assist it in that investigation. The Board reiterated that the committee’s investigation will proceed to conclusion. Mr. Huang fully supports the investigation and is committed to cooperating with it. The Board also recently formed a National Security and Export Control Committee comprised solely of independent directors to oversee trade compliance and national security risks. The committee is engaging counsel with experience in national security matters, and such counsel will be retaining advisors with expertise in national security matters. NVIDIA is commencing a search to fill a new position, Chief Compliance Officer, to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee. NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
+      "text_sha256": "sha256:39009f7e3013aeff376e34bf2fc12457bbec48d7c89102a6fc9ab5a22721352e",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [],
+      "candidate_ids": []
+    },
+    {
+      "evidence_id": "ev-7beaec480e53",
+      "kind": "article",
+      "request": {
+        "kind": "url",
+        "url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump"
+      },
+      "url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
+      "final_url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
+      "canonical_url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
+      "source_key": "npr.org",
+      "fetch_status": "success",
+      "notes": "found: published_at, author, canonical_url, excerpt",
+      "http_status": 200,
+      "retrieved_at": "2026-11-30T06:08:01Z",
+      "title": "Trump claims credit as Jensen Huang returns to Nvidia",
+      "publisher": "NPR",
+      "author": "Shannon Bond",
+      "published_at": "2026-11-23T00:00:00Z",
+      "updated_at": "2026-11-24T01:05:40Z",
+      "date_sources": {
+        "published_at": "article_meta:date",
+        "updated_at": "article_meta"
+      },
+      "text": "Trump claims credit as Jensen Huang returns to Nvidia\nPresident Trump endorsed the announcement, calling it essential for the success of the company and the economy. He added that the government does not see Huang's return as a national security risk.\nTrump claims credit as Jensen Huang returns to Nvidia Sign up for alerts on breaking news and exclusive reporting from NPR. Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return. It was a stunning reversal of fortune for Huang. He resigned less than two weeks ago, following news reports of extramarital affairs, including with a woman U.S. intelligence agencies suspected of being a Chinese spy. In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S. government. \"Based on that input, the Board is confident that Mr. Huang's reinstatement poses no national security risk,\" the board said. Nvidia's stock price shot up more than 30% on Monday, helping buoy stock indexes after last week's losses, which were driven by the tech sector. Trump endorsed the move, calling it the \"correct and proper decision\" in a social media post. He said Huang's leadership was needed \"in order to ensure the Success and Prosperity of not only the Company, but the American Economy.\" The president had repeatedly urged Nvidia's board to reinstate Huang as CEO in public comments and on social media. In a lengthy interview with CNBC Monday morning, Trump claimed his influence helped Huang get his job back. \"I don't want to say, but basically I was represented at the board,\" the president said, in response to a question about a report in Semafor that he had called directly into the Nvidia board meeting. \"I spoke to them. Let me just put it that way. And I convinced them,\" Trump told CNBC. \"And I must tell you, it was a lot easier to convince them yesterday than it was a week and a half ago.\" He later added: \"When the stock starts dropping forty, fifty percent, it was a lot easier for me to do it yesterday than it would have been.\" Huang stepped down amid a growing scandal Nvidia, which Huang co-founded and has run for the past 33 years, dominates the market for the chips used to train and run artificial intelligence. Trump and Huang have grown close during the president's second term in office, with Huang becoming one of the most influential business leaders with the president's ear on AI policy. He has successfully lobbied the U.S. government to allow chipmakers to sell some chips to China, although Nvidia's most advanced chips are subject to export controls. Huang resigned from Nvidia on Nov. 12 after news reports that he had affairs with multiple women, including an Nvidia executive who reported to him. But the most explosive allegation was that he'd engaged in a relationship with Alice Huang, an executive at Megaspeed, a Singapore-based company that was buying Nvidia chips, whom U.S. officials believed had ties to Chinese intelligence. The Justice Department has said it is conducting a criminal investigation of Megaspeed for potential chip smuggling. On Monday, the Commerce Department said it is adding Megaspeed to a list of companies barred from buying advanced technology, including some AI chips, without a U.S. government license. Megaspeed didn't immediately respond to a request for comment. The company previously denied wrongdoing and said that Alice Huang left the company in 2025 and that it is conducting an internal investigation. Nvidia's board said as recently as Nov. 17 that it did not intend to reinstate Huang, though Huang publicly said he would return if the board allowed it. On Monday, board chair Harvey Jones said in a statement: \"The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers.\" The board said its turnaround followed a series of meetings with Huang that left them satisfied with his \"candor and ability to lead\" the company. It said its investigation into Huang and the reports he had been the target of a foreign intelligence effort continues and that Huang is \"committed to cooperating with it.\" In a statement on Monday, Huang said he was \"honored\" to return. \"I take this responsibility with the greatest humility and renewed commitment,\" he said. Silicon Valley cheers as questions about Nvidia's governance linger The board's abrupt reversal was cheered by many Silicon Valley leaders and investors who had joined calls for Huang to return. \"The mistake has been corrected,\" SpaceX CEO Elon Musk wrote on his social media site X. Gavin Baker, whose firm Atreides Management invests in Nvidia, posted a video of employees applauding Huang as he returned to the chipmaker's headquarters in Santa Clara, Calif. on Monday. \"The idea that this company can only be successful and continue to do what it's doing with that person at the helm ... is the argument made by a lot in Silicon Valley last week and by the president — that Nvidia's success depends on Jensen running it,\" said Margaret O'Mara, a historian who studies Silicon Valley at the University of Washington. Some women who have advocated for the tech industry to tackle gender inequality and abuses of power say that for the board to reinstate Huang after previously saying his behavior was \"inconsistent\" with the company's code of conduct sends a signal to Silicon Valley. \"It is a resounding message that all that matters is money,\" said Freada Kapor Klein, a social impact investor who's advocated for women and people of color in tech. Nvidia did not respond to NPR's questions about those concerns. Huang's reinstatement also raises questions about Nvidia's corporate governance and how the board is weighing short-term considerations against the company's policies, said Rob Lalka, a professor at Tulane University's Freeman School of Business. \"It really was sort of an eye-opening moment to think about how this board, just a few days ago, had said they would not bring Jensen Huang back and that they had voted unanimously for that. There's still an investigation open in their company\" into Huang's behavior, Lalka said. \"And the board basically went around its entire process that it had set in place for that investigation to put him back into power.\" Trump dismisses national security concerns On Monday, Trump wrote on Truth Social that the government has \"no reason to believe that Jensen's return to NVIDIA poses any risk to National Security,\" and that Attorney General Todd Blanche says the U.S. \"does not possess evidence that he has engaged in any unlawful conduct.\" Last week Nvidia's board said it had formed a committee to oversee the company's national security policies, compliance with U.S. export controls, and risk management of global trade. Huang is expected to testify before multiple congressional committees next week. To explain why it was so important that Huang remain at Nvidia's helm, Trump told CNBC he feared China attempting to bring his expertise to their country. \"I could see China coming in and saying to Jensen, 'Hey, how would you like to come to China?' He's got a little blood in him, you know. He's got a little blood there. 'How would you like to come to China and head up Huawei, okay, and head up one of our companies?'\" Trump said. \"And you know what? If Jensen was angry enough, if he was treated badly, maybe he could do that.\" When CNBC asked Trump if he wasn't worried after he was alerted that Huang was in a relationship with a potential spy, Trump demurred, saying, \"I won't get into it.\" Following the CNBC interview, Trump celebrated Huang's reinstatement on Truth Social by posting a doctored image invoking a famous photo of the president after the assassination attempt in Butler, Penn., in 2024. In the posted image, Huang is in President Trump's place with blood spattered on his face, raising his fist — holding a red bra — as a flag bearing Nvidia's logo waves in the background. NPR's Andrea Hsu contributed to this report.",
+      "text_sha256": "sha256:a6b5234134a9ca36ba6bbcd2cf2d2a25a37c1b27114e7a11bebb9b0a1e2861e1",
+      "text_truncated": false,
+      "structured": {
+        "paywalled": false
+      },
+      "attribution_snippets": [
+        "And I convinced them,\" Trump told CNBC.",
+        "On Monday, board chair Harvey Jones said in a statement: \"The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers.\" The board said its t…",
+        "To explain why it was so important that Huang remain at Nvidia's helm, Trump told CNBC he feared China attempting to bring his expertise to their country."
+      ],
+      "candidate_ids": []
+    }
+  ],
+  "request_results": [
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+      },
+      "evidence_ids": [
+        "ev-4fd9c7e1279b"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump"
+      },
+      "evidence_ids": [
+        "ev-7beaec480e53"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    },
+    {
+      "request": {
+        "kind": "url",
+        "url": "https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman"
+      },
+      "evidence_ids": [
+        "ev-03f268fcf43c"
+      ],
+      "fetch_status": [
+        "success"
+      ]
+    }
+  ],
+  "possible_shared_origins": []
+}

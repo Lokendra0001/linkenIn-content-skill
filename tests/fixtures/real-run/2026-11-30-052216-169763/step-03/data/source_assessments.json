@@ -1,0 +1,1483 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-11-30-052216-169763",
+  "generated_at": "2026-11-30T06:15:24Z",
+  "assessments": [
+    {
+      "source_key": "antigravity.google",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Google Antigravity's official site.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "antigravity.google",
+        "names": [
+          "Google Antigravity"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "arxiv.org",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "The authors' own preprint record; not peer reviewed.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "arxiv.org",
+        "names": [
+          "arXiv"
+        ],
+        "document_count": 4,
+        "fetch_statuses": {
+          "success": 4
+        },
+        "documents_with_author": 4,
+        "documents_with_published_date": 4,
+        "documents_with_attribution": 0,
+        "candidate_count": 4,
+        "discovery_providers": [
+          "research_publications"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "bencane.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Author's own blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "bencane.com",
+        "names": [
+          "Benjamin Cane",
+          "bencane.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "blog.google",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Google's official blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "blog.google",
+        "names": [
+          "Google"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": "Google",
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "blog.n8n.io",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "n8n's official blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "blog.n8n.io",
+        "names": [
+          "n8n Blog",
+          "n8n"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 2,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 0,
+        "candidate_count": 2,
+        "discovery_providers": [
+          "official_feeds"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": "n8n",
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "business-standard.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Major Indian business daily.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "business-standard.com",
+        "names": [
+          "Business Standard"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 2,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 2,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "dawan.africa",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Regional outlet repackaging the FT interview without direct access.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "dawan.africa",
+        "names": [
+          "Dawan Africa"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "dev.to",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "User-written developer blog post.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "dev.to",
+        "names": [
+          "DEV Community"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": "community"
+      }
+    },
+    {
+      "source_key": "developers.google.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Google's official developer documentation.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "developers.google.com",
+        "names": [
+          "Google for Developers"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "disruptafrica.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established African tech publication.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "disruptafrica.com",
+        "names": [
+          "Disrupt Africa",
+          "- Disrupt Africa"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "docs.flutter.dev",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Official Flutter documentation.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "docs.flutter.dev",
+        "names": [],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "emergent.sh",
+      "source_name": null,
+      "tier": "low_confidence",
+      "rationale": "Machine-written-looking speculative content ('rumored' timeline).",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "emergent.sh",
+        "names": [
+          "Emergent"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "en.sedaily.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Seoul Economic Daily: established Korean business newspaper.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "en.sedaily.com",
+        "names": [
+          "Seoul Economic Daily"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "finance.biggo.com",
+      "source_name": null,
+      "tier": "low_confidence",
+      "rationale": "Aggregator rewriting others' reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "finance.biggo.com",
+        "names": [
+          "BigGo Finance",
+          "finance.biggo.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 3,
+        "discovery_providers": [
+          "google_news",
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "flutter.dev",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Official Flutter blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "flutter.dev",
+        "names": [],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": "Flutter",
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "ft.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Financial Times: established newspaper; conducted the interview itself.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "ft.com",
+        "names": [
+          "Financial Times",
+          "ft.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "github.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Repository and release metadata from the GitHub API, published by the project owners.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "github.com",
+        "names": [
+          "vercel/next.js",
+          "onlychaos420",
+          "Zabaca",
+          "Thomascogez",
+          "flutter/genui",
+          "Zabaca/peat",
+          "Thomascogez/npflared",
+          "github.com"
+        ],
+        "document_count": 8,
+        "fetch_statuses": {
+          "success": 8
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 4,
+        "documents_with_attribution": 0,
+        "candidate_count": 4,
+        "discovery_providers": [
+          "hacker_news",
+          "github"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": "discovery"
+      }
+    },
+    {
+      "source_key": "gizmodo.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established tech publication with its own reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "gizmodo.com",
+        "names": [
+          "Gizmodo"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "ibtimes.co.uk",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established online news outlet.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "ibtimes.co.uk",
+        "names": [
+          "International Business Times UK"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "in.investing.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established financial news site relaying Bloomberg.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "in.investing.com",
+        "names": [
+          "Investing.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "inshorts.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "News summary service summarizing Moneycontrol reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "inshorts.com",
+        "names": [
+          "Inshorts"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "itbrief.com.au",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Trade publication with bylined reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "itbrief.com.au",
+        "names": [
+          "IT Brief Australia"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "kudmitry.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Author's own blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "kudmitry.com",
+        "names": [
+          "Dmitry Kudryavtsev",
+          "kudmitry.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "macobserver.com",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Tech blog; derivative summary.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "macobserver.com",
+        "names": [
+          "The Mac Observer"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "marginalintelligence.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Author's own blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "marginalintelligence.com",
+        "names": [
+          "marginalintelligence.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "mixed-news.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established AI news site citing Antigravity documentation.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "mixed-news.com",
+        "names": [
+          "MIXED News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "nbcnews.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Major broadcaster.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "nbcnews.com",
+        "names": [
+          "NBC News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "news.sulat.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Bylined outlet; transparently states it worked from the FT summary and MLQ.ai.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "news.sulat.com",
+        "names": [
+          "Sulat AI & Tech News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "news.ycombinator.com",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Community discussion site; used only for submission metadata.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "news.ycombinator.com",
+        "names": [
+          "Hacker News"
+        ],
+        "document_count": 5,
+        "fetch_statuses": {
+          "success": 5
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 0,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": "community"
+      }
+    },
+    {
+      "source_key": "newsforagent.com",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Unbylined news desk with unclear editorial standards.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "newsforagent.com",
+        "names": [
+          "News for Agent"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "nokiapoweruser.com",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Enthusiast blog.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "nokiapoweruser.com",
+        "names": [
+          "NPowerUser"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "npr.org",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Public broadcaster with its own reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "npr.org",
+        "names": [
+          "NPR"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "nvidianews.nvidia.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Nvidia's official newsroom.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "nvidianews.nvidia.com",
+        "names": [
+          "NVIDIA Newsroom"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "pbs.org",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Public broadcaster carrying AP reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "pbs.org",
+        "names": [
+          "PBS News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "radar.cloudflare.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Cloudflare's own data product.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "radar.cloudflare.com",
+        "names": [
+          "radar.cloudflare.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "semafor.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established news outlet.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "semafor.com",
+        "names": [],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "shattered.io",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Analysis blog compiling MLQ.ai, FourWeekMBA and others; attributed but derivative.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "shattered.io",
+        "names": [
+          "Shattered",
+          "shattered.io"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "sifted.eu",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "FT-backed European startup publication.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "sifted.eu",
+        "names": [
+          "Sifted"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "spectrumlocalnews.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Spectrum News: established broadcaster.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "spectrumlocalnews.com",
+        "names": [
+          "Spectrum News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "startupfortune.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Startup news site with dated, attributed reporting and stated caveats.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "startupfortune.com",
+        "names": [
+          "Startup Fortune"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "superpowerdaily.com",
+      "source_name": null,
+      "tier": "low_confidence",
+      "rationale": "Aggregator summarizing The Washington Post.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "superpowerdaily.com",
+        "names": [
+          "Superpower Daily"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "google_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "szinas.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Bylined Latvian outlet with named editor; attributes the FT and MLQ.ai.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "szinas.com",
+        "names": [
+          "S Ziņas"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "tanium.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Tanium's own press release and product page.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "tanium.com",
+        "names": [
+          "Tanium"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "tbreak.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established regional tech outlet; attributes TechCrunch.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "tbreak.com",
+        "names": [
+          "Tbreak Media UAE"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "techcrunch.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established tech publication; quotes the X posts directly.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "techcrunch.com",
+        "names": [
+          "TechCrunch"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 2,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": "reporting"
+      }
+    },
+    {
+      "source_key": "techfundingnews.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Trade publication relaying Bloomberg.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "techfundingnews.com",
+        "names": [
+          "Tech Funding News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "theaiinsider.tech",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "AI industry news site with bylined, attributed reporting.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "theaiinsider.tech",
+        "names": [
+          "AI Insider"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "thechronicle.com.ph",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Philippine newspaper carrying Anadolu Agency copy.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "thechronicle.com.ph",
+        "names": [],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "thehill.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established political news outlet.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "thehill.com",
+        "names": [
+          "The Hill"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "thenextweb.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Established tech publication.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "thenextweb.com",
+        "names": [
+          "TNW | Artificial-intelligence",
+          "TNW | Apps"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 2,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 0,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "theopenpress.in",
+      "source_name": null,
+      "tier": "community",
+      "rationale": "Small Indian outlet; quotes the shutdown email directly.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "theopenpress.in",
+        "names": [
+          "The Open Press"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "vivekchopra.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "Author's own blog (primary for the essay itself).",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "vivekchopra.com",
+        "names": [
+          "Vivek Chopra",
+          "vivekchopra.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "washingtonpost.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Major national newspaper.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "washingtonpost.com",
+        "names": [
+          "The Washington Post"
+        ],
+        "document_count": 2,
+        "fetch_statuses": {
+          "success": 2
+        },
+        "documents_with_author": 2,
+        "documents_with_published_date": 2,
+        "documents_with_attribution": 2,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "yahoo.com",
+      "source_name": null,
+      "tier": "credible_secondary",
+      "rationale": "Syndicated Bloomberg report.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "yahoo.com",
+        "names": [
+          "Yahoo News"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 1,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 0,
+        "discovery_providers": [],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    },
+    {
+      "source_key": "zeroquarry.com",
+      "source_name": null,
+      "tier": "primary",
+      "rationale": "The company's own announcement.",
+      "assessed_by": "claude",
+      "signals": {
+        "source_key": "zeroquarry.com",
+        "names": [
+          "zeroquarry.com"
+        ],
+        "document_count": 1,
+        "fetch_statuses": {
+          "success": 1
+        },
+        "documents_with_author": 0,
+        "documents_with_published_date": 1,
+        "documents_with_attribution": 1,
+        "candidate_count": 1,
+        "discovery_providers": [
+          "hacker_news"
+        ],
+        "https": true,
+        "shortener": false,
+        "listed_official_organization": null,
+        "listed_secondary_role": null
+      }
+    }
+  ]
+}
