@@ -58,6 +58,10 @@ None (first step).
      opinions exist (currently none).
 5. Continue to [Step 02](02-market-research.md) with the same run ID.
 
+To see or check the preferences without creating a run:
+`.venv/bin/python scripts/research/execute_step02.py preferences`. To change them, follow *Changing content
+preferences* in `SKILL.md`.
+
 ## Decision-Making Rules
 
 - **Expertise vs interests.** Only `verified_expertise` may be presented as the creator's own
@@ -95,11 +99,10 @@ scaffold. It will be defined when the Step 01 script is implemented.
 ## Validation Rules
 
 - All four config files exist and parse as YAML mappings. `config_loader` enforces this.
-- `content_categories` exist, each with a unique `id`. `config_loader` enforces this.
-- `content_categories` weights total 100, and `content_mix` weights total 100. Claude checks
-  this.
-- `verified_expertise`, `research_interests`, `target_audience` and `primary_niche` are
-  non-empty. Claude checks this.
+- `content_categories` and `content_mix` exist, each entry with a unique `id`, and each list's weights
+  total 100. `config_loader` enforces this (`preference_errors`).
+- `research_interests`, `target_audience` and `primary_niche` are non-empty. `config_loader` enforces this.
+- `verified_expertise` is non-empty. Claude checks this.
 - `authenticity.present_interests_as_expertise` is `false`. `never_fabricate` is present.
 - `publishing-capacity.yaml` names a valid IANA timezone.
 

@@ -1,6 +1,7 @@
 """Step 02 — Market Research entry point.
 
     context  --run-id ID | --new-run          print the config-derived research context
+    preferences                               show and validate the content preferences that decide what is researched
     collect  --run-id ID --plan FILE          run providers for a Claude-authored plan
     collect  (--run-id ID | --new-run) --auto-plan   unattended: config-derived fallback plan
     review   --run-id ID --relevance FILE     apply Claude's preliminary relevance review
@@ -24,7 +25,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.research import article_extractor  # noqa: E402
-from scripts.research.config_loader import ConfigError, DEFAULT_CONFIG_DIR, build_research_context  # noqa: E402
+from scripts.research.config_loader import ConfigError, DEFAULT_CONFIG_DIR, build_research_context, preferences_summary  # noqa: E402
 from scripts.research.date_normalizer import iso, local_now, utcnow  # noqa: E402
 from scripts.research.duplicate_detector import assign_event_clusters, deduplicate  # noqa: E402
 from scripts.research.filters import cap_round_robin, ensure_unique_ids, filter_outdated, remove_malformed  # noqa: E402
@@ -320,7 +321,7 @@ def get_run(args) -> tuple[str, Path]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["context", "collect", "review"])
+    ap.add_argument("command", choices=["context", "preferences", "collect", "review"])
     ap.add_argument("--run-id")
     ap.add_argument("--new-run", action="store_true", help="create a new standalone research run")
     ap.add_argument("--plan", type=Path, help="Claude-authored research_plan JSON")
@@ -337,6 +338,10 @@ def main(argv=None) -> int:
     except ConfigError as e:
         print(json.dumps({"outcome": "blocked", "error": f"configuration: {e}"}))
         return 2
+
+    if args.command == "preferences":              # read-only: no run is created
+        print(preferences_summary(ctx) + "\n\nPreferences are valid. They apply from the next run.")
+        return 0
 
     if args.command == "context":
         run_id, run_dir = get_run(args)

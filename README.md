@@ -1,10 +1,25 @@
-# LinkedIn Content Automation
+# LinkedIn Content Skill
 
-A Claude Code skill that finds today's relevant tech news, checks it, picks the best stories, writes the posts,
-makes the media (infographics, PDF carousels, motion-design videos) and quality-checks everything. Finished posts
-land in a Google Sheet. A separate **n8n** workflow then publishes one post a day to LinkedIn.
+A Claude Code skill that finds today's relevant news in your field, verifies it claim by claim, picks the best
+stories and writes the LinkedIn posts. It makes the media too (infographics, PDF carousels, motion-design videos),
+quality-checks every post and saves the finished posts in a Google Sheet.
 
-The skill never posts to LinkedIn itself and never picks a publishing time.
+That is where the skill ends: it never posts to LinkedIn and never picks a publishing time. Publishing is a separate,
+optional flow (see [Publishing](#publishing-separate-and-optional)).
+
+## Examples
+
+Infographics and videos made by the skill. Each infographic gets its own layout, typography and palette.
+
+| | | |
+|---|---|---|
+| ![Editorial infographic](docs/examples/infographic-editorial.jpg) | ![Neubrutalist infographic](docs/examples/infographic-neubrutal.jpg) | ![Soft 3D infographic](docs/examples/infographic-soft-3d.jpg) |
+
+Motion-design videos (click a preview for the full video with sound):
+
+| | |
+|---|---|
+| [![Search Console video preview](docs/examples/video-search-console.gif)](docs/examples/video-search-console.mp4) | [![AWS Ergo video preview](docs/examples/video-aws-ergo.gif)](docs/examples/video-aws-ergo.mp4) |
 
 ---
 
@@ -17,10 +32,9 @@ flowchart LR
     C --> D[08<br/>Make media]
     D --> E[09<br/>Quality check]
     E --> F[10<br/>Upload media +<br/>write Google Sheet]
-    F --> G[n8n, every day 08:00 IST<br/>publishes the next post<br/>and marks it Uploaded]
 ```
 
-Each run makes **3 new posts**, which n8n then publishes one a day.
+Each run makes **3 new posts**, ready in the Google Sheet.
 
 | Step | What happens | Who does the thinking |
 |---|---|---|
@@ -39,7 +53,7 @@ Every step writes a readable `summary.md` in `runs/<run-id>/step-NN/`, so you ca
 
 ### The Google Sheet (Content tab)
 
-One row per story. The skill fills it; n8n only writes **Uploaded** and **Published Date**.
+One row per story, filled by the skill. **Uploaded** and **Published Date** are left for whoever publishes the post.
 
 | Column | Meaning |
 |---|---|
@@ -47,7 +61,7 @@ One row per story. The skill fills it; n8n only writes **Uploaded** and **Publis
 | Found On / Post Created On / Updated On | When the skill found it, made the post, and last changed the row |
 | Update Reason | Why the row changed (e.g. "Score up 72 → 90: …", "Post exported") |
 | Type, Post Title, Post URL, Post Description | The format, the media link(s) and the full post text |
-| Uploaded, Published Date | Set by n8n when it publishes |
+| Uploaded, Published Date | Set when the post is published (by you or by the optional publishing flow) |
 
 Rows are coloured automatically: **light green** = published, **light yellow** = post ready and waiting, white = no
 post yet. Published rows stay on top; waiting rows are sorted by score.
@@ -65,9 +79,8 @@ post yet. Published rows stay on top; waiting rows are sorted by score.
 | **Codex CLI**, signed in with a ChatGPT account | Image generation (uses your ChatGPT plan, no API key) | `npm install -g @openai/codex`, then `codex login` | Step 08 `check` |
 | **codex-imagegen** Claude Code plugin | Image generation | In Claude Code: `/plugin marketplace add <marketplace URL from config/asset-generation.yaml>`, then `/plugin install codex-imagegen@codex-imagegen` | Step 08 `check` |
 | **HyperFrames** (CLI and skills) | Motion-design video | The CLI runs through `npx` automatically (version pinned in `config/asset-generation.yaml`). Install the HyperFrames skills into `~/.claude/skills/` (they include the sound-effect library) | Step 08 `check` |
-| **Cloudinary** account (free plan) | Hosting the approved media for n8n | <https://cloudinary.com>. In Settings → Security, turn on **"Allow delivery of PDF and ZIP files"** (needed for PDF carousels) | Step 10 `check` |
-| **Google Sheet + service account** | The Content tab that n8n reads | Create a Google Cloud service account, download its JSON key into `secrets/`, share the spreadsheet with the service account's email (Editor) | Step 10 `check` |
-| **n8n** with a LinkedIn OAuth2 credential | Publishing (outside this skill) | Import `n8n/linkedin-publisher.workflow.json`, attach the Google and LinkedIn credentials, publish it | Run it once by hand |
+| **Cloudinary** account (free plan) | Hosting the approved media, so the Sheet can link to it | <https://cloudinary.com>. In Settings → Security, turn on **"Allow delivery of PDF and ZIP files"** (needed for PDF carousels) | Step 10 `check` |
+| **Google Sheet + service account** | The Content tab where the posts are saved | Create a Google Cloud service account, download its JSON key into `secrets/`, share the spreadsheet with the service account's email (Editor) | Step 10 `check` |
 | **Kokoro voice** (open source, local) | Video voiceover | Installed by `setup.py install` (needs Python 3.10–3.13) | `setup.py check` |
 | *Optional:* `GITHUB_TOKEN` | Higher GitHub rate limits in research | A GitHub personal access token | — |
 
@@ -77,7 +90,7 @@ Everything is free: no paid APIs are used, and the skill never falls back to a p
 
 **The easy way: let Claude install it.** Open Claude Code anywhere and paste:
 
-> Install this skill: `<GitHub URL of this repository>`
+> Install this skill: https://github.com/Lokendra0001/linkenIn-content-skill
 
 Claude follows the *First-time setup* section of `SKILL.md`: it clones the skill into `~/.claude/skills/`, runs
 `python3 scripts/setup.py install` (Python packages, Node and ffmpeg via Homebrew, Codex CLI, the codex-imagegen
@@ -98,15 +111,6 @@ profile, and checks everything. You only do two things yourself:
 
 Then start a new Claude Code session and type `/linkedin-content-automation`.
 
-**By hand:**
-
-```bash
-python3 scripts/setup.py install   # everything that can be installed automatically (safe to rerun)
-codex login                        # ChatGPT sign-in for images
-python3 scripts/setup.py env       # credentials, hidden input
-python3 scripts/setup.py check     # every prerequisite with its fix
-```
-
 The credentials `env` asks for:
 
 | Key | Value |
@@ -124,11 +128,29 @@ in during setup) and put your own footer artwork in `assets/branding/footer/`.
 Cloudinary and Google Sheets connection test). `.env`, `secrets/`, `runs/`, `.persistence/` and the virtualenvs are
 git-ignored; credentials are never printed in logs, reports or the Sheet.
 
+### Change what the skill covers
+
+The news the skill looks for follows your preferences, and you can change them at any time. Just tell Claude:
+
+> Cover fintech and payments instead of web development, and write for product managers.
+
+> Add cybersecurity as a topic, about a fifth of my posts.
+
+Claude updates the topics, their weights, the audience and the official sources to follow, checks the result and
+shows it to you. The next run researches the new topics. To see what is set now:
+
+```bash
+.venv/bin/python scripts/research/execute_step02.py preferences
+```
+
+You can also edit the files yourself: topics and weights are in `config/creator-profile.yaml`
+(`research_interests`, `content_categories`), the kind of posts in `config/content-preferences.yaml` (`content_mix`)
+and the sources in `config/research-sources.yaml`. Weights in each list must total 100; the command above tells you
+if something is off.
+
 ---
 
 ## Running the skill
-
-### Option A: let Claude do it (recommended)
 
 Open Claude Code in the `linkedin-content-automation` folder and ask:
 
@@ -146,60 +168,19 @@ needs you (a missing setting, a failed check). Other useful requests:
 `setup.py install` links the skill into `~/.claude/skills/`, so you can also type `/linkedin-content-automation`
 from any folder.
 
-### Option B: run the steps yourself
-
-The scripts do the mechanical work; the steps marked *Claude* need a JSON file of decisions that you (or Claude)
-write, following the step's file in `steps/`. Use the same run ID throughout (Step 02 prints it).
-
-```bash
-P=.venv/bin/python
-
-# 01–02  open the run, research
-$P scripts/research/execute_step02.py context --new-run                      # prints the run ID
-$P scripts/research/execute_step02.py collect --run-id <id> --plan plan.json  # Claude: plan.json
-$P scripts/research/execute_step02.py review  --run-id <id> --relevance review.json
-
-# 03  verify
-$P scripts/verification/execute_step03.py prepare  --run-id <id>
-$P scripts/verification/execute_step03.py collect  --run-id <id> --plan verify-plan.json
-$P scripts/verification/execute_step03.py finalize --run-id <id> --decisions verify.json
-
-# 04  select (persistent backlog)
-$P scripts/selection/execute_daily.py prepare  --run-id <id>
-$P scripts/selection/execute_daily.py finalize --run-id <id> --evaluations evaluations.json
-
-# 05–07  strategy, format, writing
-$P scripts/generation/strategy/execute_step05.py prepare  --run-id <id>
-$P scripts/generation/strategy/execute_step05.py finalize --run-id <id> --decisions strategy.json
-$P scripts/generation/format/execute_step06.py   prepare  --run-id <id>
-$P scripts/generation/format/execute_step06.py   finalize --run-id <id> --decisions formats.json
-$P scripts/generation/writing/execute_step07.py  prepare  --run-id <id>
-$P scripts/generation/writing/execute_step07.py  finalize --run-id <id> --drafts drafts.json
-
-# 08  media
-$P scripts/generation/assets/execute_step08.py check
-$P scripts/generation/assets/execute_step08.py prepare  --run-id <id>
-$P scripts/generation/assets/execute_step08.py produce  --run-id <id> --plan media-plan.json
-$P scripts/generation/assets/execute_step08.py generate --run-id <id>
-$P scripts/generation/assets/execute_step08.py select   --run-id <id> --scores scores.json   # infographics
-
-# 09  quality assurance
-$P scripts/validation/execute_step09.py prepare --run-id <id>
-$P scripts/validation/execute_step09.py review  --run-id <id> --review review.json
-
-# 10  export
-$P scripts/export/execute_step10.py check
-$P scripts/export/execute_step10.py export --run-id <id>
-```
-
-Every command can be rerun safely: finished work is reused, and `--rerun` replaces a step's earlier output (the old
-one is archived, never overwritten). Only Option A is practical day to day; Option B is for debugging one step.
-
 ### After the run
 
 - Look at `runs/<run-id>/step-10/summary.md` and the Google Sheet: the 3 new posts are yellow.
-- n8n publishes the next waiting row every day at 08:00 IST and turns it green.
-- Run the skill again after 3 days. To refresh the Sheet by hand: `.venv/bin/python scripts/persistence/content_sheet.py sync`.
+- Publish them yourself from the Sheet, or let the optional publishing flow do it. A published row turns green.
+- Run the skill again when you need more posts (every 3 days suits one post a day). To refresh the Sheet by hand: `.venv/bin/python scripts/persistence/content_sheet.py sync`.
+
+---
+
+## Publishing (separate and optional)
+
+The skill's job ends when the posts are in the Google Sheet. To publish them automatically, the [`n8n/`](n8n/)
+folder holds a ready-made n8n workflow that posts one waiting row a day to LinkedIn and marks it as uploaded. It is
+its own flow with its own setup: see [n8n/README.md](n8n/README.md). The skill works the same with or without it.
 
 ---
 
@@ -229,7 +210,8 @@ Details are in `SKILL.md`, the `steps/` files and `references/`.
 | `scripts/` | The deterministic code for each step |
 | `schemas/` | The contract every step output is validated against |
 | `assets/` | Branding (footer), fonts, icons, logos |
-| `n8n/` | The publishing workflow to import into n8n |
+| `n8n/` | The optional, separate publishing workflow for n8n |
+| `docs/examples/` | Sample infographics and videos made by the skill |
 | `tests/` | Unit and integration tests |
 | `runs/` | One folder per run (git-ignored) |
 | `.persistence/` | The topic backlog and history between runs (git-ignored) |
@@ -241,5 +223,4 @@ Details are in `SKILL.md`, the `steps/` files and `references/`.
 | Step 08 `check` fails on Codex | `codex login` with your ChatGPT account, then rerun the check |
 | Step 10 upload works but the PDF link returns 401 | Turn on "Allow delivery of PDF and ZIP files" in Cloudinary Settings → Security |
 | Step 10 cannot open the Sheet | Share the spreadsheet with the service account's email as Editor |
-| n8n stops with "Type not supported yet" | The row's Type has no publishing path in n8n; check the Type cell |
 | A post was rejected in Step 09 | Read `runs/<run-id>/step-09/summary.md`: it names each problem |

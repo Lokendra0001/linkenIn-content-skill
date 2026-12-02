@@ -1,6 +1,6 @@
 ---
 name: linkedin-content-automation
-description: Research, verify and select timely topics for a LinkedIn creator, then plan, write, generate media for and quality-check publishing-ready posts and export them to Google Sheets for n8n. Use when asked to create or batch-produce LinkedIn content. Never schedules or publishes to LinkedIn.
+description: Research, verify and select timely topics for a LinkedIn creator, then plan, write, generate media for and quality-check publishing-ready posts and save them in a Google Sheet. Use when asked to create or batch-produce LinkedIn content. Never schedules or publishes to LinkedIn.
 ---
 
 # LinkedIn Content Automation
@@ -14,8 +14,8 @@ tailored to the creator in `config/`.
 - **In scope:** research, verification, topic selection, strategy, format choice, writing, media
   generation, QA, asset upload and Google Sheets export.
 - **Out of scope:** scheduling and publishing. **Never post to LinkedIn**, and never choose a publishing
-  date or time. n8n reads the Google Sheet, schedules, applies daily limits, publishes, retries and
-  records publication history. Never mark content as published.
+  date or time. A separate publishing flow (optional, see `n8n/README.md`) or the user reads the Google Sheet
+  and publishes. Never mark content as published.
 
 ## First-time setup (Claude does this)
 
@@ -31,7 +31,8 @@ should only have to sign in and type their own credentials.
 3. **ChatGPT sign-in for images.** If `codex login status` is not signed in, run `codex login`: it opens the browser,
    and the user signs in there. Never ask for, or type, their password.
 4. **Creator profile.** Ask the user who they are (name, LinkedIn URL, expertise, audience, topics, voice) and write
-   `config/creator-profile.yaml` and `config/content-preferences.yaml`. Ask for footer artwork for
+   `config/creator-profile.yaml` and `config/content-preferences.yaml`, and match the official sources and release
+   repositories in `config/research-sources.yaml` to their topics (see *Changing content preferences*). Ask for footer artwork for
    `assets/branding/footer/`, or tell them the current one belongs to the original creator and must be replaced.
 5. **Credentials.** Never ask the user to paste keys into the chat, and never print `.env` values. Tell them to open a
    Terminal window and run `cd <skill folder> && python3 scripts/setup.py env`: it asks for each key with hidden input,
@@ -40,6 +41,40 @@ should only have to sign in and type their own credentials.
    from its URL) and that Cloudinary's Settings → Security → "Allow delivery of PDF and ZIP files" must be on.
 6. **Verify:** `python3 scripts/setup.py check`. Repeat until it says "Ready to run the skill." Then tell the user to
    start a new Claude Code session and type `/linkedin-content-automation`.
+
+## Changing content preferences (any time)
+
+What the skill researches is not fixed: it follows the preferences in `config/`, and every run reads them fresh.
+When the user asks to change what they post about ("cover fintech instead", "add cybersecurity", "less AI, more
+mobile", "stop startup news", "write for marketers", "make it 2 posts a run"), make the change yourself:
+
+1. Show what is set now: `.venv/bin/python scripts/research/execute_step02.py preferences`.
+2. Edit only the keys the request touches:
+
+   | The user wants to change | Edit |
+   |---|---|
+   | The niche in one line | `creator-profile.yaml`: `primary_niche` |
+   | Topics to cover or drop | `creator-profile.yaml`: `research_interests` |
+   | How much of each subject | `creator-profile.yaml`: `content_categories` (ids unique, weights total 100) |
+   | Who the posts are for | `creator-profile.yaml`: `target_audience` |
+   | News against education, tools and business posts | `content-preferences.yaml`: `content_mix` (weights total 100) |
+   | Tone, language, things to avoid | `content-preferences.yaml`: `voice`, `language`, `writing_restrictions` |
+   | Posts per run | `content-preferences.yaml`: `generation.max_posts_per_run` |
+   | Official blogs to follow | `research-sources.yaml`: `primary_sources.organizations` |
+   | GitHub projects whose releases matter | `research-sources.yaml`: `providers.github.release_repositories` |
+
+3. **Keep the sources in step with the topics.** When subjects are added or dropped, add or remove the matching
+   official organizations (name and official blog URL, checked to be the real channel) and release repositories.
+   A new niche with the old source list would keep fetching the old news.
+4. Never present a new topic as the creator's skill: `verified_expertise` changes only when the user says they have
+   that experience. Leave budgets, limits, scoring and thresholds alone unless asked.
+5. Run the `preferences` command again. It validates the edit (missing topics, weights not totalling 100, duplicate
+   ids) and prints the result: show that to the user. An invalid edit blocks the next run at Step 01 with the file
+   and key to fix.
+
+The change applies from the next run: the configuration fingerprint changes, so Step 02 plans new queries from the
+new topics and refuses a plan made from the old ones. Topics already waiting in the backlog keep the score they
+got under the old preferences and can still be picked: tell the user this when the niche changes a lot.
 
 ## Operating principles
 
@@ -66,7 +101,7 @@ enforced in an existing step:
 | Time-sensitive news rechecked: stale news needs a fresh check in Step 09; an expired topic is never exported | Steps 09 and 10 |
 | Past performance is a secondary signal: real numbers only, 5 or more measured posts per group, never one post | `history.performance`, Steps 04 to 06 |
 | Resumable and idempotent: completed outputs kept, no duplicate generation, uploads or sheet rows, prerequisites checked first, credentials asked for only when missing, no invented results | All steps; Step 10 `check` |
-| Only fully exported, approved posts can be published; scheduling, publishing and publication status belong to n8n | Step 10 and the Content tab |
+| Only fully exported, approved posts can be published; scheduling, publishing and publication status belong to the separate publishing flow | Step 10 and the Content tab |
 
 ## Architecture
 
@@ -97,7 +132,7 @@ creative decisions in scripts, and do not use fixed design templates.
 | 07 | [Content Writing](steps/07-content-writing.md) | Per post | Generate original, professional and publishing-ready written content. |
 | 08 | [Asset Generation](steps/08-asset-generation.md) | Per post | Generate the required visual, document or video assets. |
 | 09 | [Quality Assurance](steps/09-quality-assurance.md) | Per post | Validate factual accuracy, written content, media quality and publishing readiness. |
-| 10 | [Final Export](steps/10-final-export.md) | Run | Upload the approved media and export each Step 09-approved post to the Google Sheets publishing queue for n8n. |
+| 10 | [Final Export](steps/10-final-export.md) | Run | Upload the approved media and export each Step 09-approved post to the Google Sheets publishing queue. |
 
 Read the step file before executing each step. Every step output must validate against its
 schema in `schemas/` before the next step starts.
@@ -280,9 +315,9 @@ Run from the skill root with the project virtualenv (`.venv/bin/python`; install
       approval is configured), updates the Topic Backlog and Execution Logs. Rerun after any failure: it resumes.
 
     Show the caption, format, QA status, Cloudinary URLs, spreadsheet link, queue row and readiness. Then stop:
-    n8n schedules and publishes.
+    publishing happens outside this skill.
 
-Unattended runs (n8n or cron without Claude planning) use `collect --auto-plan`. The relevance
+Unattended runs (a scheduler without Claude planning) use `collect --auto-plan`. The relevance
 review is still required before Step 03. Step 03 always needs Claude's plan and decisions; Step 04 always needs Claude's evaluations; Step 05 always needs Claude's strategy decisions; Step 06 always needs Claude's format decisions; Step 07 always needs Claude's drafts; Step 08 always needs Claude's prompt plan and a passing codex-imagegen check; Step 09 always needs Claude's inspection of the actual media and never approves without it.
 
 Outcomes: `success`, `success_with_warnings`, `no_relevant_results`, `blocked` and `failed`. An
@@ -333,7 +368,7 @@ the actual caption and media. Approval is not publication: it only makes the pos
 
 Step 10 uploads the approved media to Cloudinary, records each approved post in the local publishing queue and
 fills its row in the Google Sheets **Content** tab (Type, Post Title, Post URL, Post Description).
-n8n publishes each exported row and sets Uploaded = Yes and Published Date, which the next sync records as
+Whoever publishes a row (the user, or the optional n8n flow in `n8n/`) sets Uploaded = Yes and Published Date, which the next sync records as
 published; there is no approval column, so Step 09 is the last check. This skill never schedules or publishes. Exports are idempotent (keyed by `<run_id>/<post-id>` and the artifact hashes): reruns reuse
-verified uploads, never overwrite a Cloudinary asset, never duplicate a row and never replace fields n8n owns.
+verified uploads, never overwrite a Cloudinary asset, never duplicate a row and never replace the fields the publisher owns.
 Credentials come only from environment variables (`.env`, see `.env.example`) and are never logged.

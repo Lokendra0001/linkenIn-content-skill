@@ -84,6 +84,46 @@ def freshness_caps(freshness: dict, limits: dict) -> dict[str, float]:
     return caps
 
 
+def _weights_error(items: list, label: str) -> list[str]:
+    if not items or not all(isinstance(i, dict) and i.get("id") for i in items):
+        return [f"{label}: a list of entries with ids is required"]
+    ids = [i["id"] for i in items]
+    errors = [f"{label}: duplicate id {i!r}" for i in sorted(set(ids)) if ids.count(i) > 1]
+    weights = [i.get("weight") for i in items]
+    if not all(isinstance(w, (int, float)) and not isinstance(w, bool) for w in weights) or sum(weights) != 100:
+        errors.append(f"{label}: weights must be numbers totalling 100")
+    return errors
+
+
+def preference_errors(creator: dict, prefs: dict) -> list[str]:
+    """What is wrong with the content preferences a user may edit (empty when they are usable).
+
+    Checked before any research, so a bad edit stops the run at Step 01 with the file and key to fix."""
+    errors = _weights_error(creator.get("content_categories") or [], "creator-profile.yaml: content_categories")
+    errors += _weights_error(prefs.get("content_mix") or [], "content-preferences.yaml: content_mix")
+    for key in ("primary_niche", "research_interests", "target_audience"):
+        if not creator.get(key):
+            errors.append(f"creator-profile.yaml: {key} is required")
+    return errors
+
+
+def preferences_summary(ctx: dict) -> str:
+    """The content preferences that decide which news is fetched, as plain text for the user."""
+    c, github = ctx["creator"], ctx["providers"]["github"]
+    weighted = lambda items: [f"  {i['weight']:>3}%  {i.get('name') or i['id']}" for i in items]  # noqa: E731
+    lines = [f"Niche: {c['primary_niche']}", "", "Content categories (creator-profile.yaml: content_categories)",
+             *weighted(c["content_categories"]), "", "Content mix (content-preferences.yaml: content_mix)",
+             *weighted(ctx["content_mix"]), "", "Topics researched (creator-profile.yaml: research_interests)",
+             *(f"  - {t}" for t in c["research_interests"]), "", "Audience (creator-profile.yaml: target_audience)",
+             *(f"  - {t}" for t in c["target_audience"]), "",
+             "Official sources followed (research-sources.yaml: primary_sources.organizations)",
+             "  " + ", ".join(o["name"] for o in ctx["organizations"]), "",
+             "GitHub releases watched (research-sources.yaml: providers.github.release_repositories)",
+             "  " + (", ".join(github.get("release_repositories") or []) or "none"), "",
+             "Research providers on: " + ", ".join(n for n, p in ctx["providers"].items() if p["enabled"])]
+    return "\n".join(lines)
+
+
 def build_research_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
     config_dir = Path(config_dir)
     try:
@@ -95,9 +135,10 @@ def build_research_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
     except FileNotFoundError as e:
         raise ConfigError(f"missing configuration file: {e.filename}")
 
-    categories = creator.get("content_categories") or []
-    if not categories or not all("id" in c for c in categories):
-        raise ConfigError("creator-profile.yaml: content_categories with ids are required")
+    errors = preference_errors(creator, prefs)
+    if errors:
+        raise ConfigError("; ".join(errors))
+    categories = creator["content_categories"]
     limits = {**DEFAULT_LIMITS, **(sources.get("limits") or {})}
     freshness = sources.get("freshness") or {}
     providers = sources.get("providers") or {}
@@ -135,17 +176,6 @@ def build_research_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
 
 # --------------------------------------------------------------------------- Step 04
 SELECTION_CONFIG_FILES = RESEARCH_CONFIG_FILES + ("scoring-rules.yaml", "persistence-rules.yaml")
-
-
-def _weights_error(items: list, label: str) -> list[str]:
-    if not items or not all(isinstance(i, dict) and i.get("id") for i in items):
-        return [f"{label}: a list of entries with ids is required"]
-    ids = [i["id"] for i in items]
-    errors = [f"{label}: duplicate id {i!r}" for i in sorted(set(ids)) if ids.count(i) > 1]
-    weights = [i.get("weight") for i in items]
-    if not all(isinstance(w, (int, float)) and not isinstance(w, bool) for w in weights) or sum(weights) != 100:
-        errors.append(f"{label}: weights must be numbers totalling 100")
-    return errors
 
 
 def build_selection_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
@@ -201,8 +231,6 @@ def build_selection_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
     for key in ("allow_fewer_posts", "allow_skip_run"):
         if not isinstance(generation.get(key), bool):
             errors.append(f"content-preferences.yaml: generation.{key} must be true or false")
-    errors += _weights_error(creator.get("content_categories") or [], "creator-profile.yaml: content_categories")
-    errors += _weights_error(prefs.get("content_mix") or [], "content-preferences.yaml: content_mix")
 
     frequency = schedule.get("frequency") or {}
     for key in ("default_posts_per_day", "max_posts_per_day", "max_advance_days"):
@@ -216,9 +244,8 @@ def build_selection_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
     windows = schedule.get("publishing_windows") or []
     if not windows or not all(isinstance(w, dict) and w.get("start") and w.get("end") for w in windows):
         errors.append("publishing-capacity.yaml: publishing_windows need start and end times")
-    for key in ("primary_niche", "target_audience", "brand_positioning"):
-        if not creator.get(key):
-            errors.append(f"creator-profile.yaml: {key} is required")
+    if not creator.get("brand_positioning"):
+        errors.append("creator-profile.yaml: brand_positioning is required")
     errors += _persistence_errors(persistence, ctx["freshness"])
     if errors:
         raise ConfigError("; ".join(errors))

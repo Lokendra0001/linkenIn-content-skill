@@ -5,7 +5,7 @@ import pytest
 import yaml
 from conftest import SKILL_ROOT, query
 
-from scripts.research.config_loader import ConfigError, build_research_context
+from scripts.research.config_loader import ConfigError, build_research_context, preferences_summary
 from scripts.research.plan import PlanError, build_fallback_plan, validate_plan
 
 RUN_ID = "2026-11-30-050000-abcdef"
@@ -45,6 +45,31 @@ def test_context_follows_a_different_creator(config_copy):
     ctx = build_research_context(config_copy)
     assert ctx["creator"]["primary_niche"] == "Climate tech"
     assert ctx["config_fingerprint"] != build_research_context()["config_fingerprint"]
+
+
+@pytest.mark.parametrize("file, edit, message", [
+    ("creator-profile.yaml", lambda d: d["content_categories"][0].__setitem__("weight", 60), "content_categories: weights"),
+    ("content-preferences.yaml", lambda d: d["content_mix"].pop(), "content_mix: weights"),
+    ("creator-profile.yaml", lambda d: d.__setitem__("research_interests", []), "research_interests is required"),
+])
+def test_a_bad_preference_edit_blocks_before_research(config_copy, file, edit, message):
+    path = config_copy / file
+    data = yaml.safe_load(path.read_text())
+    edit(data)
+    path.write_text(yaml.safe_dump(data))
+    with pytest.raises(ConfigError, match=message):
+        build_research_context(config_copy)
+
+
+def test_preferences_summary_shows_what_the_user_set(config_copy):
+    path = config_copy / "creator-profile.yaml"
+    data = yaml.safe_load(path.read_text())
+    data["primary_niche"] = "Climate tech"
+    data["research_interests"] = ["Battery storage"]
+    data["content_categories"] = [{"id": "storage", "name": "Energy storage", "weight": 100}]
+    path.write_text(yaml.safe_dump(data))
+    text = preferences_summary(build_research_context(config_copy))
+    assert "Niche: Climate tech" in text and "100%  Energy storage" in text and "- Battery storage" in text
 
 
 def test_missing_config_file(config_copy):
