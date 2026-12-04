@@ -12,3 +12,4 @@ requests>=2.0         # google-auth refresh transport
 # Tests
 pytest>=8
 cloudinary>=1.47,<2
+pillow>=10.0          # image checks, creator footer, code-drawn infographics

@@ -4,6 +4,8 @@ them into a PDF."""
 
 from __future__ import annotations
 
+import json
+
 import copy
 
 import pytest
@@ -250,3 +252,50 @@ def test_infographic_candidates_are_scored_best_selected_rest_drafts(tmp_path, n
 
     again = generate(run_dir, cfg, now=now)                              # unchanged images keep the selection
     assert again["status"] in ("success", "success_with_warnings")
+
+
+def test_code_renderer_is_the_backup_for_infographics_without_codex(tmp_path, now, cfg, monkeypatch):
+    """A candidate with a code_spec is drawn in code; Codex is never called for it."""
+    runs, run_dir = step07(tmp_path, now)
+    prepare(run_dir, cfg, runs_dir=runs, now=now)
+    n = len(pages_of(run_dir))
+    post = step_data_dir(run_dir, "08") / "posts" / "post-001"
+    spec = {"headline": "Patching is only *step one.*", "sections": [{"layout": "strip", "label": "A", "text": "b"}]}
+    cand = [img(f"c{k}", direction=d, code_spec=spec | {"look": d}) for k, d in enumerate(("soft3d", "panel", "plain"), 1)]
+    p = plan_for(run_dir, n)
+    p["posts"][0]["assets"][0]["images"][0]["code_spec"] = spec          # a carousel page cannot be code-drawn
+    with pytest.raises(PlanError) as e:
+        produce(run_dir, p, cfg, now=now)
+    assert any("4:5 image posts only" in x for x in e.value.errors)
+    del p["posts"][0]["assets"][0]["images"][0]["code_spec"]
+    p["posts"][0]["assets"].append({**copy.deepcopy(p["posts"][0]["assets"][0]), "asset_id": "asset-09",
+                                    "variant_of": "asset-01", "variant_reason": "the user asked for an infographic",
+                                    "infographic": True, "images": cand,
+                                    "render": {"kind": "image", "file_format": "png", "pages": 1}})
+    produce(run_dir, p, cfg, now=now)
+
+    def fake_code(spec, out, spec_file):
+        spec_file.write_text("{}")
+        Image.new("RGB", (2160, 2700), (240, 244, 255)).save(out)
+        return {"ok": True, "out": str(out), "width": 2160, "height": 2700, "attempts": 1,
+                "code_assets": [{"ref": "icons8:key", "source": "https://img.icons8.com/3d-fluency/375/key.png"}]}
+
+    codex = FakeCodex()
+    monkeypatch.setattr(execute_step08, "run_codex", codex)
+    monkeypatch.setattr(execute_step08, "run_code_renderer", fake_code)
+    monkeypatch.setattr(execute_step08, "use_codex", lambda env=None: False)   # USE_CODEX_FOR_VISUALS=false
+    monkeypatch.setattr(execute_step08, "require_prerequisites", lambda cfg: pytest.fail("Codex checked while switched off"))
+    out = generate(run_dir, cfg, now=now)
+    assert "needs a code_spec" in json.dumps(out)                        # the carousel cannot be drawn in code
+    images = read_json(post / "production_state.json")["images"]
+    assert {images[f"page-c{k}"]["tool"] for k in (1, 2, 3)} == {"code_renderer"}
+    assert images["page-c1"]["code_assets"][0]["ref"] == "icons8:key"
+    assert codex.calls == []                                             # Codex never called while switched off
+
+
+def test_the_env_switch_reads_true_or_false():
+    assert execute_step08.use_codex({}) is True                         # default: Codex
+    assert execute_step08.use_codex({"USE_CODEX_FOR_VISUALS": "false"}) is False
+    assert execute_step08.use_codex({"USE_CODEX_FOR_VISUALS": "ON"}) is True
+    with pytest.raises(execute_step08.BlockedError):
+        execute_step08.use_codex({"USE_CODEX_FOR_VISUALS": "maybe"})

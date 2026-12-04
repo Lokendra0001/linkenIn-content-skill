@@ -9,18 +9,29 @@ optional flow (see [Publishing](#publishing-separate-and-optional)).
 
 ## Examples
 
-Infographics and videos made by the skill. Every infographic gets its own layout, typography and palette.
+Infographics and videos made by the skill. Every infographic gets its own look, format, palette and background
+canvas, and every video gets the style that fits its story best.
+
+**Infographics** (code-drawn looks with different canvases; each one carries the Tech Samrajya footer):
 
 | | | |
 |---|---|---|
-| ![n8n self-healing workflows](docs/examples/infographic-n8n-self-healing.jpg) | ![React2Keys security report](docs/examples/infographic-react2keys.jpg) | ![Editorial style](docs/examples/infographic-editorial.jpg) |
-| ![Neubrutalist style](docs/examples/infographic-neubrutal.jpg) | ![Soft 3D style](docs/examples/infographic-soft-3d.jpg) | |
+| ![Pastel look, numbers format, dotted canvas](docs/examples/infographic-pastel-3-numbers-dots.jpg) | ![Soft 3D look, timeline format, graph-paper canvas](docs/examples/infographic-soft3d-1-timeline-graph.jpg) | ![Editorial look, comparison format, paper canvas](docs/examples/infographic-editorial-2-comparison-paper.jpg) |
+| Pastel · numbers · `dots` | Soft 3D · timeline · `graph` | Editorial · comparison · `paper` |
+| ![Whiteboard look, steps format, grid canvas](docs/examples/infographic-whiteboard-4-steps-path-grid.jpg) | ![Magazine look, cheat sheet format, halftone canvas](docs/examples/infographic-magazine-5-cheat-sheet-halftone.jpg) | ![Pastel look, cause and effect format, diagonal canvas](docs/examples/infographic-pastel-6-cause-effect-diagonal.jpg) |
+| Whiteboard · steps · `grid` | Magazine · cheat sheet · `halftone` | Pastel · cause and effect · `diagonal` |
 
-Motion-design videos (click a preview for the full video with sound):
+**Videos.** The same news story (Cloudflare moving its post-quantum deadline from 2029 to 2027) in each video
+style. Click a preview for the full video with sound:
 
-| | |
-|---|---|
-| [![Search Console video preview](docs/examples/video-search-console.gif)](docs/examples/video-search-console.mp4) | [![AWS Ergo video preview](docs/examples/video-aws-ergo.gif)](docs/examples/video-aws-ergo.mp4) |
+| | | |
+|---|---|---|
+| [![photo style](docs/examples/video-photo.gif)](docs/examples/video-photo.mp4) | [![blueprint-storybook style](docs/examples/video-blueprint-storybook.gif)](docs/examples/video-blueprint-storybook.mp4) | [![editorial-chapters style](docs/examples/video-editorial-chapters.gif)](docs/examples/video-editorial-chapters.mp4) |
+| `photo`: motion kit + real photos | `blueprint-storybook`: hand-drawn explainer | `editorial-chapters`: two-sided story in chapters |
+| [![comic-timeline style](docs/examples/video-comic-timeline.gif)](docs/examples/video-comic-timeline.mp4) | [![motion-reel style](docs/examples/video-motion-reel.gif)](docs/examples/video-motion-reel.mp4) | [![launch-film style](docs/examples/video-launch-film.gif)](docs/examples/video-launch-film.mp4) |
+| `comic-timeline`: bouncy year-by-year comic | `motion-reel`: beat-cut studio reel | `launch-film`: product launch with UI cards |
+| [![signal-hud style](docs/examples/video-signal-hud.gif)](docs/examples/video-signal-hud.mp4) | | |
+| `signal-hud`: typographic lab-instrument film (9:16) | | |
 
 ---
 
@@ -60,8 +71,54 @@ Either way, two things are yours to do:
 | `GITHUB_TOKEN` | Optional |
 
 `python3 scripts/setup.py check` prints ✓ or ✗ for every prerequisite, each ✗ with its fix. Credentials stay in
-`.env` (git-ignored) and are never printed in logs, reports or the Sheet. Put your own footer artwork in
-`assets/branding/footer/`.
+`.env` (git-ignored) and are never printed in logs, reports or the Sheet.
+
+**Your brand.** The name, LinkedIn URL and tagline on the video end card come from `creator` in
+`config/creator-profile.yaml`, and the logo from `video.end_card.portrait` in `config/asset-generation.yaml`. The
+infographic footer is built from `assets/branding/footer/footer.html`. It is set up for **Tech Samrajya**: the
+company logo and name, the Tech Samrajya mark and techsamrajya.com, and
+[linkedin.com/company/tech-samrajya](https://www.linkedin.com/company/tech-samrajya/). To use your own brand, change
+those values and the files in `assets/branding/footer/`, then rebuild the footer strips (see
+`assets/branding/footer/SOURCES.md`).
+
+---
+
+## Codex or code for the visuals
+
+`USE_CODEX_FOR_VISUALS` in `.env` picks how images are made: `true` uses Codex ImageGen with your ChatGPT plan,
+`false` draws every infographic in code, with no Codex needed (carousels and video image layers still need Codex).
+
+- **Looks:** code-drawn infographics take turns between a hand-drawn whiteboard sketch and four designed looks
+  (pastel, magazine, soft 3D and editorial, each with a hero illustration). The same look never runs twice in a row.
+- **Formats:** the format comes from the news (timeline, comparison, numbers, steps, cheat sheet, cause and effect),
+  starting from the templates in `references/infographic-templates/<look>/`. A design never repeats one from the
+  last two runs.
+- **Canvases:** each infographic also gets a background canvas that suits the story: `dots`, `grid`, `graph`,
+  `ruled`, `diagonal`, `cross`, `isometric`, `halftone`, `paper` or `plain`. Two infographics in one run never share
+  a canvas.
+- **Footer:** every infographic gets the brand footer, added in code. The strip is transparent and sits on the
+  image's own bottom colour, so it never adds a white band. Its text turns white on dark images.
+
+## Videos
+
+Every video is coded motion design (HyperFrames, rendered frame by frame), never AI footage and never a slideshow.
+For each story Claude picks the best-fitting of eight styles. The guides are in `references/video-styles/`, and
+each style that has a sample also has a reference video (the `photo` style is built on `scripts/generation/assets/motion_kit/`):
+
+| Style | Best for |
+|---|---|
+| `photo` | launches, companies, people, places, hardware: at least 3 real photos (press, Wikimedia Commons, Unsplash, Pexels) plus real logos and seals |
+| `editorial-chapters` | two sides: rivalries, lawsuits, deals, company vs regulator |
+| `comic-timeline` | a road over years: a company's rise, a product's history |
+| `blueprint-storybook` | explainers, standards, cause and effect |
+| `motion-reel` | one punchy number, trend or new mark |
+| `launch-film` | a product or feature launch, shown with UI cards |
+| `saas-promo` | offers and pricing: bundles, price cuts, free tiers |
+| `signal-hud` | cold, technical AI, security and policy stories: a risk, a deadline, a warning |
+
+The plan records why the style fits (`style_reason`), and the same style is never used three videos in a row.
+Videos have an optional voiceover (Kokoro, local), captions timed to it, a synthesized music bed, sound effects, and
+the brand end card (Follow → Following). A video is rejected if its picture stands still for 2.5 s or more.
 
 ---
 
@@ -152,7 +209,7 @@ Each run makes **3 new posts**, ready in the Google Sheet.
 | 05 Content strategy | The angle, the message, what the reader should take away. | Claude |
 | 06 Format selection | Text, infographic, PDF carousel or video, chosen per story. Each run has exactly **1 video** and at most **2 infographics**. | Claude; scripts enforce the rules |
 | 07 Content writing | The post text, the text on the media, and a brief for each asset. An infographic also gets an *information plan*: what the reader must understand from the image alone. | Claude; scripts check |
-| 08 Asset generation | Infographics through Codex ImageGen (3 candidates, the best is kept); PDF carousels; videos as HyperFrames motion design; authentic brand logos; your creator footer. | Claude designs; tools render |
+| 08 Asset generation | Infographics through Codex ImageGen (3 candidates, the best is kept) or drawn in code (5 looks, 6 formats, 10 canvases); PDF carousels; videos as HyperFrames motion design in the best-fitting of 8 styles; authentic brand logos; the brand footer and end card. | Claude designs; tools render |
 | 09 Quality assurance | Claude opens every real file and reads every word. Facts, writing, design, readability. Infographics must score 85/100 on their own rubric. Problems are corrected (up to 3 rounds) or the post is rejected. | Claude reviews; scripts score |
 | 10 Final export | Uploads the approved media to Cloudinary, checks each link, writes the post to the Google Sheet. | Scripts |
 
@@ -210,10 +267,10 @@ its own flow with its own setup: see [n8n/README.md](n8n/README.md). The skill w
 - **Facts:** every statement comes from a verified claim; nothing invented, no fake experience, sources attributed.
 - **Freshness:** a story that would be stale by its publishing day is not used; old news is expired automatically.
 - **Format mix:** each run has exactly 1 video, at most 2 infographics; images are infographics only.
-- **Infographics:** designer-made vector information design with light depth and real detail (no painted AI look, no text slides); information and visuals in balance; the reader understands the story from the image alone;
+- **Infographics:** a soft 3D look (a composed 3D hero, glossy 3D icons, soft-shadow cards) or a code-drawn look, alternating between a hand-drawn whiteboard sketch and designed pastel, magazine, soft 3D and editorial looks (its format picked from the news: timeline, comparison, numbers, steps, cheat sheet or cause and effect), with real detail, no painted AI look and no text slides; a background canvas chosen per story. Soft 3D is made with Codex ImageGen; without Codex every infographic is drawn in code; information and visuals in balance; the reader understands the story from the image alone;
   scored on the real image (85/100 minimum, hard rejection for wrong facts, clipped text, fake logos and so on).
 - **Logos:** the brand's real logo from a free source, never drawn by a model.
-- **Video:** professional motion design, not a slideshow.
+- **Video:** professional motion design in the style that fits the story, never the same style three times in a row; `photo`-style videos show at least 3 real photos; no picture stands still for 2.5 s or more.
 - **Duplicates:** a story already published or already in the queue is skipped.
 
 Details are in `SKILL.md`, the `steps/` files and `references/`.
@@ -226,11 +283,11 @@ Details are in `SKILL.md`, the `steps/` files and `references/`.
 |---|---|
 | `SKILL.md` | The skill's entry point: workflow and rules Claude follows |
 | `steps/` | Instructions per step (01–10) |
-| `references/` | Writing, design, verification and storage guidelines |
+| `references/` | Writing, design, verification and storage guidelines; `infographic-templates/` (5 looks × 6 formats) and `video-styles/` (8 style guides with reference videos) |
 | `config/` | Your profile, preferences, scoring, formats, QA thresholds, publishing window |
 | `scripts/` | The deterministic code for each step |
 | `schemas/` | The contract every step output is validated against |
-| `assets/` | Branding (footer), fonts, icons, logos |
+| `assets/` | Branding (Tech Samrajya footer and logo), fonts, icons, logos |
 | `n8n/` | The optional, separate publishing workflow for n8n |
 | `docs/examples/` | Sample infographics and videos made by the skill |
 | `tests/` | Unit and integration tests |

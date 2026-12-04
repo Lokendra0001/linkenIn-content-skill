@@ -131,7 +131,7 @@ def build_research_context(config_dir: Path = DEFAULT_CONFIG_DIR) -> dict:
         prefs = load_yaml(config_dir / "content-preferences.yaml")
         sources = load_yaml(config_dir / "research-sources.yaml")
         schedule = load_yaml(config_dir / "publishing-capacity.yaml")
-        persistence = load_yaml(config_dir / "persistence-rules.yaml")
+        load_yaml(config_dir / "persistence-rules.yaml")   # must exist and parse; Step 04 reads it
     except FileNotFoundError as e:
         raise ConfigError(f"missing configuration file: {e.filename}")
 

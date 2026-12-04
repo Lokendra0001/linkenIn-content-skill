@@ -28,7 +28,7 @@ def test_captions_keep_written_words_and_fill_the_spoken_window():
 def test_end_card_shows_real_profile_data_and_mounts(tmp_path):
     b = SKILL_ROOT / "assets/branding/footer"
     end_card.write(tmp_path, width=1080, height=1350, name="A <B>", headline="Builder", brand_name="Co",
-                   url="https://www.linkedin.com/in/someone/", portrait=b / "parth-patil-portrait.png", mark=None)
+                   url="https://www.linkedin.com/in/someone/", portrait=b / "tech-samrajya-logo.png", mark=None)
     html = (tmp_path / end_card.FILE).read_text()
     assert "A &lt;B&gt;" in html and "linkedin.com/in/someone" in html and "Following" in html
     assert "follower" not in html.lower().replace("following", "")
@@ -42,11 +42,29 @@ def test_end_card_shows_real_profile_data_and_mounts(tmp_path):
 
 def test_video_media_spec_rules():
     contents = {"post-001": content()}
-    good = {"videos": [{"post_id": "post-001", "asset_id": "asset-01", "size": "1080x1350",
+    good = {"videos": [{"post_id": "post-001", "asset_id": "asset-01", "size": "1080x1350", "style": "photo",
+                        "style_reason": "a company announcement with real places to photograph",
                         "voiceover": {"use": True, "reason": "a launch walkthrough is clearer when spoken"},
                         "photos": [{"photo_id": "hq", "url": "https://example.com/a.jpg", "scene_id": "scene-01",
-                                    "purpose": "the company's headquarters"}]}]}
+                                    "purpose": "the company's headquarters"},
+                                   {"photo_id": "lab", "url": "https://example.com/b.jpg", "scene_id": "scene-02",
+                                    "purpose": "the lab where it was built"}]}]}
     assert video_media_errors(good, contents, CFG) == []
+    few = json.loads(json.dumps(good))
+    few["videos"][0]["photos"] = few["videos"][0]["photos"][:1]
+    assert any("at least 2 real photos" in e for e in video_media_errors(few, contents, CFG))
+    drawn = json.loads(json.dumps(few))
+    drawn["videos"][0] |= {"style": "blueprint-storybook", "photos": []}
+    assert video_media_errors(drawn, contents, CFG) == []
+    for style in ("editorial-chapters", "comic-timeline", "blueprint-storybook", "motion-reel", "launch-film", "saas-promo", "signal-hud"):        # no photo minimum either
+        drawn["videos"][0]["style"] = style
+        assert video_media_errors(drawn, contents, CFG) == []
+    drawn["videos"][0]["style"] = "cartoon"
+    assert any("style must be one of" in e for e in video_media_errors(drawn, contents, CFG))
+    assert any("three videos in a row" in e for e in video_media_errors(good, contents, CFG, ["photo", "photo"]))
+    assert video_media_errors(good, contents, CFG, ["photo", "launch-film"]) == []
+    vague = json.loads(json.dumps(good)); vague["videos"][0]["style_reason"] = "nice"
+    assert any("style_reason" in e for e in video_media_errors(vague, contents, CFG))
     bad = json.loads(json.dumps(good))
     bad["videos"][0]["voiceover"] = {"use": "yes", "reason": "x"}
     bad["videos"][0]["photos"][0] |= {"scene_id": "scene-09", "url": "http://x"}
@@ -56,6 +74,15 @@ def test_video_media_spec_rules():
     silent = {"post-001": content(narration="")}
     assert any("narration" in e for e in video_media_errors(good, silent, CFG))
     assert any("no entry" in e for e in video_media_errors({"videos": [{"post_id": "x"}]}, contents, CFG))
+
+
+def test_recent_video_styles_reads_earlier_runs(tmp_path):
+    from scripts.generation.assets.execute_step08 import recent_video_styles
+    for run, made, style in (("r1", "2026-12-01", "photo"), ("r2", "2026-12-02", "motion-reel"), ("r3", "2026-12-03", "x")):
+        d = tmp_path / run / "step-08/data/posts/post-001/compositions/asset-01"
+        d.mkdir(parents=True)
+        (d / "media.json").write_text(json.dumps({"style": style, "made_at": made}))
+    assert recent_video_styles(tmp_path / "r3") == ["motion-reel", "photo"]
 
 
 def test_photo_fetch_refuses_plain_http_and_private_hosts(tmp_path):

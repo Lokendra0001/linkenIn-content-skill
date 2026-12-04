@@ -1,0 +1,30 @@
+{
+  "theme": {"bg": "#f7f5fc", "ink": "#17132b", "muted": "#5a5670", "accent": "#6d4aff", "accent_ink": "#ffffff", "soft": "#e9e3ff", "line": "#d9d3ee"},
+  "fonts": {"heading": "Sora", "heading_weight": 700, "heading_italic": false, "body": "DM Sans", "mono": "JetBrains Mono"},
+  "header_style": "panel",
+  "tag": "Preview from n8n 2.50.5",
+  "headline": "AI drafts the fix. *You publish it.*",
+  "headline_size": 58,
+  "subhead": "n8n self-healing workflows: the Assistant investigates a failed production run and prepares a fix",
+  "hero": {"image": "undraw:fixing-bugs_1ytu"},
+  "sections": [
+    {"title": "How it works, per n8n", "layout": "flow", "style": "panel", "icon_size": 118,
+     "items": [
+       {"icon": "undraw:server-error_syuz", "title": "Workflow fails", "text": "Only failed production runs trigger it"},
+       {"icon": "undraw:code-review_jdgp", "title": "Assistant investigates", "text": "Reads the error and the execution data"},
+       {"icon": "undraw:guidelines_p5r7", "title": "Review lands in Inbox", "text": "Fix ready includes a diff of the change"},
+       {"icon": "undraw:choose_5kz4", "title": "A person decides", "text": "Apply and publish, edit, or discard"}]},
+    {"layout": "chips", "label": "The review says:",
+     "items": [
+       {"icon": "iconify:fluent-color:checkmark-circle-48", "title": "Fix ready", "tone": "ok"},
+       {"icon": "iconify:fluent-color:warning-48", "title": "Needs attention", "tone": "warn"},
+       {"icon": "iconify:fluent-color:error-circle-48", "title": "Could not fix", "tone": "bad"}]},
+    {"layout": "strip", "label": "n8n's example:", "text": "a store's API renames a field, so an hourly order sync fails. The Assistant drafts a one-node fix for a person to approve."},
+    {"title": "Good to know", "layout": "cards", "style": "panel", "numbered": false, "icon_size": 58,
+     "items": [
+       {"icon": "iconify:fluent-color:cloud-48", "title": "Where", "text": "Cloud: Starter and Pro. Self-hosted: Community, Registered Community and Business. Not on Enterprise right now."},
+       {"icon": "iconify:fluent-color:coin-multiple-48", "title": "Cost", "text": "Cloud uses the plan's AI credits. Self-hosted uses your AI provider's tokens."},
+       {"icon": "iconify:fluent-color:shield-48", "title": "Limits", "text": "Fix ready doesn't guarantee the next run succeeds. No changes to credentials or data tables."}]}
+  ],
+  "source": "Source: n8n"
+}

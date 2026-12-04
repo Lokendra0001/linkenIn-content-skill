@@ -1,0 +1,157 @@
+{
+ "look": "whiteboard",
+ "markers": [
+  "#1d4ed8",
+  "#0f766e",
+  "#7c3aed",
+  "#ea580c"
+ ],
+ "theme": {
+  "accent": "#0f766e",
+  "highlight": "#a7f3d0"
+ },
+ "headline": "When a workflow breaks, AI drafts the fix. *You publish it.*",
+ "headline_size": 84,
+ "subhead": "n8n self-healing workflows, in preview from 2.50.5",
+ "doodles": [
+  {
+   "kind": "swirl",
+   "left": 1.5,
+   "top": 37,
+   "size": 46,
+   "color": "#7c3aed"
+  },
+  {
+   "kind": "check",
+   "left": 91,
+   "top": 52,
+   "size": 56,
+   "color": "#16a34a"
+  },
+  {
+   "kind": "arrow",
+   "left": 1,
+   "top": 79,
+   "size": 70,
+   "color": "#ea580c",
+   "rotate": 10
+  },
+  {
+   "kind": "star",
+   "left": 2,
+   "top": 28,
+   "size": 40,
+   "color": "#f59e0b",
+   "fill": true,
+   "rotate": -8
+  }
+ ],
+ "sections": [
+  {
+   "layout": "strip",
+   "label": "Why it matters",
+   "text": "A failed run can leave your CRM or order sheet out of date"
+  },
+  {
+   "title": "How it works, per n8n",
+   "layout": "flow",
+   "columns": 2,
+   "icon_size": 92,
+   "rule": true,
+   "items": [
+    {
+     "icon": "draw:plug-off",
+     "title": "Production run fails"
+    },
+    {
+     "icon": "draw:robot",
+     "title": "Assistant investigates",
+     "text": [
+      "Reads the error and run data",
+      "Drafts a fix where it can"
+     ]
+    },
+    {
+     "icon": "draw:inbox",
+     "title": "Review lands in Inbox"
+    },
+    {
+     "icon": "draw:user-check",
+     "title": "You decide",
+     "text": [
+      "Only if Fix ready",
+      "Apply and publish",
+      "Open in editor",
+      "Discard"
+     ]
+    }
+   ]
+  },
+  {
+   "layout": "chips",
+   "label": "The review says:",
+   "items": [
+    {
+     "title": "Fix ready",
+     "tone": "ok"
+    },
+    {
+     "title": "Needs attention",
+     "tone": "warn"
+    },
+    {
+     "title": "Could not fix",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "title": "n8n's example",
+   "layout": "map",
+   "rule": true,
+   "items": [
+    {
+     "from": "An API renames a field",
+     "to": "The order sync fails"
+    },
+    {
+     "from": "The order sync fails",
+     "to": "The drafted fix changes one node"
+    }
+   ]
+  },
+  {
+   "layout": "notes",
+   "columns": 3,
+   "rule": true,
+   "items": [
+    {
+     "title": "What n8n lets you set",
+     "text": [
+      "Which workflows are covered",
+      "Who reviews the results",
+      "Pause at any time"
+     ]
+    },
+    {
+     "title": "Limits, says n8n",
+     "text": [
+      "Fix ready doesn't guarantee the next run succeeds",
+      "Doesn't create or change credentials or data tables",
+      "Manual test runs don't trigger it"
+     ]
+    },
+    {
+     "title": "n8n plans",
+     "text": [
+      "Cloud: Starter, Pro. Uses AI credits",
+      "Self-hosted: Community, Registered Community, Business. Uses your AI provider's tokens",
+      "Not on Enterprise right now"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": "Source: n8n",
+ "logo": "scripts/generation/infographic/examples/logos/n8n.png"
+}

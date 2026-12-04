@@ -1,0 +1,126 @@
+{
+ "look": "editorial",
+ "markers": [
+  "#16a34a",
+  "#2563eb",
+  "#d97706",
+  "#dc2626"
+ ],
+ "theme": {
+  "accent": "#2563eb",
+  "soft": "#dbeafe",
+  "bg": "#fafcff",
+  "line": "#e7e2da"
+ },
+ "headline": "HTTP status codes, *decoded*",
+ "subhead": "The ones you meet every week",
+ "doodles": [],
+ "sections": [
+  {
+   "layout": "cards",
+   "columns": 3,
+   "numbered": false,
+   "icon_size": 72,
+   "items": [
+    {
+     "icon": "draw:check",
+     "value": "200",
+     "title": "OK",
+     "text": "It worked"
+    },
+    {
+     "icon": "draw:file",
+     "value": "201",
+     "title": "Created",
+     "text": "A new resource was made"
+    },
+    {
+     "icon": "draw:refresh",
+     "value": "301",
+     "title": "Moved",
+     "text": "Use the new URL"
+    },
+    {
+     "icon": "draw:lock",
+     "value": "401",
+     "title": "Unauthorized",
+     "text": "Log in first"
+    },
+    {
+     "icon": "draw:shield-alert",
+     "value": "403",
+     "title": "Forbidden",
+     "text": "Logged in, not allowed"
+    },
+    {
+     "icon": "draw:search",
+     "value": "404",
+     "title": "Not Found",
+     "text": "Nothing at this URL"
+    },
+    {
+     "icon": "draw:clock",
+     "value": "429",
+     "title": "Too Many",
+     "text": "Slow down, rate limited"
+    },
+    {
+     "icon": "draw:bug",
+     "value": "500",
+     "title": "Server Error",
+     "text": "The server broke"
+    },
+    {
+     "icon": "draw:plug-off",
+     "value": "503",
+     "title": "Unavailable",
+     "text": "Down or overloaded"
+    }
+   ]
+  },
+  {
+   "layout": "strip",
+   "label": "Quick read",
+   "text": "2xx worked · 3xx moved · 4xx your request · 5xx the server"
+  }
+ ],
+ "source": "Source: RFC 9110",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:globe",
+    "bg": "#2563eb",
+    "left": 28,
+    "top": 6,
+    "width": 44,
+    "rotate": 0,
+    "alert": false,
+    "z": 3
+   },
+   {
+    "icon": "draw:check",
+    "bg": "#16a34a",
+    "left": 2,
+    "top": 48,
+    "width": 32,
+    "rotate": -8,
+    "alert": false,
+    "z": 2
+   },
+   {
+    "icon": "draw:bug",
+    "bg": "#dc2626",
+    "left": 66,
+    "top": 48,
+    "width": 32,
+    "rotate": 8,
+    "alert": true,
+    "z": 1
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

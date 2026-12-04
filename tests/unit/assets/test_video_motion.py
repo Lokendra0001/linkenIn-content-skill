@@ -32,3 +32,13 @@ def test_music_moods_and_video_plan_rules():
                     "composition": "compositions/asset-01", "size": "1000x1000", "music": {"mood": "x", "bpm": 90}}}
     errs = video_plan_errors(a, {"video": {"scenes": []}}, None, cfg)
     assert any("size" in e for e in errs) and any("mood" in e for e in errs)
+
+
+def test_ambient_score_for_editorial_chapters(tmp_path):
+    import shutil
+    assert "ambient" in load_asset_config()["video"]["music_moods"]
+    left, right = video.ambient_expressions()
+    assert left != right and "random" not in left               # no drums, no noise in the tonal part
+    if shutil.which("ffmpeg"):
+        out = video.music_bed(tmp_path / "a.wav", 12, mood="ambient", bpm=70)
+        assert out.stat().st_size > 12 * 44100 * 4 * 0.9

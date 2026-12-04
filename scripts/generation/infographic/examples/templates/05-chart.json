@@ -1,0 +1,30 @@
+{
+  "look": "soft3d",
+  "theme": {"bg": "#f4fbf7", "ink": "#0c2e22", "muted": "#48635a", "accent": "#12a36d", "accent_ink": "#ffffff", "soft": "#d5f1e4", "line": "#c5e4d6"},
+  "fonts": {"heading": "DM Serif Display", "heading_weight": 400, "body": "DM Sans"},
+  "tag": "Web performance",
+  "headline": "Core Web Vitals: *the three numbers*",
+  "headline_size": 62,
+  "subhead": "Google's thresholds for loading, responsiveness and visual stability",
+  "hero": {"height": 250, "cluster": [
+    {"icon": "icons8:speedometer", "left": 12, "top": 0, "width": 52, "z": 2},
+    {"icon": "icons8:cursor", "left": 62, "top": 40, "width": 26, "z": 3},
+    {"icon": "icons8:picture", "left": 0, "top": 52, "width": 30, "rotate": -6, "z": 3}]},
+  "sections": [
+    {"title": "What counts as good", "layout": "ranges", "icon_size": 70, "note": "Measured at the 75th percentile of page loads",
+     "items": [
+       {"icon": "icons8:picture", "title": "LCP: Largest Contentful Paint", "text": "How fast the main content shows up",
+        "segments": [{"label": "Good", "value": "≤ 2.5 s", "tone": "ok"}, {"label": "Needs work", "value": "≤ 4.0 s", "tone": "warn"}, {"label": "Poor", "value": "> 4.0 s", "tone": "bad"}]},
+       {"icon": "icons8:cursor", "title": "INP: Interaction to Next Paint", "text": "How fast the page reacts to a tap or click",
+        "segments": [{"label": "Good", "value": "≤ 200 ms", "tone": "ok"}, {"label": "Needs work", "value": "≤ 500 ms", "tone": "warn"}, {"label": "Poor", "value": "> 500 ms", "tone": "bad"}]},
+       {"icon": "icons8:dashboard", "title": "CLS: Cumulative Layout Shift", "text": "How much the layout jumps while loading",
+        "segments": [{"label": "Good", "value": "≤ 0.1", "tone": "ok"}, {"label": "Needs work", "value": "≤ 0.25", "tone": "warn"}, {"label": "Poor", "value": "> 0.25", "tone": "bad"}]}]},
+    {"title": "First fixes", "layout": "cards", "style": "panel", "numbered": false, "columns": 3, "icon_size": 60,
+     "items": [
+       {"icon": "icons8:picture", "title": "LCP", "text": "Shrink the hero image and speed up the server"},
+       {"icon": "icons8:source-code", "title": "INP", "text": "Break long JavaScript tasks into small ones"},
+       {"icon": "icons8:web-design", "title": "CLS", "text": "Give images and ads a fixed size"}]},
+    {"layout": "strip", "label": "Note:", "text": "INP replaced First Input Delay as a Core Web Vital in March 2024."}
+  ],
+  "source": "Source: web.dev (Google)   ·   Icons by Icons8"
+}

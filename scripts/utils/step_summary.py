@@ -18,10 +18,10 @@ if __package__ in (None, ""):
 from scripts.utils.run_paths import (DEFAULT_RUNS_DIR, STEP_DATA_DIR, SUMMARY_FILE, resolve_run,  # noqa: E402
                                      step_data_dir, step_root)
 
-TITLES = {"02": "Research", "03": "Verification", "04": "Topic Selection", "05": "Content Strategy",
+TITLES = {"01": "Creator Profiling", "02": "Research", "03": "Verification", "04": "Topic Selection", "05": "Content Strategy",
           "06": "Format Selection", "07": "Content Writing", "08": "Asset Generation", "09": "Quality Assurance",
           "10": "Final Export"}
-REPORTS = {"02": "research_report.json", "03": "verification_report.json", "04": "selection_report.json",
+REPORTS = {"01": "creator_context.json", "02": "research_report.json", "03": "verification_report.json", "04": "selection_report.json",
            "05": "strategy_report.json", "06": "format_selection_report.json",
            "07": "writing_report.json", "08": "generation_report.json",
            "09": "qa_report.json", "10": "export_report.json"}
@@ -51,6 +51,18 @@ def _counts(lines: list[str], counts: dict) -> None:
 
 
 # --------------------------------------------------------------------------- per-step key results
+def _step01(data: Path, r: dict, lines: list[str]) -> None:
+    c = r.get("creator") or {}
+    lines += ["## Key results", "", f"- Niche: {c.get('primary_niche')}",
+              f"- Audience: {', '.join(map(str, c.get('target_audience') or []))}",
+              f"- Verified expertise (may be claimed): {', '.join(map(str, c.get('verified_expertise') or []))}",
+              f"- Interests (research only, never claimed): {', '.join(map(str, c.get('research_interests') or []))}",
+              f"- Config fingerprint: `{r.get('config_fingerprint')}`", "", "**Categories**", ""]
+    _table(lines, ["Category", "Weight"], [[k.get("name") or k.get("id"), k.get("weight")]
+                                          for k in c.get("content_categories") or []])
+    lines.append("")
+
+
 def _step02(data: Path, r: dict, lines: list[str]) -> None:
     lines += ["## Key results", ""]
     _counts(lines, r.get("counts"))
@@ -339,7 +351,7 @@ def _step10(data: Path, r: dict, lines: list[str]) -> None:
     lines += ["Nothing is scheduled or published here: n8n reads the Publishing Queue and does both.", ""]
 
 
-RENDERERS = {"02": _step02, "03": _step03, "04": _step04, "05": _step05, "06": _step06, "07": _step07, "08": _step08, "09": _step09,
+RENDERERS = {"01": _step01, "02": _step02, "03": _step03, "04": _step04, "05": _step05, "06": _step06, "07": _step07, "08": _step08, "09": _step09,
              "10": _step10}
 
 

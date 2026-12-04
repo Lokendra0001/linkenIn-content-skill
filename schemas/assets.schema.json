@@ -539,6 +539,10 @@
                               "null"
                             ],
                             "description": "infographic candidates: the visual direction this candidate explores (each different)"
+                          },
+                          "code_spec": {
+                            "type": "object",
+                            "description": "the whiteboard look, or the soft 3D backup when Codex is not available: the layout spec the code renderer draws (scripts/generation/infographic/examples/README.md); the prompt still states the content"
                           }
                         }
                       },

@@ -1,0 +1,26 @@
+{
+  "look": "soft3d",
+  "header_style": "panel",
+  "theme": {"bg": "#f5f9ff", "ink": "#0b1f4b", "muted": "#4a5878", "accent": "#1f6bff", "accent_ink": "#ffffff", "soft": "#dfeaff", "line": "#cfdcf5"},
+  "fonts": {"heading": "Outfit", "heading_weight": 700, "body": "Inter"},
+  "tag": "Team workflow",
+  "headline": "From branch to production in *6 steps*",
+  "headline_size": 56,
+  "subhead": "How a pull request ships",
+  "hero": {"height": 230, "cluster": [
+    {"icon": "icons8:source-code", "left": 6, "top": 10, "width": 40, "z": 2},
+    {"icon": "icons8:test-passed", "left": 38, "top": 30, "width": 30, "z": 3},
+    {"icon": "icons8:rocket", "left": 62, "top": 0, "width": 38, "rotate": 6, "z": 3}]},
+  "sections": [
+    {"layout": "path", "icon_size": 70,
+     "items": [
+       {"icon": "icons8:code", "title": "Branch", "text": "Start a branch from main for one change"},
+       {"icon": "icons8:document", "title": "Commit", "text": "Small commits with clear messages"},
+       {"icon": "icons8:upload", "title": "Open the pull request", "text": "Say what changed and why"},
+       {"icon": "icons8:test-passed", "title": "Checks run", "text": "CI runs the tests and linters"},
+       {"icon": "icons8:search", "title": "Review", "text": "A teammate reads it and approves"},
+       {"icon": "icons8:rocket", "title": "Merge and deploy", "text": "Merge to main and ship to production"}]},
+    {"layout": "strip", "label": "Tip:", "text": "the smaller the pull request, the faster and better the review."}
+  ],
+  "source": "Icons by Icons8"
+}

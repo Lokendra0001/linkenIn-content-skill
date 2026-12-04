@@ -1,0 +1,33 @@
+{
+  "look": "soft3d",
+  "theme": {"bg": "#fff6fa", "ink": "#2b1038", "muted": "#5f4a69", "accent": "#e0348b", "accent_ink": "#ffffff", "soft": "#ffdcec", "line": "#f3cfe0"},
+  "fonts": {"heading": "Plus Jakarta Sans", "heading_weight": 800, "body": "Plus Jakarta Sans"},
+  "tag": "Cheat sheet",
+  "headline": "9 HTTP status codes *worth knowing*",
+  "headline_size": 58,
+  "subhead": "What the server is telling you, in one line each",
+  "hero": {"height": 250, "cluster": [
+    {"icon": "icons8:server", "left": 14, "top": 2, "width": 44, "z": 2},
+    {"icon": "icons8:ok", "left": 52, "top": 4, "width": 26, "z": 3},
+    {"icon": "icons8:error", "left": 62, "top": 46, "width": 30, "z": 3},
+    {"icon": "icons8:search", "left": 0, "top": 50, "width": 28, "z": 3}]},
+  "sections": [
+    {"title": "It worked, or it moved", "layout": "cards", "style": "panel", "numbered": false, "columns": 3, "icon_size": 62,
+     "items": [
+       {"icon": "icons8:ok", "value": "200", "title": "OK", "text": "The request succeeded"},
+       {"icon": "icons8:add", "value": "201", "title": "Created", "text": "A new resource was made"},
+       {"icon": "icons8:forward", "value": "301", "title": "Moved Permanently", "text": "Use the new URL from now on"}]},
+    {"title": "You did something wrong", "layout": "cards", "style": "panel", "numbered": false, "columns": 3, "icon_size": 62,
+     "items": [
+       {"icon": "icons8:password", "value": "401", "title": "Unauthorized", "text": "Log in first"},
+       {"icon": "icons8:no-entry", "value": "403", "title": "Forbidden", "text": "Logged in, but not allowed"},
+       {"icon": "icons8:search", "value": "404", "title": "Not Found", "text": "Nothing lives at this URL"}]},
+    {"title": "Slow down, or the server broke", "layout": "cards", "style": "panel", "numbered": false, "columns": 3, "icon_size": 62,
+     "items": [
+       {"icon": "icons8:hourglass", "value": "429", "title": "Too Many Requests", "text": "You hit a rate limit"},
+       {"icon": "icons8:bug", "value": "500", "title": "Internal Server Error", "text": "The server failed"},
+       {"icon": "icons8:clock", "value": "503", "title": "Service Unavailable", "text": "Down or overloaded, try later"}]},
+    {"layout": "strip", "label": "Rule of thumb:", "text": "2xx worked, 3xx go elsewhere, 4xx your side, 5xx their side."}
+  ],
+  "source": "Source: IETF RFC 9110 and RFC 6585   ·   Icons by Icons8"
+}

@@ -78,7 +78,7 @@ Never approve a post because the earlier steps succeeded. Never rely on a prompt
   - Wrong for its purpose (an infographic whose structure teaches nothing and should have been text, an image that
     fakes a product UI or a real event) is an issue; when the format itself was wrong, use `wrong_format`.
 - **Visuals:**
-  - a professional, designer-made look (infographics: clean vector information design with light depth);
+  - a professional, designer-made look (infographics: the look chosen for the post: soft 3D or whiteboard for Codex, or one of the code-drawn looks (whiteboard, pastel, magazine, soft3d, editorial), standards section 8);
   - visuals that carry the story (diagrams, charts, icons; in a video, pictures too);
   - concise text, not a document;
   - clear hierarchy and composition;
@@ -113,8 +113,8 @@ Never approve a post because the earlier steps succeeded. Never rely on a prompt
     suitably, phone-readable, nothing clipped or distorted, not a repeat of recent posts). Unsuitable type is
     `off_style`: revise the plan and `regenerate`.
   - Is the rest of the style on the bar: colour as an accent on a
-    neutral ground, few borders with whitespace between sections, a neubrutalist finish on a few key elements
-    only? Otherwise `off_style`.
+    neutral ground, few borders with whitespace between sections, no neubrutalist outlines or hard offset
+    shadows? Otherwise `off_style`.
   - Does the look (typography, palette, illustration flavour,
     layout) differ from the previous two infographics? A repeat is a `generic_ai_look` issue to regenerate.
   - Is it detailed enough to save: at least three content sections, the specifics from the claims, labelled

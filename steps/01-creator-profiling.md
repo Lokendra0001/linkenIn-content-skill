@@ -4,11 +4,9 @@ Understand the creator's identity, expertise, audience, interests and preference
 
 **Execution scope:** Run level — executes once per run.
 
-> **Implementation status:** the configuration loading and normalization this step needs is
-> implemented in `scripts/research/config_loader.py` and is already used by Step 02. A dedicated
-> Step 01 script that writes `step-01/creator_context.json` is **not implemented yet**. Until it
-> is, carry out this step as a review: Claude reads and checks the configuration, and Step 02
-> loads the same configuration directly.
+**Script:** `scripts/profiling/execute_step01.py` loads the configuration through
+`scripts/research/config_loader.py` (the same loader Step 02 uses), runs every validation rule below and writes
+`step-01/data/creator_context.json`.
 
 ## Objective
 
@@ -38,18 +36,18 @@ None (first step).
 
 ## Execution Instructions
 
-1. Create the run (or use the one you were given). Then print the normalized context:
+1. Create the run (or use the one you were given) and check the configuration:
    ```bash
-   .venv/bin/python scripts/research/execute_step02.py context --new-run    # or --run-id <id>
+   .venv/bin/python scripts/profiling/execute_step01.py --new-run      # or --run-id <id>
    ```
-   This creates `runs/<run-id>/` and prints the run ID, the current UTC and local time, and the
-   normalized creator and research context. That includes the `config_fingerprint`, which
-   identifies exactly which configuration this run uses.
+   It prints the run ID, the outcome and the `config_fingerprint` (which identifies exactly which configuration
+   this run uses), and writes `creator_context.json` and `step-01/summary.md`. Outcome `blocked` (exit 2) lists
+   each file and field to fix. For the full normalized research context, run
+   `.venv/bin/python scripts/research/execute_step02.py context --run-id <id>`.
 2. Read `config/creator-profile.yaml` and `config/content-preferences.yaml` in full.
-3. Run the checks under Validation Rules. Stop and report any failure. Do not continue with
+3. The script runs the checks under Validation Rules. Stop and report any failure. Do not continue with
    guessed values.
-4. Summarize the profile for the run, in the conversation now and in `creator_context.json` once
-   the Step 01 script exists:
+4. Summarize the profile for the user (it is also in `step-01/summary.md`):
    - the niche and target audience;
    - the content categories with their weights;
    - which topics count as verified expertise and which as interests only;
@@ -82,19 +80,20 @@ preferences* in `SKILL.md`.
 
 | Script | Role |
 |---|---|
+| `scripts/profiling/execute_step01.py` | Creates or opens the run, runs the validation rules, writes `creator_context.json` |
 | `scripts/research/config_loader.py` | Loads and normalizes the four config files; computes `config_fingerprint`; validates categories and provider names |
 | `scripts/research/execute_step02.py context` | Creates or opens the run and prints the normalized context |
 | `scripts/utils/run_paths.py` | Run directory creation, lookup and `run_status.json` updates |
 
 ## Output Requirements
 
-Planned output file: `runs/<run-id>/step-01/data/creator_context.json`, with `step-01/summary.md` at the root. It is not yet produced; see
-Implementation status above.
+`runs/<run-id>/step-01/data/creator_context.json` (the checked identity, niche, audience, expertise, interests,
+categories, content mix, voice, restrictions, authenticity limits, `config_fingerprint` and the check results),
+with `step-01/summary.md` at the root.
 
 ## Output Schema
 
-[`schemas/creator-profile.schema.json`](../schemas/creator-profile.schema.json). This is still a
-scaffold. It will be defined when the Step 01 script is implemented.
+[`schemas/creator-profile.schema.json`](../schemas/creator-profile.schema.json).
 
 ## Validation Rules
 
@@ -102,7 +101,7 @@ scaffold. It will be defined when the Step 01 script is implemented.
 - `content_categories` and `content_mix` exist, each entry with a unique `id`, and each list's weights
   total 100. `config_loader` enforces this (`preference_errors`).
 - `research_interests`, `target_audience` and `primary_niche` are non-empty. `config_loader` enforces this.
-- `verified_expertise` is non-empty. Claude checks this.
+- `verified_expertise` is non-empty. `execute_step01.py` checks this and the rules below.
 - `authenticity.present_interests_as_expertise` is `false`. `never_fabricate` is present.
 - `publishing-capacity.yaml` names a valid IANA timezone.
 

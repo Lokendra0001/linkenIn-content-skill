@@ -54,7 +54,9 @@ Ask the user only for what `check` reports missing. Never ask again for a settin
    - **No transformation:** files are uploaded exactly as approved.
    - **Delivery check:** every secure URL is downloaded anonymously, as n8n would, and its SHA-256 must equal the approved file's. On the Free plan, PDF delivery can need Settings → Security → "Allow delivery of PDF and ZIP files".
    - **Not uploaded:** approved alternatives (`variant_of`), drafts and older revisions.
-4. **Sheets**, using only the existing tabs:
+4. **Store**: the operational tables below live in the local store (`.persistence/`, one JSON file per table;
+   `PERSISTENCE_PROVIDER=google_sheets` would keep them as worksheets instead). People and n8n only see the
+   Google Sheets **Content** tab, which is synced from them before and after the export:
    - **Publishing Queue:**
      - The row is written as `draft` and read back.
      - The Topic Backlog is updated and read back.
@@ -67,7 +69,7 @@ Ask the user only for what `check` reports missing. Never ask again for a settin
      - If the topic has no row (Step 04 ran without Sheets), one is created from Steps 03 and 04.
    - **Execution Logs:** the run's row gets `export_status`, `exported_posts`, `uploaded_media_count`, `export_completed_at` and `export_errors`.
 
-### Publishing Queue columns
+### Publishing Queue columns (local store)
 
 Existing columns are reused, and missing ones are appended to the right of the existing header. Columns are matched by name, so columns added by n8n or people are kept.
 

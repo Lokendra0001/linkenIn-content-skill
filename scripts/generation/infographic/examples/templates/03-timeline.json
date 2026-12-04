@@ -1,0 +1,23 @@
+{
+  "theme": {"bg": "#fbf8f1", "ink": "#16201b", "muted": "#566059", "accent": "#0f7a5a", "accent_ink": "#ffffff", "soft": "#e2f0ea", "line": "#d7d2c4"},
+  "fonts": {"heading": "Playfair Display", "heading_weight": 600, "heading_italic": true, "body": "Inter"},
+  "tag": "Web history",
+  "headline": "Five versions of *HTTP*",
+  "headline_size": 72,
+  "subhead": "How the protocol behind every web page changed in three decades",
+  "hero": {"height": 250, "cluster": [
+    {"icon": "icons8:globe", "left": 8, "top": 4, "width": 50, "z": 2},
+    {"icon": "icons8:link", "left": 52, "top": 46, "width": 30, "z": 3},
+    {"icon": "icons8:rocket", "left": 62, "top": 0, "width": 34, "rotate": 8, "z": 3}]},
+  "sections": [
+    {"layout": "timeline", "icon_size": 66,
+     "items": [
+       {"date": "1991", "icon": "icons8:document", "title": "HTTP/0.9", "text": "A one-line protocol: GET a page, nothing else"},
+       {"date": "1996", "icon": "icons8:code", "title": "HTTP/1.0", "text": "Headers, status codes and content types arrive"},
+       {"date": "1997", "icon": "icons8:link", "title": "HTTP/1.1", "text": "Connections stay open; the Host header allows many sites per server"},
+       {"date": "2015", "icon": "icons8:speedometer", "title": "HTTP/2", "text": "Binary framing, many requests on one connection, compressed headers"},
+       {"date": "2022", "icon": "icons8:rocket", "title": "HTTP/3", "text": "Runs on QUIC over UDP: faster setup, no head-of-line blocking"}]},
+    {"layout": "strip", "label": "Why it matters:", "text": "each version cut waiting time without changing what a request means."}
+  ],
+  "source": "Sources: IETF RFCs 1945, 2068, 7540, 9114   ·   Icons by Icons8"
+}

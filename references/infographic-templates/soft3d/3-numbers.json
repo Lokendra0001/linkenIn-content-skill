@@ -1,0 +1,144 @@
+{
+ "look": "soft3d",
+ "markers": [
+  "#15803d",
+  "#ca8a04",
+  "#b91c1c"
+ ],
+ "theme": {
+  "accent": "#15803d",
+  "soft": "#dcfce7",
+  "bg": "#fbfdfb",
+  "line": "#e7e2da"
+ },
+ "headline": "Is your site *fast enough?*",
+ "subhead": "Google's Core Web Vitals thresholds",
+ "doodles": [],
+ "sections": [
+  {
+   "title": "Three numbers to watch",
+   "layout": "ranges",
+   "icon_size": 84,
+   "note": "Measured at the 75th percentile of page loads",
+   "items": [
+    {
+     "icon": "draw:file",
+     "title": "LCP: main content shows",
+     "segments": [
+      {
+       "label": "Good",
+       "value": "≤ 2.5 s",
+       "tone": "ok"
+      },
+      {
+       "label": "Needs work",
+       "value": "≤ 4.0 s",
+       "tone": "warn"
+      },
+      {
+       "label": "Poor",
+       "value": "> 4.0 s",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "icon": "draw:clock",
+     "title": "INP: page reacts to a tap",
+     "segments": [
+      {
+       "label": "Good",
+       "value": "≤ 200 ms",
+       "tone": "ok"
+      },
+      {
+       "label": "Needs work",
+       "value": "≤ 500 ms",
+       "tone": "warn"
+      },
+      {
+       "label": "Poor",
+       "value": "> 500 ms",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "icon": "draw:warning",
+     "title": "CLS: layout stays still",
+     "segments": [
+      {
+       "label": "Good",
+       "value": "≤ 0.1",
+       "tone": "ok"
+      },
+      {
+       "label": "Needs work",
+       "value": "≤ 0.25",
+       "tone": "warn"
+      },
+      {
+       "label": "Poor",
+       "value": "> 0.25",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "layout": "chips",
+   "label": "Check with:",
+   "items": [
+    {
+     "title": "PageSpeed Insights"
+    },
+    {
+     "title": "Search Console"
+    },
+    {
+     "title": "Chrome DevTools"
+    }
+   ]
+  }
+ ],
+ "source": "Source: web.dev/vitals",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:chart",
+    "bg": "#15803d",
+    "left": 26,
+    "top": 2,
+    "width": 48,
+    "rotate": 0,
+    "alert": false,
+    "z": 3
+   },
+   {
+    "icon": "draw:clock",
+    "bg": "#ca8a04",
+    "left": 2,
+    "top": 46,
+    "width": 34,
+    "rotate": -8,
+    "alert": false,
+    "z": 2
+   },
+   {
+    "icon": "draw:warning",
+    "bg": "#b91c1c",
+    "left": 66,
+    "top": 46,
+    "width": 32,
+    "rotate": 8,
+    "alert": true,
+    "z": 1
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

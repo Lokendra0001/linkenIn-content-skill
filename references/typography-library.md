@@ -13,7 +13,7 @@ Choose from the story, not from habit:
 | Signal | Pulls towards |
 |---|---|
 | Topic and information type (news, research, how-to, comparison, launch, concept) | The font category (section 2) |
-| Layout archetype (standards section 8) | Whiteboard sketch → handwritten; chart-led and research → serif or editorial; system diagram → technical or modern sans |
+| Layout archetype (standards section 8) | Whiteboard look → handwritten (Caveat + Patrick Hand); chart-led and research → serif or editorial; system diagram → technical or modern sans |
 | Storytelling approach (analysis, warning, walkthrough, opinion) | Editorial italic for insight, modern sans for explanation, handwritten for teaching |
 | Audience (developers, founders, executives, general professionals) | Technical labels for developers, editorial or serif for executives |
 | Emotional tone (calm, urgent, optimistic, serious) | Weight and contrast: lighter and airier for calm, firmer for urgent |
@@ -129,7 +129,7 @@ On the actual image:
 - Does the type match the plan's direction, and do the faces complement each other?
 - Is the headline attractive and readable; are weights balanced rather than uniformly heavy?
 - Is every word readable on a phone, with comfortable letter spacing and line height?
-- Are italic, script and handwritten faces used where they suit, never for dense or technical text?
+- Are italic, script and handwritten faces used where they suit, never for dense or technical text? (The whiteboard look sets all its short lines in handwriting; that is intended.)
 - Is any text overlapping, clipped, distorted or misspelled?
 - Does decorative type get in the way of the information?
 - Does it repeat the previous two infographics' typography without a reason?

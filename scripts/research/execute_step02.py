@@ -116,7 +116,6 @@ def collect_warnings(plan: dict, summaries: list[dict], ctx: dict, http_stats: d
 
 async def collect(run_dir: Path, plan: dict, ctx: dict, *, web_input: Path | None = None, rerun: bool = False,
                   transport=None, resolver=None, sleep=asyncio.sleep, feed_cache: Path | None = None) -> dict:
-    run_id = run_dir.name
     step_dir = prepare_step_dir(run_dir, rerun)
     with run_log(run_dir):
         return await _collect(run_dir, step_dir, plan, ctx, web_input=web_input, transport=transport,

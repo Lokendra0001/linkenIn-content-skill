@@ -33,6 +33,9 @@ class VideoError(Exception):
 
 
 # --------------------------------------------------------------------------- composition
+KIT = Path(__file__).resolve().parent / "motion_kit"
+
+
 def composition_files(comp: Path) -> list[Path]:
     return [comp / "index.html"] + sorted((comp / "compositions").glob("*.html"))
 
@@ -86,6 +89,9 @@ def stage_media(comp: Path, *, images: dict[str, Path], logos: dict[str, Path], 
         for name, src in files.items():
             shutil.copyfile(src, a / sub / f"{name}{src.suffix}")
     refs = referenced_assets(comp)
+    if any(r.startswith("kit/") for r in refs):      # the motion kit (steps/08 4a), always the current version
+        shutil.rmtree(a / "kit", ignore_errors=True)
+        shutil.copytree(KIT, a / "kit", ignore=shutil.ignore_patterns("reference", "README.md", "__pycache__"))
     sfx = sorted(r for r in refs if r.startswith("sfx/"))
     if sfx:
         (a / "sfx").mkdir(parents=True, exist_ok=True)
@@ -156,8 +162,12 @@ MOODS = {  # chord roots in semitones from A3 (220 Hz) and the chord quality
     "confident": [(9, "min"), (5, "maj"), (0, "maj"), (7, "maj")],
     "calm": [(0, "maj7"), (5, "maj7"), (9, "min7"), (7, "sus")],
     "tense": [(9, "min"), (8, "maj"), (5, "maj"), (4, "maj")],
+    "lofi": [(5, "min7"), (10, "dom7"), (3, "maj7"), (0, "min7")],  # ii-V-I-vi in C, warm keys
+    "ambient": [(0, "maj7"), (9, "min7"), (5, "maj7"), (7, "sus")],  # editorial-chapters: slow warm pads
 }
-CHORDS = {"maj": (0, 4, 7), "min": (0, 3, 7), "maj7": (0, 4, 7, 11), "min7": (0, 3, 7, 10), "sus": (0, 5, 7)}
+AMBIENT_CHORD_SECONDS = 8.0      # one pad chord every 8 s, whatever the bpm
+AMBIENT_NOTE_SECONDS = 3.5       # one soft felt-piano note every 3.5 s
+CHORDS = {"maj": (0, 4, 7), "min": (0, 3, 7), "maj7": (0, 4, 7, 11), "min7": (0, 3, 7, 10), "sus": (0, 5, 7), "dom7": (0, 4, 7, 10)}
 
 
 def _hz(semi: int) -> float:
@@ -193,18 +203,57 @@ def music_expressions(mood: str, bpm: int) -> tuple[str, str]:
     return left, right
 
 
+def ambient_expressions() -> tuple[str, str]:
+    """aevalsrc expressions (left, right) for the editorial-chapters score: slow pad chords with long attack and
+    release, and a sparse soft piano note every few seconds, alternating channels. No drums."""
+    prog, cs, ns = MOODS["ambient"], AMBIENT_CHORD_SECONDS, AMBIENT_NOTE_SECONDS
+    chord = f"mod(floor(t/{cs}),{len(prog)})"
+    pos = f"mod(t,{cs})"
+    swell = f"(min(1,{pos}/2.5)*min(1,({cs}-{pos})/2.5))"           # long attack and release on every chord
+    pad = "+".join(
+        f"eq({chord},{k})*(" + "+".join(
+            f"sin(2*PI*{_hz(root + iv - 12)}*t)+0.25*sin(4*PI*{_hz(root + iv - 12)}*t)" for iv in CHORDS[q]) + ")"
+        for k, (root, q) in enumerate(prog))
+    np_, idx = f"mod(t,{ns})", f"floor(t/{ns})"
+    note = "+".join(
+        f"eq({chord},{k})*(" + "+".join(
+            f"eq(mod({idx},{len(CHORDS[q])}),{j})*(sin(2*PI*{_hz(root + iv + 12)}*{np_})"
+            f"+0.3*sin(4*PI*{_hz(root + iv + 12)}*{np_}))" for j, iv in enumerate(CHORDS[q])) + ")"
+        for k, (root, q) in enumerate(prog))
+    felt = f"(1-exp(-{np_}/0.012))*exp(-{np_}/1.1)"                # soft hammer, slow decay
+    base = f"0.05*({pad})*{swell}"
+    left = f"{base}+0.09*eq(mod({idx},2),0)*({note})*{felt}"
+    right = f"{base}+0.09*eq(mod({idx},2),1)*({note})*{felt}"
+    return left, right
+
+
+CRACKLE = "gt(random(1),0.9993)*(random(2)*2-1)*0.6"  # sparse vinyl ticks for the lofi bed
+
+
 def music_bed(out: Path, duration: float, *, mood: str = "confident", bpm: int = 100, ffmpeg: str = "ffmpeg",
               sample_rate: int = 44100) -> Path:
     """A royalty-free instrumental bed synthesized locally by ffmpeg: pad, kick, off-beat hats and a plucked
     arpeggio over a four-chord loop, faded in and out and limited. Deterministic for the same arguments."""
     if not 60 <= int(bpm) <= 150:
         raise VideoError(f"music bpm {bpm} outside 60-150")
-    left, right = music_expressions(mood, int(bpm))
+    left, right = ambient_expressions() if mood == "ambient" else music_expressions(mood, int(bpm))
     beat, d = 60.0 / int(bpm), round(float(duration), 3)
+    if mood == "ambient":                 # pads + felt piano, reverb, faint air hiss; quiet (about -20 dB)
+        graph = (f"aevalsrc='{left}|{right}':s={sample_rate}:d={d},lowpass=f=4200,"
+                 f"aecho=0.8:0.7:120|260|430:0.35|0.25|0.15[m];"
+                 f"anoisesrc=d={d}:c=pink:a=0.004:r={sample_rate},highpass=f=2500,lowpass=f=9000,"
+                 f"aformat=channel_layouts=stereo[n];"
+                 f"[m][n]amix=inputs=2:normalize=0,afade=t=in:d=2.5,afade=t=out:st={max(0.0, d - 2.5)}:d=2.5,"
+                 f"volume=1.4,alimiter=limit=0.6,aformat=sample_fmts=s16:channel_layouts=stereo[out]")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        _ff(ffmpeg, ["-filter_complex", graph, "-map", "[out]", str(out)], "synthesizing the ambient score")
+        return out
     hats = f"(random(0)*2-1)*exp(-mod(t+{beat / 2:.5f},{beat:.5f})/0.022)"
     graph = (f"aevalsrc='{left}|{right}':s={sample_rate}:d={d}[m];"
              f"aevalsrc='{hats}|{hats}':s={sample_rate}:d={d},highpass=f=7000,volume=0.35[h];"
-             f"[m][h]amix=inputs=2:normalize=0,lowpass=f=9000,"
+             + (f"aevalsrc='{CRACKLE}|{CRACKLE}':s={sample_rate}:d={d},highpass=f=1500,volume=0.5[c];"
+                f"[m][h][c]amix=inputs=3:normalize=0,tremolo=f=5:d=0.12,lowpass=f=3500,"
+                if mood == "lofi" else f"[m][h]amix=inputs=2:normalize=0,lowpass=f=9000,") +
              f"afade=t=in:d=1.5,afade=t=out:st={max(0.0, d - 2.0)}:d=2,alimiter=limit=0.7,"
              f"aformat=sample_fmts=s16:channel_layouts=stereo[out]")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -234,5 +283,29 @@ def frame_at(video: Path, t: float, out: Path, *, ffmpeg: str = "ffmpeg") -> Pat
     return out
 
 
-__all__ = ["HyperFrames", "VideoError", "composition_problems", "stage_media", "music_bed", "contact_sheet",
+def still_stretches(video: Path, until: float, *, ffmpeg: str = "ffmpeg", fps: int = 4, threshold: float = 0.35,
+                    min_seconds: float = 2.5) -> tuple[list[tuple[float, float]], list[float]]:
+    """Where the picture stands still: stretches of at least `min_seconds` before `until` in which consecutive
+    frames (sampled at `fps`, small and grey) differ by less than `threshold` on average (0-255). The caption band
+    (bottom 25%) and the progress bar (top 3%) are left out, so captions alone never count as motion.
+    Returns the stretches and the per-step differences."""
+    w, h = 108, 135
+    cmd = [ffmpeg, "-loglevel", "error", "-t", f"{until:.2f}", "-i", str(video), "-vf",
+           f"fps={fps},scale={w}:{h},format=gray", "-f", "rawvideo", "-"]
+    raw = subprocess.run(cmd, capture_output=True, check=True, timeout=300).stdout
+    size, top, bottom = w * h, int(h * 0.03) * w, int(h * 0.75) * w
+    frames = [raw[i:i + size][top:bottom] for i in range(0, len(raw) - size + 1, size)]
+    diffs = [sum(abs(a - b) for a, b in zip(f1, f2)) / len(f1) for f1, f2 in zip(frames, frames[1:])]
+    out, run = [], 0
+    for i, d in enumerate(diffs + [threshold + 1]):
+        if d < threshold:
+            run += 1
+            continue
+        if run / fps >= min_seconds:
+            out.append((round((i - run) / fps, 2), round(i / fps, 2)))
+        run = 0
+    return out, diffs
+
+
+__all__ = ["HyperFrames", "still_stretches", "VideoError", "composition_problems", "stage_media", "music_bed", "contact_sheet",
            "frame_at", "MOODS"]

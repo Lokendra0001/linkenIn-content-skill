@@ -1,0 +1,102 @@
+{
+ "look": "editorial",
+ "markers": [
+  "#7c3aed",
+  "#ea580c",
+  "#0d9488",
+  "#e11d48",
+  "#4f46e5",
+  "#0891b2"
+ ],
+ "theme": {
+  "accent": "#7c3aed",
+  "soft": "#ede9fe",
+  "bg": "#fcfbff",
+  "line": "#e7e2da"
+ },
+ "headline": "From branch to *production*",
+ "subhead": "The six steps of a pull request",
+ "doodles": [],
+ "sections": [
+  {
+   "layout": "path",
+   "icon_size": 84,
+   "items": [
+    {
+     "icon": "draw:code",
+     "title": "Branch",
+     "text": "One branch per change"
+    },
+    {
+     "icon": "draw:file",
+     "title": "Commit",
+     "text": "Small, clear commits"
+    },
+    {
+     "icon": "draw:mail",
+     "title": "Open the PR",
+     "text": "Say what and why"
+    },
+    {
+     "icon": "draw:gear",
+     "title": "Checks run",
+     "text": "Tests and linters"
+    },
+    {
+     "icon": "draw:user-check",
+     "title": "Review",
+     "text": "A teammate approves"
+    },
+    {
+     "icon": "draw:rocket",
+     "title": "Merge and ship",
+     "text": "Deploy to production"
+    }
+   ]
+  },
+  {
+   "layout": "strip",
+   "label": "Rule of thumb",
+   "text": "Small pull requests get reviewed faster"
+  }
+ ],
+ "source": "General Git workflow",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:code",
+    "bg": "#7c3aed",
+    "left": 4,
+    "top": 30,
+    "width": 38,
+    "rotate": -6,
+    "alert": false,
+    "z": 3
+   },
+   {
+    "icon": "draw:gear",
+    "bg": "#ea580c",
+    "left": 56,
+    "top": 2,
+    "width": 34,
+    "rotate": 8,
+    "alert": false,
+    "z": 2
+   },
+   {
+    "icon": "draw:rocket",
+    "bg": "#0d9488",
+    "left": 58,
+    "top": 48,
+    "width": 36,
+    "rotate": 6,
+    "alert": false,
+    "z": 1
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

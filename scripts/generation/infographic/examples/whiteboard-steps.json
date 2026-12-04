@@ -1,0 +1,27 @@
+{
+  "look": "whiteboard",
+  "headline": "OpenAI's Evals API is gone. *Rebuild small first.*",
+  "headline_size": 80,
+  "subhead": "The Evals API and dashboard shut down on November 30, 2026, per OpenAI",
+  "sections": [
+    {"title": "Move to Promptfoo in 4 steps, per OpenAI", "layout": "flow", "columns": 2, "icon_size": 96,
+     "items": [
+       {"icon": "iconify:lucide:folder-open", "title": "Recover", "text": "Old datasets, prompts, graders and results from your repo or CI files"},
+       {"icon": "iconify:lucide:sliders-horizontal", "title": "Configure", "text": "Same prompt, model and settings as the original run"},
+       {"icon": "iconify:lucide:workflow", "title": "Translate", "text": "Cases into tests, grading rules into assertions"},
+       {"icon": "iconify:lucide:clipboard-check", "title": "Check", "text": "A few hand-scored cases first, then the full set and CI"}]},
+    {"layout": "columns", "ratio": 1.35, "rule": true,
+     "left": [
+       {"title": "Where each piece goes, per OpenAI", "layout": "map",
+        "items": [{"from": "Prompt", "to": "prompts"}, {"from": "Model or app", "to": "providers"},
+                  {"from": "Test case", "to": "tests + vars"}, {"from": "Grader", "to": "assert"}]},
+       {"layout": "strip", "label": "Nothing saved?", "text": "OpenAI says: write sample inputs and the result you expect for each"}],
+     "right": [
+       {"title": "Know before you choose", "layout": "notes", "columns": 1,
+        "items": [
+          {"title": "60+ providers", "text": "OpenAI, Anthropic, Google and more, says Promptfoo"},
+          {"title": "Tied to OpenAI", "text": "Promptfoo said in March 2026 it agreed to be acquired by OpenAI and stays open source"},
+          {"title": "Fine-tuning differs", "text": "OpenAI lists a separate timeline"}]}]}
+  ],
+  "source": "Sources: OpenAI, Promptfoo"
+}

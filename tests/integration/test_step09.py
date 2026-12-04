@@ -6,7 +6,6 @@ and corrupted media are caught."""
 from __future__ import annotations
 
 import copy
-from pathlib import Path
 
 import pytest
 from PIL import Image
@@ -142,7 +141,6 @@ def test_wrong_date_in_caption_is_corrected_then_reinspected(tmp_path, now, cfg,
     runs, run_dir = document_run(tmp_path, now, monkeypatch)
     run_prepare(run_dir, runs, cfg, tmp_path)
     ctx = ctx_of(run_dir)
-    seg = ctx["review_requirements"]["factual_segments"][0]
     fixed = ctx["caption"]["text"].replace("this week", "on 28 November") + "\n"
     r = good_review(run_dir, ctx, issues=[{"issue_id": "i1", "type": "wrong_date", "severity": "critical",
                                            "location": "caption", "description": "date differs from Step 03"}],

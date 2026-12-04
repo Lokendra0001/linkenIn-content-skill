@@ -1,0 +1,192 @@
+{
+ "look": "soft3d",
+ "headline_size": 60,
+ "theme": {
+  "bg": "#fff7f8",
+  "ink": "#1c1530",
+  "muted": "#4f4763",
+  "accent": "#e8455f",
+  "accent_ink": "#ffffff",
+  "soft": "#ffe3e7",
+  "line": "#f3d2d8"
+ },
+ "fonts": {
+  "heading": "Sora",
+  "heading_weight": 700,
+  "body": "Manrope"
+ },
+ "headline": "When a workflow breaks, AI drafts the fix. *You publish it.*",
+ "subhead": "n8n self-healing workflows, in preview from 2.50.5",
+ "hero": {
+  "height": 300,
+  "cluster": [
+   {
+    "icon": "scripts/generation/infographic/examples/logos/n8n.png",
+    "left": 70,
+    "top": 0,
+    "width": 24,
+    "z": 5
+   },
+   {
+    "icon": "icons8:server",
+    "left": 2,
+    "top": 22,
+    "width": 30,
+    "z": 2
+   },
+   {
+    "icon": "icons8:high-priority",
+    "left": 20,
+    "top": 12,
+    "width": 15,
+    "z": 4
+   },
+   {
+    "icon": "icons8:bot",
+    "left": 34,
+    "top": 30,
+    "width": 34,
+    "z": 3
+   },
+   {
+    "icon": "icons8:search",
+    "left": 57,
+    "top": 46,
+    "width": 17,
+    "rotate": -12,
+    "z": 4
+   },
+   {
+    "icon": "icons8:approval",
+    "left": 74,
+    "top": 52,
+    "width": 24,
+    "z": 3
+   }
+  ],
+  "arrows": [
+   "M 26 92 C 46 108, 70 102, 84 82"
+  ]
+ },
+ "sections": [
+  {
+   "title": "How it works, per n8n",
+   "layout": "flow",
+   "style": "panel",
+   "icon_size": 120,
+   "items": [
+    {
+     "icon": "icons8:error",
+     "title": "Production run fails",
+     "chain": [
+      "icons8:api",
+      "x",
+      "icons8:database"
+     ]
+    },
+    {
+     "icon": "icons8:bot",
+     "title": "Assistant investigates",
+     "bullets": [
+      "Reads the error and run data",
+      "Drafts a fix where it can"
+     ]
+    },
+    {
+     "icon": "icons8:inbox",
+     "title": "Review lands in Inbox",
+     "pills": [
+      {
+       "text": "Fix ready",
+       "tone": "ok"
+      },
+      {
+       "text": "Needs attention",
+       "tone": "warn"
+      },
+      {
+       "text": "Could not fix",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "icon": "icons8:ok",
+     "title": "You decide",
+     "tag": "Only if Fix ready",
+     "buttons": [
+      {
+       "text": "Apply and publish",
+       "primary": true
+      },
+      {
+       "text": "Open in editor"
+      },
+      {
+       "text": "Discard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "layout": "cards",
+   "style": "panel",
+   "card_style": "side",
+   "numbered": false,
+   "columns": 2,
+   "icon_size": 104,
+   "items": [
+    {
+     "icon": "icons8:database",
+     "title": "Why it matters",
+     "text": "A failed run can leave your CRM or order sheet out of date"
+    },
+    {
+     "icon": "icons8:maintenance",
+     "title": "n8n's example",
+     "text": "An API renames a field, so the order sync fails. The drafted fix changes one node."
+    },
+    {
+     "icon": "icons8:test-passed",
+     "title": "What n8n lets you set",
+     "bullets": [
+      "Which workflows are covered",
+      "Who reviews the results",
+      "Pause at any time"
+     ]
+    },
+    {
+     "icon": "icons8:warning-shield",
+     "title": "Limits, says n8n",
+     "bullets": [
+      "Fix ready doesn't guarantee the next run succeeds",
+      "Doesn't create or change credentials or data tables",
+      "Manual test runs don't trigger it"
+     ]
+    }
+   ]
+  },
+  {
+   "layout": "cards",
+   "style": "panel",
+   "card_style": "side",
+   "numbered": false,
+   "columns": 1,
+   "icon_size": 120,
+   "items": [
+    {
+     "icon": "icons8:cloud",
+     "title": "n8n plans",
+     "bullets": [
+      "Cloud: Starter, Pro. Uses AI credits",
+      "Self-hosted: Community, Registered Community, Business. Uses your AI provider's tokens",
+      "Not on Enterprise right now"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": "Source: n8n   \u00b7   Icons by Icons8",
+ "hide_section_numbers": true
+}

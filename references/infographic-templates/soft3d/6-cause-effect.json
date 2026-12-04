@@ -1,0 +1,134 @@
+{
+ "look": "soft3d",
+ "markers": [
+  "#dc2626",
+  "#ea580c",
+  "#334155"
+ ],
+ "theme": {
+  "accent": "#dc2626",
+  "soft": "#fee2e2",
+  "bg": "#fffafa",
+  "line": "#e7e2da"
+ },
+ "headline": "One leaked key, *real damage*",
+ "subhead": "What happens when an API key is pushed to a public repo",
+ "doodles": [],
+ "sections": [
+  {
+   "layout": "stats",
+   "items": [
+    {
+     "icon": "draw:key",
+     "value": "Minutes",
+     "title": "Bots scan public repos for keys"
+    },
+    {
+     "icon": "draw:money",
+     "value": "Your bill",
+     "title": "Pays for whoever uses the key"
+    }
+   ],
+   "icon_size": 84
+  },
+  {
+   "title": "How it spreads",
+   "layout": "map",
+   "items": [
+    {
+     "from": "Key committed to GitHub",
+     "to": "Bots find it"
+    },
+    {
+     "from": "Bots find it",
+     "to": "Paid API calls on your account"
+    },
+    {
+     "from": "Same key reused elsewhere",
+     "to": "Wider access to your data"
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "title": "Fix it now",
+   "items": [
+    {
+     "icon": "draw:refresh",
+     "title": "Revoke and rotate the key"
+    },
+    {
+     "icon": "draw:search",
+     "title": "Check usage logs"
+    },
+    {
+     "icon": "draw:lock",
+     "title": "Move secrets to a .env and a vault"
+    },
+    {
+     "icon": "draw:shield",
+     "title": "Turn on secret scanning"
+    }
+   ]
+  },
+  {
+   "layout": "notes",
+   "columns": 2,
+   "items": [
+    {
+     "title": "Deleting the commit",
+     "text": [
+      "Is not enough",
+      "The key is in history and forks"
+     ]
+    },
+    {
+     "title": "Prevent it",
+     "text": [
+      "Add .env to .gitignore",
+      "Use a pre-commit secret check"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": "General security practice",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:key",
+    "bg": "#dc2626",
+    "left": 26,
+    "top": 2,
+    "width": 46,
+    "rotate": -4,
+    "alert": true,
+    "z": 3
+   },
+   {
+    "icon": "draw:money",
+    "bg": "#ea580c",
+    "left": 2,
+    "top": 48,
+    "width": 32,
+    "rotate": -8,
+    "alert": false,
+    "z": 2
+   },
+   {
+    "icon": "draw:lock",
+    "bg": "#334155",
+    "left": 66,
+    "top": 48,
+    "width": 32,
+    "rotate": 8,
+    "alert": false,
+    "z": 1
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

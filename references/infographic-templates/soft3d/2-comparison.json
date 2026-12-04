@@ -1,0 +1,100 @@
+{
+ "look": "soft3d",
+ "markers": [
+  "#c2410c",
+  "#1e3a8a"
+ ],
+ "theme": {
+  "accent": "#c2410c",
+  "soft": "#ffedd5",
+  "bg": "#fffaf5",
+  "line": "#e7e2da"
+ },
+ "headline": "REST vs *GraphQL*",
+ "subhead": "Same job, two different contracts",
+ "doodles": [],
+ "sections": [
+  {
+   "layout": "compare",
+   "left": {
+    "title": "REST",
+    "icon": "draw:server"
+   },
+   "right": {
+    "title": "GraphQL",
+    "icon": "draw:database"
+   },
+   "rows": [
+    {
+     "label": "Endpoints",
+     "left": "One URL per resource",
+     "right": "One endpoint for all"
+    },
+    {
+     "label": "Response",
+     "left": "Server decides the shape",
+     "right": "Client asks for exact fields"
+    },
+    {
+     "label": "Caching",
+     "left": "Built-in HTTP caching",
+     "right": "Needs extra setup"
+    },
+    {
+     "label": "Errors",
+     "left": "HTTP status codes",
+     "right": "An errors list in the body"
+    }
+   ]
+  },
+  {
+   "layout": "notes",
+   "columns": 2,
+   "items": [
+    {
+     "title": "Pick REST when",
+     "text": [
+      "The API is public or simple",
+      "HTTP caching matters"
+     ]
+    },
+    {
+     "title": "Pick GraphQL when",
+     "text": [
+      "Screens need nested data",
+      "From many sources in one call"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": "REST: Roy Fielding, 2000 · GraphQL: open-sourced by Facebook, 2015",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:server",
+    "bg": "#c2410c",
+    "left": 4,
+    "top": 18,
+    "width": 42,
+    "rotate": -6,
+    "alert": false,
+    "z": 3
+   },
+   {
+    "icon": "draw:database",
+    "bg": "#1e3a8a",
+    "left": 56,
+    "top": 18,
+    "width": 42,
+    "rotate": 6,
+    "alert": false,
+    "z": 2
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

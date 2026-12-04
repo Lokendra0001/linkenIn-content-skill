@@ -1,0 +1,28 @@
+{
+  "theme": {"bg": "#fbf8f1", "ink": "#14171c", "muted": "#5b6470", "accent": "#0f7a5a", "accent_ink": "#ffffff", "soft": "#e6f1ec", "line": "#d9d4c7"},
+  "fonts": {"heading": "Playfair Display", "heading_weight": 600, "heading_italic": true, "body": "Inter", "mono": "JetBrains Mono"},
+  "headline": "Patching is only *step one.*",
+  "subhead": "React2Keys: what to do after React2Shell exposure",
+  "hero": {"image": "undraw:server-status_7viz"},
+  "sections": [
+    {"title": "What CloudSEK reports", "layout": "stats", "note": "One vendor's threat report, published 1 Dec 2026",
+     "items": [
+       {"icon": "fluent3d:key", "value": "50,000+", "text": "credentials stolen"},
+       {"icon": "fluent3d:desktop computer", "value": "19,000+", "text": "Next.js hosts hit"},
+       {"icon": "fluent3d:office building", "value": "400+", "text": "organizations compromised"}]},
+    {"title": "How the campaign worked", "layout": "flow",
+     "items": [
+       {"icon": "fluent3d:satellite antenna", "title": "Scan", "text": "6 certificate logs, every 3 minutes"},
+       {"icon": "fluent3d:warning", "title": "Exploit", "text": "React2Shell, CVE-2025-55182, CVSS 10", "mono": true},
+       {"icon": "fluent3d:old key", "title": "Steal", "text": "Keys and secrets from the host"},
+       {"icon": "fluent3d:locked with key", "title": "Persist", "text": "Attacker adds its own SSH key"}]},
+    {"layout": "strip", "label": "Targeted:", "text": "cloud identities, database logins, SSH keys, payment tokens, AI API keys"},
+    {"title": "What to do after exposure", "layout": "cards", "columns": 2,
+     "items": [
+       {"icon": "fluent3d:adhesive bandage", "title": "Patch", "text": "Latest patched Next.js version (React team)"},
+       {"icon": "fluent3d:counterclockwise arrows button", "title": "Rotate", "text": "Every secret on the host (CloudSEK)"},
+       {"icon": "fluent3d:magnifying glass tilted left", "title": "Audit", "text": "SSH keys, cloud logs, AI usage (CloudSEK)"},
+       {"icon": "fluent3d:timer clock", "title": "Limit", "text": "Short-lived keys, AI spend limits (R. Barr, CSO)"}]}
+  ],
+  "source": "Sources: CloudSEK, React team, CSO (R. Barr)"
+}

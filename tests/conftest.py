@@ -85,6 +85,27 @@ def now():
     return FIXED_NOW
 
 
+class _PinnedMeta(type(datetime)):
+    def __instancecheck__(cls, obj):          # real datetimes still pass isinstance checks in the step code
+        return isinstance(obj, datetime)
+
+
+class _PinnedDatetime(datetime, metaclass=_PinnedMeta):
+    """datetime whose now() is the test clock, so the step code (which reads the real clock) agrees with the
+    fixtures' fixed dates instead of drifting as the calendar moves on."""
+
+    @classmethod
+    def now(cls, tz=None):
+        return FIXED_NOW.astimezone(tz) if tz else FIXED_NOW.replace(tzinfo=None)
+
+
+@pytest.fixture(autouse=True)
+def _pin_clock(monkeypatch):
+    for name, mod in list(sys.modules.items()):
+        if name.startswith("scripts.") and getattr(mod, "datetime", None) is datetime:
+            monkeypatch.setattr(mod, "datetime", _PinnedDatetime)
+
+
 @pytest.fixture
 def ctx():
     return build_research_context()

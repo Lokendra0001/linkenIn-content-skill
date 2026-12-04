@@ -1,0 +1,36 @@
+{
+ "look": "poster",
+ "canvas": "graph",
+ "theme": {"bg": "#fbf5ea", "ink": "#16130f", "accent": "#e4572e", "accent_ink": "#ffffff", "line": "#16130f"},
+ "markers": ["#e4572e", "#2f6fd6", "#2fae8f", "#f2b632"],
+ "tag": "By the numbers",
+ "headline": "Is your site *fast*?",
+ "subhead": "Google's Core Web Vitals, the three scores that count",
+ "doodles": [
+  {"kind": "star", "left": 3, "top": 25, "size": 34, "color": "#16130f", "fill": true},
+  {"kind": "spark", "left": 93, "top": 22, "size": 44, "color": "#16130f"},
+  {"kind": "dots", "left": 46, "top": 61, "size": 40, "color": "#16130f", "fill": true},
+  {"kind": "star", "left": 92, "top": 83, "size": 30, "color": "#e4572e", "fill": true}
+ ],
+ "sections": [
+  {"layout": "columns", "ratio": 1.25,
+   "left": [
+    {"layout": "stats", "columns": 1, "icon_size": 92, "items": [
+     {"icon": "iconify:lucide:image", "value": "2.5 s", "text": "LCP: the main content shows"},
+     {"icon": "iconify:lucide:pointer", "value": "200 ms", "text": "INP: the page reacts to a tap"},
+     {"icon": "iconify:lucide:layout-grid", "value": "0.1", "text": "CLS: the layout stays still"},
+     {"icon": "iconify:lucide:users", "value": "75%", "text": "of page loads must hit all three"}
+    ]}
+   ],
+   "right": [
+    {"title": "Good up to", "layout": "list", "items": [
+     {"title": "LCP", "text": "2.5 s"}, {"title": "INP", "text": "200 ms"}, {"title": "CLS", "text": "0.1"}
+    ]},
+    {"title": "Poor above", "layout": "list", "rule": true, "items": [
+     {"title": "LCP", "text": "4.0 s"}, {"title": "INP", "text": "500 ms"}, {"title": "CLS", "text": "0.25"}
+    ]},
+    {"layout": "strip", "label": "Did you know?", "text": "INP replaced FID as a Core Web Vital in March 2024."}
+   ]}
+ ],
+ "source": "Source: web.dev/vitals"
+}

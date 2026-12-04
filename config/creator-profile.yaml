@@ -5,9 +5,9 @@
 version: 1
 
 creator:
-  name: Parth Patil
-  linkedin_url: https://www.linkedin.com/in/parthpatilofficial/
-  headline: Technology Entrepreneur · Full-Stack Developer   # shown on the video end card
+  name: Tech Samrajya                                       # the brand shown on the video end card and infographic footer
+  linkedin_url: https://www.linkedin.com/company/tech-samrajya/
+  headline: Empowering Growth Through Innovative IT Solutions   # the company's LinkedIn tagline, shown on the video end card
   professional_identity:
     - Technology Entrepreneur
     - Startup Founder

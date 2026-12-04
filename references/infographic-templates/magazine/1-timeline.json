@@ -1,0 +1,128 @@
+{
+ "look": "magazine",
+ "markers": [
+  "#0f766e",
+  "#0369a1",
+  "#b45309",
+  "#7c3aed",
+  "#be123c"
+ ],
+ "theme": {
+  "accent": "#0f766e",
+  "soft": "#ccfbf1",
+  "bg": "#fbfdfc",
+  "line": "#e7e2da"
+ },
+ "headline": "Five versions of *HTTP*",
+ "subhead": "How the protocol behind every web page changed in three decades",
+ "doodles": [],
+ "sections": [
+  {
+   "title": "Version by version",
+   "layout": "timeline",
+   "icon_size": 84,
+   "items": [
+    {
+     "date": "1991",
+     "icon": "draw:file",
+     "title": "HTTP/0.9",
+     "text": "One line: GET a page, nothing else"
+    },
+    {
+     "date": "1996",
+     "icon": "draw:code",
+     "title": "HTTP/1.0",
+     "text": "Headers, status codes, content types"
+    },
+    {
+     "date": "1997",
+     "icon": "draw:refresh",
+     "title": "HTTP/1.1",
+     "text": "Connections stay open; Host header"
+    },
+    {
+     "date": "2015",
+     "icon": "draw:chart",
+     "title": "HTTP/2",
+     "text": "Many requests on one connection"
+    },
+    {
+     "date": "2022",
+     "icon": "draw:rocket",
+     "title": "HTTP/3",
+     "text": "Runs on QUIC over UDP"
+    }
+   ]
+  },
+  {
+   "layout": "notes",
+   "columns": 3,
+   "items": [
+    {
+     "title": "Still the same",
+     "text": [
+      "GET, POST, status codes",
+      "Headers and URLs"
+     ]
+    },
+    {
+     "title": "What changed",
+     "text": [
+      "How bytes travel",
+      "How many at once"
+     ]
+    },
+    {
+     "title": "Today",
+     "text": [
+      "Most browsers speak HTTP/2 and HTTP/3"
+     ]
+    }
+   ]
+  },
+  {
+   "layout": "strip",
+   "label": "Why it matters",
+   "text": "Each version cut waiting time without changing what a request means"
+  }
+ ],
+ "source": "Sources: IETF RFCs 1945, 2068, 7540, 9114",
+ "hero": {
+  "height": 260,
+  "cluster": [
+   {
+    "icon": "draw:globe",
+    "bg": "#0f766e",
+    "left": 30,
+    "top": 4,
+    "width": 46,
+    "rotate": -4,
+    "alert": false,
+    "z": 3
+   },
+   {
+    "icon": "draw:file",
+    "bg": "#0369a1",
+    "left": 2,
+    "top": 44,
+    "width": 36,
+    "rotate": -8,
+    "alert": false,
+    "z": 2
+   },
+   {
+    "icon": "draw:rocket",
+    "bg": "#b45309",
+    "left": 62,
+    "top": 40,
+    "width": 34,
+    "rotate": 8,
+    "alert": false,
+    "z": 1
+   }
+  ],
+  "arrows": [
+   "M30 78 C 40 92, 58 92, 68 80"
+  ]
+ }
+}

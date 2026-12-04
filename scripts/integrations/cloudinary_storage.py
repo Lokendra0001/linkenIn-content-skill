@@ -57,7 +57,7 @@ class CloudinaryClient:
         if missing:
             raise CloudinaryUnavailable(f"Cloudinary is not configured: set {', '.join(missing)}")
         try:
-            import cloudinary  # noqa: F401
+            import cloudinary  # noqa: F401  (availability check only)
         except ImportError:
             raise CloudinaryUnavailable("the cloudinary package is not installed: pip install -r requirements.txt")
         return cls(*(env[n].strip() for n in ENV_NAMES), **kw)

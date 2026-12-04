@@ -1,0 +1,34 @@
+{
+  "look": "soft3d",
+  "theme": {"bg": "#f8f6ff", "ink": "#1c1147", "muted": "#514a72", "accent": "#6a45ff", "accent_ink": "#ffffff", "soft": "#e6dfff", "line": "#d6cdf3"},
+  "fonts": {"heading": "Sora", "heading_weight": 700, "body": "DM Sans"},
+  "tag": "Preview from n8n 2.50.5",
+  "headline": "AI drafts the fix. *You publish it.*",
+  "headline_size": 60,
+  "subhead": "n8n self-healing workflows, explained",
+  "hero": {"height": 300, "cluster": [
+    {"icon": "icons8:workflow", "left": 2, "top": 8, "width": 42, "z": 2},
+    {"icon": "icons8:bot", "left": 40, "top": 0, "width": 40, "z": 3},
+    {"icon": "icons8:maintenance", "left": 68, "top": 40, "width": 30, "rotate": 8, "z": 3},
+    {"icon": "icons8:approval", "left": 30, "top": 56, "width": 26, "z": 4}]},
+  "sections": [
+    {"title": "How it works, per n8n", "layout": "flow", "style": "panel", "icon_size": 92,
+     "items": [
+       {"icon": "icons8:error", "title": "Workflow fails", "text": "Only failed production runs trigger it"},
+       {"icon": "icons8:bot", "title": "Assistant investigates", "text": "Reads the error and the execution data"},
+       {"icon": "icons8:inbox", "title": "Review lands in Inbox", "text": "Fix ready includes a diff of the change"},
+       {"icon": "icons8:approval", "title": "A person decides", "text": "Apply and publish, edit, or discard"}]},
+    {"layout": "chips", "label": "The review says:",
+     "items": [
+       {"icon": "icons8:ok", "title": "Fix ready", "tone": "ok"},
+       {"icon": "icons8:error", "title": "Needs attention", "tone": "warn"},
+       {"icon": "icons8:cancel", "title": "Could not fix", "tone": "bad"}]},
+    {"layout": "strip", "label": "n8n's example:", "text": "a store's API renames a field, so an hourly order sync fails. The Assistant drafts a one-node fix for a person to approve."},
+    {"title": "Good to know", "layout": "cards", "style": "panel", "numbered": false, "icon_size": 74,
+     "items": [
+       {"icon": "icons8:cloud", "title": "Where", "text": "Cloud: Starter and Pro. Self-hosted: Community, Registered Community and Business."},
+       {"icon": "icons8:coins", "title": "Cost", "text": "Cloud uses the plan's AI credits. Self-hosted uses your AI provider's tokens."},
+       {"icon": "icons8:warning-shield", "title": "Limits", "text": "Fix ready doesn't guarantee the next run succeeds."}]}
+  ],
+  "source": "Source: n8n   ·   Icons by Icons8"
+}

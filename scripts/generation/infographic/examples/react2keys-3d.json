@@ -1,0 +1,37 @@
+{
+  "look": "soft3d",
+  "theme": {"bg": "#f6f9ff", "ink": "#0b1f4b", "muted": "#4a5878", "accent": "#1f6bff", "accent_ink": "#ffffff", "soft": "#e2ecff", "line": "#cfdcf5"},
+  "fonts": {"heading": "Plus Jakarta Sans", "heading_weight": 800, "heading_italic": false, "body": "Plus Jakarta Sans", "mono": "JetBrains Mono"},
+  "headline": "Patching is only *step one.*",
+  "headline_size": 70,
+  "subhead": "React2Keys: what to do after React2Shell exposure",
+  "hero": {"height": 310,
+    "cluster": [
+      {"icon": "icons8:server", "left": 4, "top": 4, "width": 52, "z": 2},
+      {"icon": "icons8:security-checked", "left": 36, "top": 46, "width": 30, "z": 3},
+      {"icon": "icons8:key", "left": 62, "top": 0, "width": 17, "rotate": -18, "z": 3},
+      {"icon": "icons8:key", "left": 78, "top": 12, "width": 15, "rotate": 14, "z": 3},
+      {"icon": "icons8:cloud", "left": 66, "top": 48, "width": 34, "z": 2}],
+    "arrows": ["M 56 30 C 64 24, 72 34, 80 50"]},
+  "sections": [
+    {"title": "What CloudSEK reports", "layout": "stats", "note": "One vendor's threat report, published 1 Dec 2026",
+     "items": [
+       {"icon": "icons8:key", "value": "50,000+", "text": "credentials stolen"},
+       {"icon": "icons8:server", "value": "19,000+", "text": "Next.js hosts hit"},
+       {"icon": "icons8:company", "value": "400+", "text": "organizations compromised"}]},
+    {"title": "How the campaign worked", "layout": "flow", "style": "panel", "icon_size": 96,
+     "items": [
+       {"icon": "icons8:radar", "title": "Scan", "text": "6 certificate logs, every 3 minutes"},
+       {"icon": "icons8:error", "title": "Exploit", "text": "React2Shell, CVE-2025-55182, CVSS 10"},
+       {"icon": "icons8:password", "title": "Steal", "text": "Keys and secrets from the host"},
+       {"icon": "icons8:lock", "title": "Persist", "text": "Attacker adds its own SSH key"}]},
+    {"layout": "strip", "label": "Targeted:", "text": "cloud identities, database logins, SSH keys, payment tokens, AI API keys"},
+    {"title": "What to do after exposure", "layout": "cards", "style": "panel", "columns": 4, "icon_size": 88,
+     "items": [
+       {"icon": "icons8:maintenance", "title": "Patch", "text": "Latest patched Next.js version (React team)"},
+       {"icon": "icons8:refresh", "title": "Rotate", "text": "Every secret on the host (CloudSEK)"},
+       {"icon": "icons8:test-passed", "title": "Audit", "text": "SSH keys, cloud logs, AI usage (CloudSEK)"},
+       {"icon": "icons8:hourglass", "title": "Limit", "text": "Short-lived keys, AI spend limits (R. Barr, CSO)"}]}
+  ],
+  "source": "Sources: CloudSEK, React team, CSO (R. Barr)   ·   Icons by Icons8"
+}

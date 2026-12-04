@@ -118,34 +118,48 @@ Never paste the caption into the image; never make the image so minimal that onl
   no URLs). In a video the source shows once, briefly, then fades out.
 - No leaked instructions: prompt words, ratios, section names or directions never appear as text in the image.
 
-## 8. Design: it must look designer-made, not generated
+## 8. Design: the soft 3D house look, the whiteboard look and the designed code looks
 
-The infographics that do well on LinkedIn (system-design diagrams, cheat sheets, X-vs-Y comparisons, roadmaps,
-tool-stack maps) are **clean vector information design with a little depth**: built on a grid, on a plain
-background, with polished illustrations that have a light 3D or isometric feel. Two failures sit on either side:
-the painted scene (looks generated) and the flat text slide (looks like a document). The target is between them.
+Code also draws four designed looks besides the whiteboard (`pastel`, `magazine`, `soft3d`, `editorial`; template
+library `references/infographic-templates/`, rules in steps/08 section 4b): the sketch and the designed looks are
+used in turn, every designed look leads with a composed hero illustration of drawn icons, and icons are large.
+
+There are two approved looks for Codex images. Choose one per infographic, for the story, and say which in the Step 08 direction:
+
+| Look | Choose it for | Made by |
+|---|---|---|
+| **Soft 3D** (below) | Product news, launches, security reports, figures | Codex ImageGen; code as the backup |
+| **Whiteboard** (end of this section) | Migrations, how-tos, how something works, what changed and what to do | Always drawn in code (steps/08 section 4b) |
+
+Do not use the same look for more than two infographics in a row. Everything that is not about style (sections 1–7,
+balance, detail, the Never list, the rubric) holds for both. The "Always" list below is for the soft 3D look.
+
+**The infographic we want** (approved by the creator on 2026-12-02; reference image:
+`docs/examples/infographic-house-look.jpg`) is clean information design with real depth: glossy 3D objects on a
+light page, soft-shadow cards, and exact, readable text. Two failures sit on either side: the painted scene (looks
+generated) and the flat text slide (looks like a document).
 
 **Always**
 
-- **A neutral ground.** White, off-white, a very pale tint or a single dark neutral, and a visible grid: aligned
-  columns and rows, equal margins and gutters, one corner radius.
-- **Colour as accent, never as the canvas.** One bright accent (plus at most one supporting colour) on about
-  10–20 % of the page: the highlight word, badges, the key tile, parts of illustrations. A saturated colour never
-  fills the whole background (a full yellow page tires the eye, even for a security warning).
+- **A light, calm ground.** Near-white fading into a very pale tint of the accent (or a single dark neutral for
+  variety), on a visible grid: aligned columns and rows, equal margins and gutters, one corner radius.
+- **A composed 3D hero.** Top right, beside the headline: three to five glossy 3D objects arranged as one small
+  scene that shows the story's central idea (a server with a shield, keys moving along a dashed arrow to a
+  cloud), with a soft shadow under it. Never one lonely icon, never a flat drawing.
+- **3D icons in every section.** One glossy 3D icon family across the whole image, sized to be seen (about as
+  tall as the text beside it), each with a soft drop shadow. No flat line icons, no emoji look, no mixed styles.
+- **Soft-shadow cards.** Stat tiles, flow stages and step cards are white, rounded cards (large radius) lifted by
+  a soft, blurred shadow, with no hard outline. Flow stages are joined by small arrows; steps carry round number
+  badges; section titles carry a rounded-square badge in the accent gradient.
+- **One accent callout bar** in the accent gradient for the single line that must not be missed.
+- **Colour.** One accent with dark ink and neutrals; the 3D icons bring the extra colour. A saturated colour
+  never fills the page.
 - **Typography chosen per post** from `references/typography-library.md`: the story, layout, audience and tone
-  decide the faces (editorial italic, elegant serif, modern sans, light, handwritten, technical), and each role
-  (headline, key phrase, section headings, body, statistics, labels) gets its own treatment. Never a bold black
-  sans headline by default, never a condensed poster face, never one heavy weight for everything.
-- **A restrained neubrutalist finish.** A few key elements (the hero card, the stat tiles, number badges, one
-  callout: about three to six per page) get a solid dark outline about 2 px wide, a flat accent or white fill and
-  a hard offset shadow with no blur. Everything else stays open. This gives the page its punch.
-- **Whitespace separates sections, not boxes.** Most sections sit directly on the ground, divided by spacing, a
-  heading and at most a hairline. Never box every section, never nest boxes, never a border around the page.
-- **Illustrations with light depth, in one consistent style:** clean vector objects with a soft 3D or isometric
-  feel (a server, a laptop, a key, a document, a stack of layers), flat fills in two or three tones, a clean dark
-  outline that matches the neubrutalist elements. Lively, never photoreal.
-- Small touches of life: arrows that show flow, a tilted hero object, layered cards, a marker underline on one
-  headline word. A few, placed where they point at meaning.
+  decide the faces, and each role (headline, key phrase, section headings, body, statistics, labels) gets its own
+  treatment. The key phrase of the headline takes the accent colour. Never a condensed poster face, never one
+  heavy weight for everything.
+- **Space.** Calm margins and clear gaps between cards; the cards, not ruled lines, separate the content.
+- Never a neubrutalist finish (solid dark outlines with hard offset shadows): the creator ruled it out.
 - Authentic logos, small and inline (beside the headline or inside their tile). A transparent logo is overlaid
   with `"chip": false` at about 0.08–0.10 of the width; a large white plate in a corner looks pasted on.
 - 4:5 portrait by default (`aspect_ratio: "4:5"`; codex-imagegen makes a true 4:5, for example 1122×1402). The
@@ -154,10 +168,11 @@ the painted scene (looks generated) and the flat text slide (looks like a docume
 **Never** (each one is the reject flag `ai_generated_look`)
 
 - A painted, photoreal or cinematic scene: landscapes, rooms, skies, a full-bleed picture behind the content.
-- Photoreal or heavily rendered objects (metallic gold, chrome, glass, realistic materials), people, characters
-  or mascots.
-- Glow, light streaks, lens effects, neon, glossy or glass surfaces, embossed lettering, blurry dark shadows.
-- Gradient or textured backgrounds, paper grain, noise, fine detail spread across the whole image.
+- Photoreal objects and realistic materials (metal, chrome, real glass), people, characters or mascots. Glossy
+  3D icons are wanted; photographs of things are not.
+- Glow, light streaks, lens effects, neon, embossed lettering, heavy dark shadows.
+- Dark, saturated or textured gradient backgrounds, paper grain, noise, fine detail spread across the whole image
+  (the light tint fade of the ground is fine).
 - Decorative props that explain nothing: plants, coffee cups, sparkles, robots, rockets, glowing brains.
 - Mixed illustration styles on one page, ornate lettering, text on ribbons or brushstroke banners.
 - A picture that carries the story with labels stuck on top. The structure carries it.
@@ -183,8 +198,9 @@ infographics (open their final images in the earlier runs first):
   the previous two infographics unless the topics are related.
 - **Palette and ground.** A light or dark neutral ground; the accent taken from the topic (a brand's own colour
   when the story is about that brand). Not the same blue-on-white each time.
-- **Illustration flavour.** Soft 3D objects, isometric blocks, line art with one fill colour, cut-paper shapes,
-  blueprint or schematic lines, a whiteboard sketch. One flavour per image.
+- **Hero composition and icon family.** Which 3D objects make the hero scene and how they are arranged; one
+  glossy 3D icon family per image. Isometric blocks are an occasional alternative when a story suits them; never
+  neubrutalism.
 - **Layout archetype** (below), and its arrangement: stacked sections, a centre hub with spokes, two columns, a
   winding path, a big chart with side notes.
 
@@ -202,7 +218,21 @@ for every look.
 | Timeline or roadmap | Dated events, a rollout | One line with dated stops, a short label at each |
 | Stack or ecosystem map | Tools, a market, layers | Grouped tiles of logos and names under headed bands |
 | Chart-led stat | Verified comparable numbers | One honest bar or line chart, the key figure called out |
-| Whiteboard sketch | An idea or mental model | Hand-drawn marker lines on white, two or three marker colours |
+
+**The whiteboard look** (approved by the creator on 2026-12-02; reference image:
+`docs/examples/infographic-whiteboard.jpg`). It looks like someone explained the news on a whiteboard. It is a
+style, not a fixed format: every story gets its own layout from the archetypes above.
+
+- White ground; wobbly marker lines; two or three marker colours used in turn, dark ink for text.
+- Caveat Bold headline with a highlighter stroke under the key phrase, Caveat headings, Patrick Hand short lines.
+  Handwriting is right here because lines are short and at least about 23 px on the 1080 px page; a dense or very
+  technical story (long ids, code, many figures) takes the soft 3D look instead.
+- Hand-drawn icons, boxes and curved arrows show the steps and relationships; the leading flow, map or set of
+  figures is the hero visual. Sticky notes carry cautions and takeaways; one marker box carries the line that must
+  not be missed.
+- Flat marker icons and no 3D hero are correct here, not `off_style`. Glossy 3D icons, soft-shadow cards, gradients,
+  photos, a drawn board frame, pens or hands are `off_style`.
+- The logo stays authentic and crisp, never redrawn by hand.
 
 Prompts describe the content, the archetype and this bar. The Step 08 candidates are different archetypes or
 arrangements of the same content, never different rendering styles.
@@ -229,6 +259,7 @@ section 8), `text_only_layout` (mostly text with small icons: no hero visual, vi
 canvas), `thin_detail` (fewer than three content sections, or sections without the specifics the claims hold),
 `off_style` (typography that fails the review in `references/typography-library.md` section 7: a condensed
 poster face, everything in one heavy weight, script or handwriting on dense text, type that ignores the plan; a
-saturated colour filling the canvas; most sections boxed or heavy borders everywhere), `differs_from_plan` (the image does not show what the plan and brief intended). A rejected image is revised: name the specific problems, fix the content or the visual
+saturated colour filling the canvas; heavy outlines around most elements; flat line icons or no 3D hero where the
+soft 3D look was planned), `differs_from_plan` (the image does not show what the plan and brief intended). A rejected image is revised: name the specific problems, fix the content or the visual
 structure (Step 07 plan, Step 08 prompt), and generate again. `ai_generated_look` is fixed by a fresh generation
 from a corrected prompt, never by editing the painted image.

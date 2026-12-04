@@ -4,7 +4,8 @@ The strip appended below every infographic (Step 08, and Step 09 corrections). I
 
 | File | Source |
 |---|---|
-| `parth-patil-portrait.png` | Cropped from a screenshot of Parth Patil's LinkedIn profile (linkedin.com/in/parthpatilofficial) that the user provided on 2026-12-01. The source is about 146 px across, so for sharper print sizes replace it with the original photo. |
+| `tech-samrajya-logo.png` | The Tech Samrajya company logo from its LinkedIn page (linkedin.com/company/tech-samrajya, `og:image`, 200 × 200), fetched 2026-12-04. It replaced the personal portrait when the brand changed from the person to the company. |
+| `parth-patil-portrait.png` (no longer used) | Cropped from a screenshot of Parth Patil's LinkedIn profile (linkedin.com/in/parthpatilofficial) that the user provided on 2026-12-01. The source is about 146 px across, so for sharper print sizes replace it with the original photo. |
 | `techsamrajya-mark.svg` | https://www.techsamrajya.com/_next/static/media/Logo.9c8e7502.svg (site logo mark), fetched 2026-12-01 |
 | `techsamrajya-wordmark.svg` | https://www.techsamrajya.com/_next/static/media/LogoName.1454a116.svg ("TECH SAMRAJYA" wordmark), fetched 2026-12-01 |
 | `footer.html` | Layout source for both tones (`TONE` = `light` or `dark`) |

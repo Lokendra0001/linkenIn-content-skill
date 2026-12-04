@@ -1,0 +1,28 @@
+{
+  "look": "soft3d",
+  "header_style": "band",
+  "theme": {"bg": "#fff8f3", "ink": "#1d2242", "muted": "#555a78", "accent": "#ff6a3d", "accent_ink": "#ffffff", "soft": "#ffe4d6", "line": "#f1d6c8"},
+  "fonts": {"heading": "Outfit", "heading_weight": 700, "body": "Inter"},
+  "tag": "API design",
+  "headline": "REST vs *GraphQL*",
+  "headline_size": 76,
+  "subhead": "Same job, two different contracts. Pick by the shape of your data.",
+  "sections": [
+    {"layout": "compare",
+     "left": {"title": "REST", "icon": "icons8:api"},
+     "right": {"title": "GraphQL", "icon": "icons8:flow-chart"},
+     "rows": [
+       {"label": "Endpoints", "left": "Many: one URL per resource", "right": "One endpoint for everything"},
+       {"label": "Response", "left": "The server decides the shape", "right": "The client asks for exact fields"},
+       {"label": "Fetching", "left": "Can over-fetch or under-fetch", "right": "Nested data in one request"},
+       {"label": "Caching", "left": "Built-in HTTP caching", "right": "Needs extra setup"},
+       {"label": "Versioning", "left": "Often /v1, /v2 in the URL", "right": "The schema evolves; fields are deprecated"},
+       {"label": "Errors", "left": "HTTP status codes", "right": "An errors list in the response"}]},
+    {"title": "Reach for", "layout": "cards", "style": "panel", "numbered": false, "columns": 2, "icon_size": 78,
+     "items": [
+       {"icon": "icons8:api", "title": "REST when", "text": "the API is public or simple, and HTTP caching matters."},
+       {"icon": "icons8:flow-chart", "title": "GraphQL when", "text": "screens need nested data from many sources in one call."}]},
+    {"layout": "strip", "label": "Background:", "text": "REST was described by Roy Fielding in 2000. GraphQL was open-sourced by Facebook in 2015."}
+  ],
+  "source": "Icons by Icons8"
+}

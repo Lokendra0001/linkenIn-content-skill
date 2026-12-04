@@ -24,6 +24,12 @@ def footer_tone(im: Image.Image, cfg: dict) -> str:
     return "dark" if mean < float(cfg["dark_below_luminance"]) else "light"
 
 
+def edge_colour(im: Image.Image, rows: int = 6) -> tuple[int, int, int]:
+    """The image's own colour along its bottom edge (mean of the lowest rows): the ground the footer sits on."""
+    band = im.convert("RGB").crop((0, im.height - rows, im.width, im.height)).resize((1, 1), Image.BOX)
+    return band.getpixel((0, 0))
+
+
 def strip_path(cfg: dict, tone: str) -> Path:
     p = Path(cfg[tone])
     return p if p.is_absolute() else SKILL_ROOT / p
@@ -39,7 +45,9 @@ def add_footer(src: Path, out: Path, cfg: dict, fmt: str = "png") -> dict:
         strip = s.convert("RGBA")
     h = round(strip.height * body.width / strip.width)
     strip = strip.resize((body.width, h), Image.LANCZOS)
-    canvas = Image.new("RGB", (body.width, body.height + h), (0, 0, 0) if tone == "dark" else (255, 255, 255))
+    # the strip is transparent: it sits on the infographic's own bottom colour, so it never adds a white or black band;
+    # the tone only picks dark or light text and logo for contrast
+    canvas = Image.new("RGB", (body.width, body.height + h), edge_colour(body))
     canvas.paste(body, (0, 0))
     canvas.paste(strip, (0, body.height), strip)
     out.parent.mkdir(parents=True, exist_ok=True)

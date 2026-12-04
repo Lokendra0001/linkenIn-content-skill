@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "creator-profile.schema.json",
   "title": "Creator Context",
-  "description": "SCAFFOLDING \u2014 Step 01 output: creator identity, expertise, audience and preferences. Fields beyond identifiers are not yet defined.",
+  "description": "Step 01 output (scripts/profiling/execute_step01.py): the checked creator configuration for one run.",
   "type": "object",
   "properties": {
     "schema_version": {
@@ -11,11 +11,79 @@
     "run_id": {
       "type": "string",
       "description": "Run identifier (YYYY-MM-DD-HHMMSS-<id>)."
+    },
+    "outcome": {
+      "enum": [
+        "success",
+        "blocked"
+      ]
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "finished_at": {
+      "type": "string"
+    },
+    "local_time": {
+      "type": "string"
+    },
+    "config_fingerprint": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "object"
+    },
+    "creator": {
+      "type": "object"
+    },
+    "content_mix": {
+      "type": "array"
+    },
+    "language": {
+      "type": "object"
+    },
+    "voice": {
+      "type": "object"
+    },
+    "writing_restrictions": {
+      "type": "array"
+    },
+    "authenticity": {
+      "type": "object"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "passed",
+          "detail"
+        ]
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   },
   "required": [
     "schema_version",
-    "run_id"
+    "run_id",
+    "outcome",
+    "checks",
+    "errors"
   ],
   "additionalProperties": true
 }

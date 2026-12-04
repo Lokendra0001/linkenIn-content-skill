@@ -6,7 +6,7 @@
 # Values here are upper limits, never mandatory counts: generate only what the content needs.
 
 policy:
-  allow_paid_providers: false          # never call paid image/video/voice APIs; never fall back to another provider
+  allow_paid_providers: false          # never call paid image/video/voice APIs or another image provider; the whiteboard look, and any infographic without Codex, is drawn in code (steps/08 4b)
   approaches: [ai_generated, motion_graphics, no_media_required]
 
 limits:
@@ -47,18 +47,20 @@ video:                                 # motion-designed video: Claude's HyperFr
   timeout_seconds: 1800
   sizes: ["1080x1350", "1080x1080", "1920x1080", "1080x1920"]   # LinkedIn feed: 4:5 first
   sfx_library: ~/.claude/skills/media-use/audio/assets/sfx      # bundled Pixabay-licensed sound effects, free
-  music_moods: [bright, confident, calm, tense]                 # local ffmpeg-synthesized bed
+  music_moods: [bright, confident, calm, tense, lofi, ambient]  # local ffmpeg-synthesized bed (lofi: blueprint-storybook, ambient: editorial-chapters)
+  styles: [photo, editorial-chapters, comic-timeline, blueprint-storybook, motion-reel, launch-film, saas-promo, signal-hud]   # video looks (Step 08 4a): motion kit + real photos, dark serif two-sided story, bouncy year-by-year comic, hand-drawn explainer, beat-cut studio reel, product launch film, glassy SaaS promo
   voice:                               # optional voiceover, decided per video (video-media): Kokoro, local and free
     python: .venv-voice/bin/python     # the environment with kokoro-onnx (scripts/setup.py install makes it)
     models: ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx
   photos:                              # free web pictures a video may show (video-media downloads them)
+    min_per_video: 3                   # real photos every video must show (fewer only when it has fewer scenes)
     max_per_video: 8
     max_bytes: 15000000
     max_side: 2160                     # longer side after resizing
     timeout_seconds: 30
   end_card:                            # closing LinkedIn-style profile card on every video (end_card.py)
     seconds: 4
-    portrait: assets/branding/footer/parth-patil-portrait.png
+    portrait: assets/branding/footer/tech-samrajya-logo.png   # the company logo from its LinkedIn page
     brand_mark: assets/branding/footer/techsamrajya-mark.svg
     brand_name: Tech Samrajya          # name, headline and profile URL come from config/creator-profile.yaml
   duration_tolerance_seconds: 0.5

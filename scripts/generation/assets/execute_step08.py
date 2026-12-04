@@ -43,7 +43,6 @@ import shutil
 import subprocess
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -65,7 +64,7 @@ from scripts.research.date_normalizer import iso, utcnow  # noqa: E402
 from scripts.validation import infographic_rubric  # noqa: E402
 from scripts.research.schema import validate_document  # noqa: E402
 from scripts.utils.run_log import attach_log  # noqa: E402
-from scripts.utils.run_paths import (DEFAULT_RUNS_DIR, SKILL_ROOT, read_json, resolve_run, step_data_dir,  # noqa: E402
+from scripts.utils.run_paths import (DEFAULT_RUNS_DIR, read_json, resolve_run, step_data_dir,  # noqa: E402
                                      step_file_hashes, update_step_status, write_json)
 
 STEP = "08"
@@ -355,6 +354,31 @@ def video_plan_errors(a: dict, c: dict, post_dir: Path | None, cfg: dict) -> lis
     return errs
 
 
+def design_shape(spec: dict) -> tuple[str, ...]:
+    """The design of a code-drawn infographic: its look, then its section layouts in reading order."""
+    return (str(spec.get("look") or "plain"),) + tuple(str(sec.get("layout", "")) for sec in spec.get("sections") or [])
+
+
+def recent_design_shapes(step_dir: Path | None, runs: int = 2) -> dict[tuple[str, ...], str]:
+    """Designs of the code-drawn infographics in the last `runs` earlier runs (steps/08 section 4b: the
+    design changes with every story). Maps each shape to the run that used it."""
+    if step_dir is None:
+        return {}
+    run_dir = step_dir.parent.parent
+    found: dict[str, list[tuple[float, tuple[str, ...]]]] = {}
+    for f in run_dir.parent.glob("*/step-08/data/posts/*/prompts/*.spec.json"):
+        run = f.parts[-7]
+        if run == run_dir.name:
+            continue
+        try:
+            spec = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        found.setdefault(run, []).append((f.stat().st_mtime, design_shape(spec)))
+    latest = sorted(found, key=lambda r: max(t for t, _ in found[r]), reverse=True)[:runs]
+    return {shape: r for r in latest for _, shape in found[r]}
+
+
 def plan_errors(plan: dict, state: dict, contents: dict, decisions: dict, cfg: dict,
                 brand_assets: dict | None = None, step_dir: Path | None = None) -> list[str]:
     errs = [f"schema: {e}" for e in validate_document(plan, "generation_plan", SCHEMA)]
@@ -367,6 +391,8 @@ def plan_errors(plan: dict, state: dict, contents: dict, decisions: dict, cfg: d
     if sorted(got) != sorted(expected):
         errs.append(f"plan covers {sorted(got)}; prepared posts are {sorted(expected)}")
     min_chars = int(cfg["generation"]["min_prompt_chars"])
+    recent = recent_design_shapes(step_dir)
+    canvases: dict[str, str] = {}                 # background canvas -> the image that used it in this run
     for pp in plan["posts"]:
         pid = pp["post_id"]
         if pid not in contents:
@@ -394,7 +420,8 @@ def plan_errors(plan: dict, state: dict, contents: dict, decisions: dict, cfg: d
             errs += [f"{a['asset_id']}: an infographic post's image assets are marked \"infographic\": true"
                      for a in pp["assets"] if a["render"]["kind"] == "image" and not a.get("infographic")]
         n_img = sum(len(a["images"]) for a in pp["assets"])
-        limit = cfg["limits"]["max_images_per_post"].get(pub, 0)
+        limit = cfg["limits"]["max_images_per_post"].get(pub, 0) \
+            + sum(1 for a in pp["assets"] if a.get("variant_of"))   # a user-requested variant adds one more (config)
         if n_img > limit:
             errs.append(f"{pid}: {n_img} images planned; the limit for {pub} posts is {limit}")
         ids = [i["image_id"] for a in pp["assets"] for i in a["images"]]
@@ -432,7 +459,25 @@ def plan_errors(plan: dict, state: dict, contents: dict, decisions: dict, cfg: d
                                 f"render.pages is {r.get('pages')} and {n} images are planned")
             if kind == "video":
                 errs += video_plan_errors(a, c, post_dir, cfg)
+            shapes = [design_shape(i["code_spec"]) for i in a["images"] if i.get("code_spec")]
+            if len(set(shapes)) != len(shapes):
+                errs.append(f"{aid}: two code-drawn candidates use the same look and structure; give each its own template "
+                            "(steps/08 section 4b, Structure)")
+            for shape in dict.fromkeys(shapes):
+                if shape in recent:
+                    errs.append(f"{aid}: the design {shape[0]}: {' → '.join(shape[1:])} repeats run {recent[shape]}; "
+                                "pick another look or format for this story (steps/08 section 4b, Structure)")
             for img in a["images"]:
+                cv = (img.get("code_spec") or {}).get("canvas")
+                if cv and cv != "plain" and not a.get("variant_of"):
+                    if cv in canvases and canvases[cv].split("/")[0] != aid:
+                        errs.append(f"{aid}/{img['image_id']}: canvas {cv} is already the background of {canvases[cv]}; "
+                                    "give each infographic in a run its own canvas (steps/08 section 4b, Canvas)")
+                    canvases.setdefault(cv, f"{aid}/{img['image_id']}")
+                if img.get("code_spec") and (kind != "image" or img["aspect_ratio"] != "4:5"):
+                    errs.append(f"{aid}/{img['image_id']}: the code renderer (code_spec) draws 4:5 image posts only")
+                if img.get("code_spec") and not (img["code_spec"].get("headline") and img["code_spec"].get("sections")):
+                    errs.append(f"{aid}/{img['image_id']}: a code_spec needs a headline and sections")
                 if len(img["prompt"].strip()) < min_chars:
                     errs.append(f"{aid}/{img['image_id']}: write the complete prompt (format, topic, every fact with its "
                                 f"exact wording, sources), at least {min_chars} characters")
@@ -495,7 +540,8 @@ def render_video(a: dict, c: dict, fd: dict, files: dict[str, Path], post_dir: P
                              "src=\"assets/audio/voice.wav\" data-start=\"0\"> to index.html")
     unused = [ph["photo_id"] for ph in media["photos"] if ph["file"].removeprefix("assets/") not in refs]
     if unused:
-        res["warnings"].append(f"{aid}: downloaded pictures not used by the composition: {', '.join(unused)}")
+        res["errors"].append(f"{aid}: every downloaded photo must appear in its scene (.k-backdrop or .k-photo); "
+                             f"not used: {', '.join(unused)}")
     if res["errors"]:
         return
     music = None
@@ -536,6 +582,11 @@ def render_video(a: dict, c: dict, fd: dict, files: dict[str, Path], post_dir: P
         res["errors"].append(f"video is {p['width']}x{p['height']}; the plan asks for {r['size']}")
     if (r.get("music") or vo["use"]) and not p["audio_streams"]:
         res["errors"].append("the video should have sound (music or voiceover) but the MP4 has no audio track")
+    still, _ = video.still_stretches(mp4, content_total, ffmpeg=ff["binary"])
+    res["video"]["still_stretches"] = still
+    for a, b in still:                       # steps/08 4a: nothing stands still for more than about 2 s
+        res["errors"].append(f"the picture stands still from {a} s to {b} s: give that stretch motion (the next "
+                             "element building, a camera push, a counter, a diagram drawing; motion kit, steps/08 4a)")
     rng = fd.get("suggested_duration_range") or {}
     lo, hi = rng.get("min_seconds"), rng.get("max_seconds")
     if lo is not None and hi is not None and not lo <= content_total <= hi:
@@ -548,7 +599,25 @@ def render_video(a: dict, c: dict, fd: dict, files: dict[str, Path], post_dir: P
         res["previews"].append(f.relative_to(post_dir).as_posix())
 
 
-def video_media_errors(spec: dict, contents: dict, cfg: dict) -> list[str]:
+def recent_video_styles(run_dir: Path | None, count: int = 2) -> list[str]:
+    """Styles of the last `count` videos made in earlier runs, newest first (steps/08 4a: never the same style
+    three videos in a row)."""
+    if run_dir is None:
+        return []
+    found = []
+    for f in run_dir.parent.glob(f"*/step-08/data/posts/*/compositions/*/{video_media.MEDIA_FILE}"):
+        if f.parts[-8] == run_dir.name:
+            continue
+        try:
+            m = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if m.get("style"):
+            found.append((m.get("made_at") or "", m["style"]))
+    return [s for _, s in sorted(found, reverse=True)[:count]]
+
+
+def video_media_errors(spec: dict, contents: dict, cfg: dict, recent: list[str] | None = None) -> list[str]:
     errs, seen = [], set()
     if not isinstance(spec.get("videos"), list) or not spec["videos"]:
         return ["the media file needs a non-empty \"videos\" list"]
@@ -567,9 +636,24 @@ def video_media_errors(spec: dict, contents: dict, cfg: dict) -> list[str]:
         if vo.get("use") and not any((s.get("narration") or "").strip() for s in c["video"]["scenes"]):
             errs.append(f"{aid}: a voiceover needs Step 07 narration in the scenes")
         photos = vd.get("photos") or []
-        if len(photos) > int(cfg["video"]["photos"]["max_per_video"]):
-            errs.append(f"{aid}: at most {cfg['video']['photos']['max_per_video']} pictures per video")
+        pc = cfg["video"]["photos"]
+        if vd.get("style") not in cfg["video"]["styles"]:
+            errs.append(f"{aid}: style must be one of {cfg['video']['styles']} (Step 08 4a)")
+        if len((vd.get("style_reason") or "").strip()) < 20:
+            errs.append(f"{aid}: style_reason must say why this style fits this story best (20+ characters, Step 08 4a)")
+        if recent and len(recent) >= 2 and all(s == vd.get("style") for s in recent[:2]):
+            errs.append(f"{aid}: the last two videos were already {vd.get('style')}; pick the next best-fitting style "
+                        "(never the same style three videos in a row)")
+        if len(photos) > int(pc["max_per_video"]):
+            errs.append(f"{aid}: at most {pc['max_per_video']} pictures per video")
         scene_ids = {s["scene_id"] for s in c["video"]["scenes"]}
+        # real photos are what keep a video from looking machine-made (the creator, 2026-12-04): every video shows
+        # several, spread over at least half of its scenes
+        need = min(int(pc["min_per_video"]), len(scene_ids))
+        covered = {ph.get("scene_id") for ph in photos} & scene_ids
+        if vd.get("style") == "photo" and (len(photos) < need or len(covered) * 2 < len(scene_ids)):
+            errs.append(f"{aid}: plan at least {need} real photos (free-to-use web or press photos), in at least half "
+                        f"of the {len(scene_ids)} scenes; this plan has {len(photos)} in {len(covered)} scene(s)")
         ids = [ph.get("photo_id") for ph in photos]
         if len(ids) != len(set(ids)) or not all(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,40}", i or "") for i in ids):
             errs.append(f"{aid}: photo_id values are unique, lowercase letters, digits and dashes")
@@ -587,7 +671,7 @@ def make_video_media(run_dir: Path, spec: dict, cfg: dict, creator: dict) -> dic
     """Voiceover, pictures and end card for every video, written into its composition folder with media.json."""
     step_dir, _ = _load_produce_state(run_dir)
     _, contents, _ = load_step07(run_dir)
-    errs = video_media_errors(spec, contents, cfg)
+    errs = video_media_errors(spec, contents, cfg, recent_video_styles(run_dir))
     if errs:
         raise PlanError(errs)
     out = []
@@ -620,7 +704,8 @@ def make_video_media(run_dir: Path, spec: dict, cfg: dict, creator: dict) -> dic
             w, h = (int(x) for x in vd["size"].split("x"))
             ec["host_html"] = end_card.host_html(total, ec["seconds"], w, h)
             media = {"asset_id": aid, "size": vd["size"], "content_seconds": total,
-                     "total_seconds": round(total + ec["seconds"], 3), "scene_starts": starts, "voiceover": vo,
+                     "total_seconds": round(total + ec["seconds"], 3), "scene_starts": starts, "style": vd["style"],
+                     "style_reason": vd["style_reason"].strip(), "voiceover": vo,
                      "photos": photos, "end_card": ec, "made_at": iso(utcnow())}
             write_json(comp / video_media.MEDIA_FILE, media)
             out.append({"post_id": vd["post_id"], "asset_id": aid,
@@ -858,8 +943,39 @@ def generate_one(prompt_file: Path, out: Path, log_file: Path, cfg: dict, refs: 
     return r
 
 
+CODE_RENDERER = "code_renderer"                         # code-drawn infographics (references/infographic-templates)
+TOGGLE = "USE_CODEX_FOR_VISUALS"                         # .env switch: true = Codex ImageGen, false = drawn in code
+
+
+def use_codex(env: dict | None = None) -> bool:
+    """The creator's switch in .env (USE_CODEX_FOR_VISUALS, default true). Off: every image is drawn in code."""
+    if env is None:
+        from scripts.utils.env_file import runtime_env
+        env = runtime_env()
+    v = str(env.get(TOGGLE, "true")).strip().lower()
+    if v not in ("true", "false", "1", "0", "yes", "no", "on", "off"):
+        raise BlockedError(f"{TOGGLE} in .env must be true or false (got {v!r})")
+    return v in ("true", "1", "yes", "on")
+
+
+def run_code_renderer(spec: dict, out: Path, spec_file: Path) -> dict:
+    """Backup image producer: draw an infographic from Claude's layout spec in code (HTML rendered by headless
+    Chrome, free icons and illustrations), with no image model. Same result shape as run_codex."""
+    from scripts.generation.infographic import render_code_infographic as code   # only needed for the backup
+    spec_file.write_text(json.dumps(spec, indent=2, ensure_ascii=False) + "\n")
+    try:
+        r = code.render(spec_file, out, footer=False)   # the creator footer is added when the asset is packed
+    except (code.SpecError, OSError, subprocess.SubprocessError) as e:
+        return {"ok": False, "error": f"code renderer: {e}"}
+    if r.get("overflows"):
+        return {"ok": False, "error": "code renderer: the content does not fit the page; shorten the spec"}
+    return {"ok": True, "out": str(out), "width": r["size"][0], "height": r["size"][1], "attempts": 1,
+            "code_assets": r["assets"], "fit_scale": r.get("fit_scale")}
+
+
 def _prompt_sha(img: dict) -> str:
-    key = img["prompt"].strip() + (json.dumps(img["logos"], sort_keys=True) if img.get("logos") else "")
+    key = img["prompt"].strip() + (json.dumps(img["logos"], sort_keys=True) if img.get("logos") else "") \
+        + (json.dumps(img["code_spec"], sort_keys=True) if img.get("code_spec") else "")
     return hashlib.sha256(key.encode()).hexdigest()
 
 
@@ -869,7 +985,7 @@ def _logo_refs(img: dict, post_dir: Path) -> tuple[Path, ...]:
                  if lg["mode"] == "reference")
 
 
-def generate_images(pp: dict, post_dir: Path, prev: dict, cfg: dict, stamp: str) -> dict[str, dict]:
+def generate_images(pp: dict, post_dir: Path, prev: dict, cfg: dict, stamp: str, codex_on: bool = True) -> dict[str, dict]:
     """Generate every planned image into generated_images/<image_id>.png. An image whose prompt is unchanged and
     whose file is still valid is reused; a replaced file is moved to history/ first, never overwritten."""
     gen_dir = post_dir / "generated_images"
@@ -892,9 +1008,21 @@ def generate_images(pp: dict, post_dir: Path, prev: dict, cfg: dict, stamp: str)
                 keep.mkdir(parents=True, exist_ok=True)
                 shutil.move(str(dst), keep / dst.name)
             log.info("generating %s", iid)
-            r = generate_one(post_dir / "prompts" / f"{iid}.txt", dst, post_dir / "prompts" / "SOURCES.md", cfg,
-                             series_ref + _logo_refs(img, post_dir))
-            rec = {"prompt_file": f"prompts/{iid}.txt", "prompt_sha256": sha, "tool": cfg["generation"]["tool"],
+            # an image with a code_spec is always drawn in code; with the switch off, every image must be
+            coded = bool(img.get("code_spec")) or not codex_on
+            if coded and not img.get("code_spec"):
+                found[iid] = {"prompt_file": f"prompts/{iid}.txt", "prompt_sha256": sha, "tool": CODE_RENDERER,
+                              "status": "failed", "file": None,
+                              "errors": [f"{TOGGLE}=false: this image needs a code_spec (steps/08 section 4b); "
+                                         "carousel pages and video layers cannot be drawn in code"]}
+                continue
+            if coded:
+                r = run_code_renderer(img["code_spec"], dst, post_dir / "prompts" / f"{iid}.spec.json")
+            else:
+                r = generate_one(post_dir / "prompts" / f"{iid}.txt", dst, post_dir / "prompts" / "SOURCES.md", cfg,
+                                 series_ref + _logo_refs(img, post_dir))
+            rec = {"prompt_file": f"prompts/{iid}.txt", "prompt_sha256": sha,
+                   "tool": CODE_RENDERER if coded else cfg["generation"]["tool"], "code_assets": r.get("code_assets"),
                    "codex_version": r.get("codex_version"), "thread_id": r.get("thread_id"),
                    "seconds": r.get("seconds"), "attempts": r.get("attempts"), "generated_at": iso(utcnow()),
                    "style_reference": series_ref[0].name if series_ref else None}
@@ -1077,7 +1205,9 @@ def generate(run_dir: Path, cfg: dict, *, now: datetime | None = None) -> dict:
         raise BlockedError("run `produce` first: there are no prompts yet")
     if file_digest(plan) != state.get("plan_sha256"):
         raise BlockedError("generation_plan.json changed after produce; run produce --rerun")
-    needs_codex = any(a["images"] for pp in plan["posts"] for a in pp["assets"])
+    codex_on = use_codex()
+    needs_codex = codex_on and any(not i.get("code_spec")
+                                   for pp in plan["posts"] for a in pp["assets"] for i in a["images"])
     if any(a["render"]["kind"] == "video" for pp in plan["posts"] for a in pp["assets"]):
         vp = video_prerequisites(cfg)
         if not vp["ready"]:
@@ -1105,7 +1235,7 @@ def generate(run_dir: Path, cfg: dict, *, now: datetime | None = None) -> dict:
                 raise BlockedError(f"{pid}: {iteration - 1} generation runs used; the limit is {limit}")
             state["iterations"][pid] = iteration
             t0 = time.monotonic()
-            found = generate_images(pp, post_dir, prev, cfg, stamp)
+            found = generate_images(pp, post_dir, prev, cfg, stamp, codex_on)
             result = pack_post(pp, contents[pid], decisions[pid], post_dir, found, cfg)
             result |= {"iteration": iteration, "produced_at": iso(utcnow()),
                        "duration_seconds": round(time.monotonic() - t0, 1), "plan_sha256": file_digest(plan)}
@@ -1281,7 +1411,7 @@ def finalize(run_dir: Path, cfg: dict, *, rerun: bool = False, now: datetime | N
         for post in state["posts"]:
             pid = post["post_id"]
             post_dir, prod, pp = step_dir / "posts" / pid, productions[pid], plan_posts[pid]
-            c, fd = contents[pid], decisions[pid]
+            c = contents[pid]
             ident = {k: post[k] for k in ("post_id", "event_id", "topic_id", "strategy_id", "format_decision_id",
                                           "content_id")}
             checks, records = [], []
@@ -1327,10 +1457,14 @@ def finalize(run_dir: Path, cfg: dict, *, rerun: bool = False, now: datetime | N
                     aid = next(a["asset_id"] for a in pp["assets"] for i in a["images"] if i["image_id"] == iid)
                     records.append(_record(post, f, post_dir, asset_id=aid, asset_type="generated_image",
                                            role="intermediate_ai_asset", approach="ai_generated",
-                                           created_at=created, cfg=cfg, provider="codex_imagegen_chatgpt", model=r["tool"],
+                                           created_at=created, cfg=cfg,
+                                           provider=CODE_RENDERER if r["tool"] == CODE_RENDERER else "codex_imagegen_chatgpt",
+                                           model=r["tool"],
                                            prompt_reference=r["prompt_file"], generation_attempts=None,
                                            generation_status="generated",
-                                           usage_information={"method": "generated by Claude through the user's ChatGPT account (Codex)",
+                                           usage_information={"method": "drawn in code from Claude's layout spec (backup: Codex was not available)"
+                                                              if r["tool"] == CODE_RENDERER else
+                                                              "generated by Claude through the user's ChatGPT account (Codex)",
                                                               "tool": r["tool"], "codex_version": r.get("codex_version"),
                                                               "thread_id": r.get("thread_id"),
                                                               "seconds": r.get("seconds"),

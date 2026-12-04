@@ -1,0 +1,29 @@
+{
+  "look": "whiteboard",
+  "markers": ["#6b3fc9", "#c2410c", "#0f766e"],
+  "theme": {"accent": "#c2410c", "highlight": "#b9efe0"},
+  "headline": "Patching is only *step one.*",
+  "headline_size": 92,
+  "subhead": "React2Keys: what to do after React2Shell exposure",
+  "sections": [
+    {"title": "What CloudSEK reports", "layout": "stats", "note": "One vendor's threat report, published 1 Dec 2026",
+     "items": [
+       {"icon": "iconify:lucide:key-round", "value": "50,000+", "text": "credentials stolen"},
+       {"icon": "iconify:lucide:server", "value": "19,000+", "text": "Next.js hosts hit"},
+       {"icon": "iconify:lucide:building-2", "value": "400+", "text": "organizations compromised"}]},
+    {"title": "How the campaign worked", "layout": "flow", "icon_size": 84, "rule": true,
+     "items": [
+       {"icon": "iconify:lucide:radar", "title": "Scan", "text": "6 certificate logs, every 3 minutes"},
+       {"icon": "iconify:lucide:bug", "title": "Exploit", "text": "React2Shell, CVSS 10"},
+       {"icon": "iconify:lucide:file-key", "title": "Steal", "text": "Keys and secrets from the host"},
+       {"icon": "iconify:lucide:lock", "title": "Persist", "text": "Attacker adds its own SSH key"}]},
+    {"layout": "strip", "label": "Targeted:", "text": "cloud identities, database logins, SSH keys, payment tokens, AI API keys"},
+    {"title": "What to do after exposure", "layout": "notes", "columns": 4,
+     "items": [
+       {"title": "Patch", "text": "Latest patched Next.js version (React team)"},
+       {"title": "Rotate", "text": "Every secret on the host (CloudSEK)"},
+       {"title": "Audit", "text": "SSH keys, cloud logs, AI usage (CloudSEK)"},
+       {"title": "Limit", "text": "Short-lived keys, AI spend limits (R. Barr, CSO)"}]}
+  ],
+  "source": "Sources: CloudSEK, React team, CSO (R. Barr)"
+}

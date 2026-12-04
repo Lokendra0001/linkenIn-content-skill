@@ -95,8 +95,8 @@ enforced in an existing step:
 | News about a brand carries the brand's authentic logo, retrieved from free keyless providers (Hunter, lndev, theSVG; no API key), inspected, approved and composited exactly or given as a reference; never drawn by the model | Step 07 `required_brand_assets`; Step 08 `logos`; Step 09 |
 | The format follows the news and varies: text for opinions and business news, kinetic video for launches and workflows, infographic for structure, carousel for depth. The posts of one run use different formats, a third same-format post in a row needs a reason, stock score notes and repeated totals are refused | Step 06 `format_bias` |
 | Image posts are infographics only: no editorial images, illustrations, realistic or product pictures, announcement graphics or image series (`single_image` and `multi_image` are disabled). A still visual must teach through structure; otherwise the post is text, video, carousel or a link | `config/format-selection.yaml`; Steps 06 and 08 |
-| Video is professional motion design, not a slideshow: Claude codes a HyperFrames composition (GSAP, HTML/SVG, three.js where useful; ideas from claude-animation-skills) with verbatim scene headlines, kinetic captions, authentic logos, story pictures (free web photos or Codex-generated), an ffmpeg-synthesized music bed and bundled sound effects, a voiceover only when the story is better told with a voice (Kokoro, captions timed to it), and the LinkedIn-style creator end card (Follow → Following) on every video; every scene animated, no AI video footage, HyperFrames telemetry off | Step 08 section 4a; Step 09 |
-| Designer-made infographics (clean vector information design with light depth and real detail, as posted on LinkedIn; never a generated-looking scene, never a text slide) that balance information and visuals: an information sufficiency plan before design, a story-driven structure with primary, secondary and supporting levels, visuals that explain; scored with a weighted rubric (85+, hard reject flags) on the actual image; inaccurate logos are omitted | Step 07 `information_plan`, Step 08 candidates, Step 09, `references/visual-quality-standards.md` |
+| Video is professional motion design, not a slideshow: Claude codes a HyperFrames composition on the motion kit (`scripts/generation/assets/motion_kit/`; GSAP, HTML/SVG, three.js where useful; ideas from claude-animation-skills) with verbatim scene headlines, kinetic captions, authentic logos, one of eight styles per story: `photo` (at least 3 real photos as full-scene backdrops or framed pictures), `editorial-chapters` (the dark serif two-sided story in chapters with a relationship meter, `references/video-styles/editorial-chapters.md`, ambient score), `comic-timeline` (the bouncy hand-drawn year-by-year comic, `references/video-styles/comic-timeline.md`), `motion-reel` (the beat-cut studio reel with a corner HUD, `references/video-styles/motion-reel.md`), `launch-film` (the product launch film with light UI cards, `references/video-styles/launch-film.md`), `saas-promo` (the glassy problem → product → promise promo, `references/video-styles/saas-promo.md`) `signal-hud` (the typographic lab-instrument film with typed terminals, glitch cuts and a fixed HUD, `references/video-styles/signal-hud.md`) or `blueprint-storybook` (the hand-drawn storybook and blueprint explainer, `references/video-styles/blueprint-storybook.md`, lo-fi bed), an ffmpeg-synthesized music bed and bundled sound effects, a voiceover only when the story is better told with a voice (Kokoro, captions timed to it), and the LinkedIn-style creator end card (Follow → Following) on every video; every scene animated, no AI video footage, HyperFrames telemetry off | Step 08 section 4a; Step 09 |
+| Designer-made infographics (the soft 3D house look with real detail: a composed 3D hero, glossy 3D icons, soft-shadow cards; or a code-drawn look: the hand-drawn whiteboard sketch or the designed pastel, magazine, soft 3D and editorial looks, used in turn; never a generated-looking scene, never a text slide; when Codex is off (`USE_CODEX_FOR_VISUALS=false`) or unavailable, every infographic is drawn in code from `references/infographic-templates/<look>/`) that balance information and visuals: an information sufficiency plan before design, a story-driven structure with primary, secondary and supporting levels, visuals that explain; scored with a weighted rubric (85+, hard reject flags) on the actual image; inaccurate logos are omitted | Step 07 `information_plan`, Step 08 candidates, Step 09, `references/visual-quality-standards.md` |
 | Typography is part of each infographic's identity: chosen per story from a font library (editorial italic, elegant serif, modern sans, light, handwritten, script, technical), mixed by text role, written into the prompt as a plan and reviewed on the real image; never a bold black sans headline by default, never repeated across unrelated posts | Step 08 prompt, Step 09, `references/typography-library.md` |
 | Time-sensitive news rechecked: stale news needs a fresh check in Step 09; an expired topic is never exported | Steps 09 and 10 |
 | Past performance is a secondary signal: real numbers only, 5 or more measured posts per group, never one post | `history.performance`, Steps 04 to 06 |
@@ -141,16 +141,16 @@ schema in `schemas/` before the next step starts.
 
 | Step | Status |
 |---|---|
-| 01 Creator Profiling | Run as a Claude review of `config/`. Config loading is implemented; the `creator_context.json` writer is not yet. |
+| 01 Creator Profiling | **Implemented**: `scripts/profiling/execute_step01.py` checks the configuration and writes `creator_context.json` |
 | 02 Market Research | **Implemented**: plan, collect, relevance review, report, validation |
 | 03 News Verification | **Implemented**: URL resolution, evidence collection, claim-level decisions, validation |
-| 04 Topic Selection | Run-local selection implemented. A persistent daily selection path is under development; see `references/persistent-storage.md` for its scope and limitations. |
+| 04 Topic Selection | **Implemented**: persistent daily selection (`execute_daily.py`: local store `.persistence/` synced to the Google Sheets Content tab) and the run-local path (`execute_step04.py`); see `references/persistent-storage.md` |
 | 05 Content Strategy | **Implemented**: prepare, optional evidence collect, Claude's strategy decisions, claim policy, validation |
 | 06 Format Selection | **Implemented**: prepare with capability inspection (including Codex ImageGen), Claude's format and visual subtype decisions with reasons, score totals, asset requirements, validation |
 | 07 Content Writing | **Implemented**: prepare, Claude's drafts (caption, visual text, claim mapping, creative briefs, self-review), validation |
-| 08 Asset Generation | **Implemented**: prerequisite check, then Claude generates every image through the codex-imagegen plugin (user's ChatGPT account), checks and packs them (PNG/JPEG, PDF, MP4) and writes the manifest for Step 09 |
+| 08 Asset Generation | **Implemented**: prerequisite check, then Claude generates every image through the codex-imagegen plugin (user's ChatGPT account), checks and packs them (PNG/JPEG, PDF, MP4) and writes the manifest for Step 09. `USE_CODEX_FOR_VISUALS=false` (or Codex unavailable) draws every infographic in code as a whiteboard from `references/infographic-templates/<look>/` |
 | 09 Quality Assurance | **Implemented**: prepare (hashes, technical and LinkedIn checks, PDF pages and video frames extracted for inspection, duplicate and freshness checks), Claude's review of the real caption and media, corrections as new revisions (caption, or images through codex-imagegen), score, status and approved-artifact manifest |
-| 10 Final Export | **Implemented**: prerequisite check (Cloudinary, Google Sheets), hash-verified approved artifacts, Cloudinary upload with download verification, Publishing Queue and Topic Backlog rows, Execution Logs, safe reruns. The run ends here; n8n takes over |
+| 10 Final Export | **Implemented**: prerequisite check (Cloudinary, Google Sheets), hash-verified approved artifacts, Cloudinary upload with download verification, the local Publishing Queue, Topic Backlog and Execution Logs, the Google Sheets Content tab row, safe reruns. The run ends here; the optional n8n flow (`n8n/`) publishes |
 
 ## Running Steps 01–10
 
@@ -158,9 +158,10 @@ Run from the skill root with the project virtualenv (`.venv/bin/python`; install
 `pip install -r requirements.txt`). Use one run ID throughout.
 
 1. **Step 01: profile and open the run.**
-   `scripts/research/execute_step02.py context --new-run` (or `--run-id <id>`). Read the printed
-   context and `config/`, and check it as described in `steps/01-creator-profiling.md`. Note the
-   `run_id` and `config_fingerprint`.
+   `scripts/profiling/execute_step01.py --new-run` (or `--run-id <id>`): it checks `config/` against
+   `steps/01-creator-profiling.md` and writes `step-01/data/creator_context.json`. Stop on `blocked` and show the
+   fields to fix. Note the `run_id` and `config_fingerprint`; `scripts/research/execute_step02.py context
+   --run-id <id>` prints the full research context for planning.
 2. **Step 02a: plan** (Claude). Read `steps/02-market-research.md` and
    `references/research-guidelines.md`. Write a research plan for today's date and the creator's
    niche: 10–15 queries with categories, freshness windows and providers. Never reuse a fixed
@@ -268,21 +269,26 @@ Run from the skill root with the project virtualenv (`.venv/bin/python`; install
       `brand_assets/contact_sheet.png`, and `logos --run-id <id> --approve post-001:<ids>` (or rerun with
       `reject_providers`). Use every approved logo in the plan (`images[].logos`, `overlay` by default);
     - video: decide the voiceover and the pictures, run `video-media --run-id <id> --media media.json` (voice,
-      photos, end card into the composition folder), then write the HyperFrames composition (steps/08 section 4a:
+      photos, end card into the composition folder), then write the HyperFrames composition with the motion kit
+      (`scripts/generation/assets/motion_kit/`: read its README and `reference/index.html` first; steps/08 section 4a:
+      a hook at 0 s, a living background, a different stage-filling visual per scene, real pictures or product UI,
+      big kinetic titles, transitions with a cause, big captions; `generate` rejects still stretches of 2.5 s+;
       every scene animated, verbatim scene headlines, captions on the spoken words from `media.json`, approved
       logos, pictures, music bed + SFX, the end card mounted last), then plan it as `motion_graphics`;
     - write the plan: one concise prompt per infographic or page for the **Step 06 subtype** (exact facts,
       short labels and sources). Claude names the layout archetype, a typography plan chosen for the story from
       `references/typography-library.md` (fonts named and described, a treatment per text role), the palette (accent on a neutral ground) and the illustration flavour, different from the previous
-      two infographics, plus the design bar (restrained neubrutalist finish, whitespace instead of boxes); no browser, API keys or code-drawn visuals. Never plan a decorative or editorial picture;
+      two infographics, plus the design bar (for the soft 3D look: composed 3D hero, glossy 3D icons, soft-shadow cards); no browser or API keys.
+      Code-drawn looks: the hand-drawn `whiteboard` sketch and the designed `pastel`, `magazine`, `soft3d` and `editorial` looks, used in turn (never the same look twice in a row; the sketch every other or third time), each designed look led by a composed hero illustration of drawn icons; start from the template in `references/infographic-templates/<look>/` that matches the news (timeline, comparison, numbers, steps path, cheat sheet, cause → effect; steps/08 section 4b).
+      Backup: when Codex is not available, infographics are drawn in code from a `code_spec` (steps/08 section 4b); say so, never switch silently. Never plan a decorative or editorial picture;
     - `produce --run-id <id> --plan <plan.json>`, then `generate --run-id <id>`. Claude generates every
       image through codex-imagegen, saves it in the run, packs it and writes the manifest for Step 09;
     - infographics follow `references/visual-quality-standards.md` (information and visuals in balance; the
       prompt is built from the Step 07 `information_plan`, section by section; 4:5 by default, authentic logos,
-      source line; always clean vector information design on a plain background, illustrations with a light 3D or isometric
-      feel, a hero visual and a visual per section, at least three detailed sections, text and visuals about
+      source line; one of the two approved looks (standards section 8): whiteboard (reference `docs/examples/infographic-whiteboard.jpg`) or the soft 3D house look (light ground, a composed 3D hero, glossy 3D icons in every section,
+      soft-shadow cards; reference `docs/examples/infographic-house-look.jpg`), at least three detailed sections, text and visuals about
       equal; never a painted or photoreal scene, never a bare text list);
-    - infographics: plan at least 3 candidates in different layout archetypes (same clean look); after `generate`, open
+    - infographics: plan at least 3 candidates in different layout archetypes (code-drawn candidates may also try different looks); after `generate`, open
       and score each with the infographic rubric (7 weighted criteria, reject flags incl. `ai_generated_look`, `text_only_layout`, `thin_detail` and `off_style`) and run
       `select --run-id <id> --scores <scores.json>`. The best one that scores 85+ with no flag becomes the post
       asset; the others are kept in `drafts/`;
@@ -311,8 +317,9 @@ Run from the skill root with the project virtualenv (`.venv/bin/python`; install
     - `scripts/export/execute_step10.py check`: checks Cloudinary and Google Sheets against the real services
       and names any missing setting with where to get it. Ask the user only for what it reports missing;
     - `export --run-id <id>`: uploads the approved media to Cloudinary, proves every URL downloads the exact
-      approved bytes, writes the Publishing Queue row (`awaiting_approval`, or `ready_to_publish` when no human
-      approval is configured), updates the Topic Backlog and Execution Logs. Rerun after any failure: it resumes.
+      approved bytes, writes the local Publishing Queue row (`awaiting_approval`, or `ready_to_publish` when no
+      human approval is configured), updates the Topic Backlog and Execution Logs, and fills the post's row in the
+      Google Sheets Content tab. Rerun after any failure: it resumes.
 
     Show the caption, format, QA status, Cloudinary URLs, spreadsheet link, queue row and readiness. Then stop:
     publishing happens outside this skill.

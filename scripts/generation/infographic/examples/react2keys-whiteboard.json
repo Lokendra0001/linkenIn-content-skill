@@ -1,0 +1,148 @@
+{
+ "look": "whiteboard",
+ "markers": [
+  "#b91c1c",
+  "#c2410c",
+  "#1e3a8a",
+  "#047857"
+ ],
+ "theme": {
+  "accent": "#b91c1c",
+  "highlight": "#fde68a"
+ },
+ "headline": "Patched the app? *The stolen keys still work.*",
+ "headline_size": 86,
+ "subhead": "Stolen keys keep working after a patch, says Randolph Barr, CISO at Cequence Security",
+ "doodles": [
+  {
+   "kind": "check",
+   "left": 92,
+   "top": 59,
+   "size": 48,
+   "color": "#047857"
+  },
+  {
+   "kind": "swirl",
+   "left": 1,
+   "top": 62.5,
+   "size": 34,
+   "color": "#1e3a8a"
+  }
+ ],
+ "sections": [
+  {
+   "title": "React2Keys, per CloudSEK",
+   "layout": "stats",
+   "items": [
+    {
+     "icon": "draw:key",
+     "value": "50,000+",
+     "text": "credentials stolen"
+    },
+    {
+     "icon": "draw:server",
+     "value": "19,000+",
+     "text": "Next.js hosts"
+    },
+    {
+     "icon": "draw:building",
+     "value": "400+",
+     "text": "organizations"
+    },
+    {
+     "icon": "draw:calendar",
+     "value": "Nov 9-18, 2026",
+     "text": "mass exploitation"
+    }
+   ],
+   "columns": 2,
+   "icon_size": 96
+  },
+  {
+   "layout": "strip",
+   "label": "The flaw: React2Shell",
+   "text": "CVSS 10, CVE-2025-55182. Runs code with no login, says the React team"
+  },
+  {
+   "title": "How the attack worked, per CloudSEK",
+   "layout": "flow",
+   "columns": 4,
+   "icon_size": 100,
+   "rule": true,
+   "items": [
+    {
+     "icon": "draw:radar",
+     "title": "Checks",
+     "text": "Six public certificate logs every three minutes for new domains"
+    },
+    {
+     "icon": "draw:terminal",
+     "title": "Runs code",
+     "text": "Through React2Shell"
+    },
+    {
+     "icon": "draw:file-key",
+     "title": "Takes",
+     "text": "Sensitive data from the host"
+    },
+    {
+     "icon": "draw:lock",
+     "title": "Adds",
+     "text": "Its own SSH key"
+    }
+   ]
+  },
+  {
+   "layout": "chips",
+   "label": "Targets included:",
+   "items": [
+    {
+     "title": "Cloud identities"
+    },
+    {
+     "title": "Database logins"
+    },
+    {
+     "title": "SSH keys"
+    },
+    {
+     "title": "Payment tokens"
+    },
+    {
+     "title": "AI API keys"
+    }
+   ]
+  },
+  {
+   "title": "What to do now",
+   "layout": "notes",
+   "columns": 4,
+   "rule": true,
+   "items": [
+    {
+     "title": "1 Patch",
+     "text": "Latest patched Next.js in your release line (React team)"
+    },
+    {
+     "title": "2 Rotate",
+     "text": "Every secret on an exposed host (CloudSEK)"
+    },
+    {
+     "title": "3 Audit",
+     "text": "authorized_keys, cloud logs, AI usage (CloudSEK)"
+    },
+    {
+     "title": "4 Limit",
+     "text": "Short-lived credentials, AI spend limits and alerts (R. Barr)"
+    }
+   ]
+  },
+  {
+   "layout": "strip",
+   "label": "Not affected,",
+   "text": "says the React team: apps whose React code doesn't use a server"
+  }
+ ],
+ "source": "Campaign figures come from one research team. Sources: CloudSEK, SecurityWeek, React team, CSO",
+ "logo": "scripts/generation/infographic/examples/logos/react.png"
+}
